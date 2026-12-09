@@ -46,4 +46,4 @@ Finally, I used a Python script to create markdown files for my static site.
 To enable search and sorting, I had to add some Javascript too.
 
 ## Last updated
-8 Dec 2026
+9 Dec 2026
