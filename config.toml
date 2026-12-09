@@ -1,0 +1,11 @@
+base_url = "https://xmas-movie-discovery.netlify.app"
+
+title = "Christmas Movie Discovery"
+description = "Discover your next festive favourite from my Christmas movie collection."
+taxonomies = [
+    { name = "genres", feed = true, paginate_by = 50, paginate_path = "page" },
+    { name = "decades", feed = false, paginate_by = 50, paginate_path = "page" }
+]
+
+compile_sass = false
+build_search_index = false
