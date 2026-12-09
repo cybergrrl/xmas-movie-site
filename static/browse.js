@@ -109,10 +109,13 @@ function restoreOptions(select) {
   select.replaceChildren(...zolaOptions.get(select));
 }
 
-function narrowOptions(select, selectedValue, filmKey, otherKey, otherValue, films) {
+function inFilter(film, key, value) {
+  return !value || film[key].includes(value);
+}
+
+function narrowOptions(select, selectedValue, filmKey, films) {
   const counts = new Map();
   for (const film of films) {
-    if (!film[otherKey].includes(otherValue)) continue;
     for (const value of film[filmKey]) counts.set(value, (counts.get(value) ?? 0) + 1);
   }
   const narrowed = zolaOptions
@@ -126,11 +129,16 @@ function narrowOptions(select, selectedValue, filmKey, otherKey, otherValue, fil
   select.replaceChildren(...narrowed);
 }
 
-function updateOptions(state, films) {
-  restoreOptions(genreSelect);
-  restoreOptions(decadeSelect);
-  if (films && state.decade && !pageDecade) narrowOptions(genreSelect, state.genre, "genres", "decades", state.decade, films);
-  if (films && state.genre && !pageGenre) narrowOptions(decadeSelect, state.decade, "decades", "genres", state.genre, films);
+function updateOptions(state, searchedFilms) {
+  if (searchedFilms) {
+    const inDecade = searchedFilms.filter((film) => inFilter(film, "decades", state.decade));
+    const inGenre = searchedFilms.filter((film) => inFilter(film, "genres", state.genre));
+    narrowOptions(genreSelect, state.genre, "genres", inDecade);
+    narrowOptions(decadeSelect, state.decade, "decades", inGenre);
+  } else {
+    restoreOptions(genreSelect);
+    restoreOptions(decadeSelect);
+  }
   genreSelect.value = state.genre;
   decadeSelect.value = state.decade;
 }
@@ -252,14 +260,12 @@ async function render(state, moveFocus) {
     statusRegion.textContent = "Sorry, filtering and sorting are unavailable right now.";
     return;
   }
-  updateOptions(state, films);
-
   const searchTerm = normaliseForSearch(state.query);
-  const matching = films.filter(
-    (film) =>
-      (!state.genre || film.genres.includes(state.genre)) &&
-      (!state.decade || film.decades.includes(state.decade)) &&
-      (!searchTerm || film.searchTitle.includes(searchTerm)),
+  const searched = films.filter((film) => film.searchTitle.includes(searchTerm));
+  updateOptions(state, searched);
+
+  const matching = searched.filter(
+    (film) => inFilter(film, "genres", state.genre) && inFilter(film, "decades", state.decade),
   );
   const sorted = matching.sort(sorts[state.sort].compare);
   const pageCount = Math.max(1, Math.ceil(sorted.length / FILMS_PER_PAGE));
