@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.47
+rating_count = 1564
 cast = ["Mark Polonia", "Maria Davis", "Courtney Polonia", "Anthony Thomas", "Jon McBride", "Todd Carpenter", "Gale Largey", "Patricia McBride", "Bob Dennis", "Todd Michael Smith"]
 cast_count = 13
 +++

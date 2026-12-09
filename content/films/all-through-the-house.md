@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.26
+rating_count = 2440
 cast = ["Jessica Cameron", "Ashley Mary Nunes", "Melynda Kiring", "Natalie Montera", "Lito Velasco", "Jason Ray Schumacher", "Johanna Rae", "Matt Poeschl"]
 cast_count = 8
 +++

@@ -19,6 +19,7 @@ countries = ["Poland"]
 original_language = "Polish"
 spoken_languages = ["Polish"]
 average_rating = 3.16
+rating_count = 2246
 cast = ["Piotr Adamczyk", "Violetta Arlak", "Mateusz Banasiuk", "Jacek Borusiński", "Stanisława Celińska", "Janusz Chabior", "Michał Czernecki", "Maria Dębska", "Agnieszka Dygant", "Artur Janusiak"]
 cast_count = 73
 +++

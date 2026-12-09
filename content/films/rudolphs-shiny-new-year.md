@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 7436
 cast = ["Red Skelton", "Frank Gorshin", "Morey Amsterdam", "Harold Peary", "Paul Frees", "Billie Mae Richards", "Don Messick", "June Foray", "Iris Rainer"]
 cast_count = 9
 +++

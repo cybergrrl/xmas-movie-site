@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.54
+rating_count = 14494
 cast = ["Robert Mitchum", "Janet Leigh", "Wendell Corey", "Griff Barnett", "Esther Dale", "Henry O'Neill", "Harry Morgan", "Larry J. Blake", "Helen Brown", "Gordon Gebert"]
 cast_count = 49
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.64
+rating_count = 2202
 cast = ["Jen Lilley", "Brant Daugherty", "Lindsay Wagner", "Casey Manderson", "Sandy Sidhu", "April Telek", "Serge Houde", "Rebecca Staab", "Ava Grace Cooper", "Jesse Carroll"]
 cast_count = 20
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 431
 cast = ["Ashley Williams", "Paul Campbell", "Payton Lepinski", "Matt Hamilton", "Adrian Petriw", "Graeme McComb", "James Rha", "Michelle Choi-Lee"]
 cast_count = 8
 +++

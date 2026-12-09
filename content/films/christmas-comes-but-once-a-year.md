@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.57
+rating_count = 1991
 cast = ["Jack Mercer", "Mae Questel", "Everett Clark"]
 cast_count = 3
 +++

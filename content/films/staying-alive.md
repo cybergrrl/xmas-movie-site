@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.61
+rating_count = 15501
 cast = ["John Travolta", "Cynthia Rhodes", "Finola Hughes", "Steve Inwood", "Julie Bovasso", "Charles Ward", "Steve Bickford", "Patrick Brady", "Norma Donaldson", "Jesse Doran"]
 cast_count = 77
 +++

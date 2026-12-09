@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.29
+rating_count = 366
 cast = ["Michael Hordern", "John Le Mesurier", "Bernard Lee", "Patricia Quinn", "Carol MacReady", "Zoë Wanamaker", "Paul Copley", "Christopher Biggins", "John Salthouse", "Veronica Doran"]
 cast_count = 22
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.16
+rating_count = 378
 cast = ["Mariah Carey", "Babyface", "Kelsey Grammer", "Billy Gardell", "Lacey Chabert", "Cameron Mathison", "Brennan Elliott", "Fina Strazza", "John William Young", "Jaeden Bettencourt"]
 cast_count = 10
 +++

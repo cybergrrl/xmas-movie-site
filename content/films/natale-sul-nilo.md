@@ -19,6 +19,7 @@ countries = ["Italy", "United Kingdom", "Spain"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 2.75
+rating_count = 5362
 cast = ["Christian De Sica", "Massimo Boldi", "Enzo Salvi", "Biagio Izzo", "Bruno Arena", "Max Cavallari", "Mabel Lozano", "Nuria De La Fuente", "Paolo Conticini", "Manu Fullola"]
 cast_count = 17
 +++

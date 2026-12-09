@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 470
 cast = ["Nazneen Contractor", "David Alpay", "Chelsey Reist", "Colleen Wheeler", "Kazumi Evans", "Veronika Hadravá", "Casey Manderson", "Milo Shandel", "Beverley Elliott", "Sam Quinn"]
 cast_count = 12
 +++

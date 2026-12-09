@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 631
 cast = ["Kim Shaw", "Kevin McGarry", "Tom Arnold", "Greg Ellwand", "Pip Dwyer", "Tanya Bevan", "Kathryn Kohut"]
 cast_count = 7
 +++

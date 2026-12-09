@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.65
+rating_count = 882
 cast = ["Meghan Ory", "John Reardon", "Lindura", "Kevin Hanchard", "Cathy Jones", "Kirstin Howell", "Bob Mann", "Aria Publicover", "Hank White", "Darcy Keefe"]
 cast_count = 10
 +++

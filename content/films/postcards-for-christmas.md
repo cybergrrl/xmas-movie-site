@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 2.18
+rating_count = 1880
 cast = ["Chad Michael Murray", "Jessica Lowndes", "Samantha Brown", "Debra Hale", "Lindsay Owen Pierre", "Patrice Goodman", "Audrey Grace Murray"]
 cast_count = 7
 +++

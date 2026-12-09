@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 621
 cast = ["Becca Tobin", "Kevin McGarry", "Kendra Leigh Timmins", "Zarrin Darnell-Martin", "Darlene Cooke", "Paula Boudreau", "James McGowan", "David Keeley", "Jason Paul", "Patrick Cook"]
 cast_count = 16
 +++

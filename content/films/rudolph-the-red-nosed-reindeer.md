@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.57
+rating_count = 120883
 cast = ["Burl Ives", "Billie Mae Richards", "Larry D. Mann", "Paul Soles", "Stan Francis", "Alfie Scopp", "Janis Orenstein", "Paul Kligman", "Carl Banas", "Corinne Conley"]
 cast_count = 11
 +++

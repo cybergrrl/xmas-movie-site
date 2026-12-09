@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 1418
 cast = ["Ashley Williams", "Andrew W. Walker", "Caitlin Howden", "David James Lewis", "Hamza Fouad", "Teana-Marie Smith", "EaeMya ThynGi", "Emilio Merritt", "Brad Harder", "Jason Nash"]
 cast_count = 18
 +++

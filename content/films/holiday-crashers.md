@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 1219
 cast = ["Lyndsy Fonseca", "Daniella Monet", "Chris McNally", "Jag Bal", "Keith MacKechnie", "Daylin Willis", "Heather-Claire Nortey", "Andy Nez", "Luvia Petersen", "Laura Soltis"]
 cast_count = 17
 +++

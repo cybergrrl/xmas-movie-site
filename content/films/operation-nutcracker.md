@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 819
 cast = ["Ashley Newbrough", "Christopher Russell", "Mia SwamiNathan", "Darryl Hinds", "Lara Amersey", "Ann Pirvu", "Kent Sheridan", "Lily Gao", "Jennifer Dale", "Cassie Cao"]
 cast_count = 13
 +++

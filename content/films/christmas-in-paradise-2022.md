@@ -19,6 +19,7 @@ countries = ["St. Kitts & Nevis"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.52
+rating_count = 424
 cast = ["Kelsey Grammer", "Elizabeth Hurley", "Billy Ray Cyrus", "Nathalie Cox", "Naomi Frederick", "Ray Fearon", "Victoria Ekanoye", "Rafael Martinez", "Winston Crooke", "Megan Brown Martinez"]
 cast_count = 10
 +++

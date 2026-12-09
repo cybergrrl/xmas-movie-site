@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.16
+rating_count = 5331
 cast = ["Dee Bradley Baker", "Barbara Goodson", "Kirk Thornton", "Tony Oliver", "Keythe Farley", "Jessica Gee-George", "Steve Staley", "Kaliayh Rhambo", "Madison Rojas", "Jakari Fraser"]
 cast_count = 13
 +++

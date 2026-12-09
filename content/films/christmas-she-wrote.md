@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.69
+rating_count = 679
 cast = ["Danica McKellar", "Dylan Neal", "Andrew Francis", "April Telek", "Jim Thorburn", "Keith MacKechnie", "Ava Telek", "Karen Kruper", "Serge Houde", "Beverley Breuer"]
 cast_count = 14
 +++

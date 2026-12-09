@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 2526
 cast = ["Elena Milo", "Shaeane Jimenez", "Raven Maducdoc", "Cristina Paoletta", "Jasmine Ward", "Brittany J. Miller", "Georgia Chase", "Larry Donald Smith", "Julia Ettlinger", "Jessica Rosales"]
 cast_count = 14
 +++

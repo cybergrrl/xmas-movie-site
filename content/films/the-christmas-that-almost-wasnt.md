@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "English"
 spoken_languages = ["English", "Italian"]
 average_rating = 2.12
+rating_count = 1563
 cast = ["Paul Tripp", "Lydia Brazzi", "Alberto Rabagliati", "Rossano Brazzi", "Sonny Fox", "Mischa Auer", "John Karlsen", "Salvatore Furnari", "Antonio De Martino", "Adriano Cornelli"]
 cast_count = 12
 +++

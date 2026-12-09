@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 1752
 cast = ["John Stride", "Elizabeth Romilly", "Geoffrey Burridge", "David Beames", "Gladys Spencer", "Eirene Beck", "Sam Avent"]
 cast_count = 7
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.33
+rating_count = 14520
 cast = ["Skyler Gisondo", "Madison Iseman", "Josh Helman", "Addison Timlin", "Ray Abruzzo", "Andrew Schulz", "Jess Darrow", "Cameron Rostami", "Jean Zarzour", "David Kallaway"]
 cast_count = 22
 +++

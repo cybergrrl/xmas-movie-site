@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.2
+rating_count = 1630
 cast = ["John Cassini", "Val Kilmer", "Camille Sullivan", "Dylan Neal", "Paul McGillion", "Chris Gauthier", "Sierra Pitkin", "Denise Poole", "Nels Lennarson", "Panou"]
 cast_count = 10
 +++

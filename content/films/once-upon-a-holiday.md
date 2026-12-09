@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 2.68
+rating_count = 1301
 cast = ["Briana Evigan", "Paul Campbell", "Jacqueline Samuda", "Greg Evigan", "Tony Alcantar", "Jay Brazeau", "Tara Wilson", "Beverley Elliott", "Casey Manderson", "Fiona Vroom"]
 cast_count = 23
 +++

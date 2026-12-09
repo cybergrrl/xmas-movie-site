@@ -19,6 +19,7 @@ countries = ["Bulgaria", "France", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 398
 cast = ["Roxanne McKee", "David Witts", "Sophie Ward", "Sophie Vavasseur", "James Weber Brown", "Yana Marinova", "Manal El-Feitury", "Atanas Srebrev", "Robert Kelly", "Roxanne Phillip Roth"]
 cast_count = 11
 +++

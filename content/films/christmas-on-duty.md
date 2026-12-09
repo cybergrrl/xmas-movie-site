@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.48
+rating_count = 1147
 cast = ["Janel Parrish", "Parker Young", "Peter Jacobson", "Melanie Stone", "Scott Reeves", "Ezra Moreland", "Rocky Myers", "Antonio D. Charity", "Erin LeShawn Wiley", "Aleta Myles"]
 cast_count = 17
 +++

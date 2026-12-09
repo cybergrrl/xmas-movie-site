@@ -19,6 +19,7 @@ countries = ["Australia"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 6370
 cast = ["T.J. Power", "Charlotte Nicdao", "Josh Helman", "Emily Barclay", "Benedict Hardie", "Elijah Tamati", "Edward A O'Sullivan", "Caitlin Niemotko", "Tommy Broadmore", "Kelly Butler"]
 cast_count = 23
 +++

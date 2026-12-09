@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 2166
 cast = ["Jessica Walter", "Sally Field", "Jill Haworth", "Julie Harris", "Eleanor Parker", "Walter Brennan", "John Fink", "Med Flory"]
 cast_count = 8
 +++

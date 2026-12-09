@@ -19,6 +19,7 @@ countries = ["United States", "Japan"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 11175
 cast = ["Buddy Hackett", "Robert Morse", "Paul Frees", "Larry Storch", "Dave Garroway", "Debra Clinger", "Don Messick", "Dee Stratton", "Sonny Melendrez", "Dina Lynn"]
 cast_count = 10
 +++

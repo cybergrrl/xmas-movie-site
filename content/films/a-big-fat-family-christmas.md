@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 454
 cast = ["Shannon Chan-Kent", "Shannon Kook", "Tia Carrere", "Jack Wagner", "Ryan Mah", "Yee Jee Tso", "Emily Leung", "Lillian Lim", "Anna Hagan", "Cindy Piper"]
 cast_count = 13
 +++

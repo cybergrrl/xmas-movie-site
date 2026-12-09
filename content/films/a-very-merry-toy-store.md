@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.75
+rating_count = 663
 cast = ["Melissa Joan Hart", "Mario López", "Tara Strong", "Dan Amboyer", "Brian Dennehy", "Beth Broderick", "William Ragsdale", "Billy Gardell", "Mario Cantone", "Gina Hirazumi"]
 cast_count = 38
 +++

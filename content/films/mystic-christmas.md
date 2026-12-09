@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 982
 cast = ["Jessy Schram", "Chandler Massey", "Patti Murin", "William R. Moses", "Eric Freeman", "Ralph Adriel Johnson", "Shravan Amin", "Amelie McKendry", "Nick Jordan", "Jennifer Markes"]
 cast_count = 12
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Cantonese"]
 average_rating = 3.07
+rating_count = 1066
 cast = ["Sara Canning", "Warren Christie", "Enid-Raye Adams", "Kiefer O'Reilly", "Brittany-Ellen Willacy", "Trevor Lerner", "Princess Davis", "Sharon Crandall", "Ryan Mah", "Kwasi Thomas"]
 cast_count = 21
 +++

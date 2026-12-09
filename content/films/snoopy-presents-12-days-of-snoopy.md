@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.04
+rating_count = 5379
 cast = ["Riley Kai Vargas", "Terry McGurrin", "Rob Tinkler", "Kitai O'Garro", "Josephine Nisbett", "Grace Nicolaou-Wood", "Jo-Hannah Atchison", "Lexi Perri", "Athan Giazitzidis", "Asher Waxman"]
 cast_count = 27
 +++

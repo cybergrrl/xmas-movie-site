@@ -19,6 +19,7 @@ countries = ["Canada", "Spain"]
 original_language = "English"
 spoken_languages = ["English", "Danish"]
 average_rating = 2.75
+rating_count = 288
 cast = ["Harland Williams", "Colm Feore", "Millie Davis", "Paul Van Dyck", "Lucinda Davis", "Antonio Daniel Hidalgo", "Tallula Dinsmoore", "Wyatt Bowen", "Eleanor Noble"]
 cast_count = 9
 +++

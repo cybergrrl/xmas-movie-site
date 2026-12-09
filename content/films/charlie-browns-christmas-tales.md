@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.35
+rating_count = 4780
 cast = ["Wesley Singerman", "Serena Berman", "Corey Padnos", "Megan Taylor Harvey", "Christopher Johnson", "Timmy Deters", "Lauren Schaffel", "Bill Melendez"]
 cast_count = 8
 +++

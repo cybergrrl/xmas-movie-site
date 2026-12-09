@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.75
+rating_count = 573
 cast = ["Taylor Cole", "Damon Runyan", "Wendy Crewson", "Jonathan Whittaker", "Teagan Vincze", "Gianpaolo Venuta", "Eldon Hunter", "Mac Low", "Dan Day", "Joey Belfiore"]
 cast_count = 17
 +++

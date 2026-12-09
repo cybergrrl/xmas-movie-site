@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.64
+rating_count = 2025
 cast = ["Irene Dunne", "John Boles", "George Meeker", "Zasu Pitts", "June Clyde", "William Bakewell", "Arletta Duncan", "Doris Lloyd", "Paul Weigel", "Jane Darwell"]
 cast_count = 34
 +++

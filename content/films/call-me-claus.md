@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.72
+rating_count = 2397
 cast = ["Whoopi Goldberg", "Nigel Hawthorne", "Victor Garber", "Taylor Negron", "Frankie Faison", "Kip King", "Brian Stokes Mitchell", "Ali Wentworth", "Melody Garrett", "Robert Costanzo"]
 cast_count = 19
 +++

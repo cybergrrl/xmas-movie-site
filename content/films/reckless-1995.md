@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.2
+rating_count = 209
 cast = ["Mia Farrow", "Scott Glenn", "Mary-Louise Parker", "Tony Goldwyn", "Stephen Dorff", "Deborah Rush", "Eileen Brennan", "Nancy Marchand", "Elijah Nicole Rosello", "Nesbitt Blaisdell"]
 cast_count = 33
 +++

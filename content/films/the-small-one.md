@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.51
+rating_count = 4521
 cast = ["Sean Marshall", "William Woodson", "Olan Soule", "Joe Higgins", "Gordon Jump", "Hal Smith"]
 cast_count = 6
 +++

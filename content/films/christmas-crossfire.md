@@ -19,6 +19,7 @@ countries = ["Germany"]
 original_language = "German"
 spoken_languages = ["German"]
 average_rating = 2.52
+rating_count = 1434
 cast = ["Kostja Ullmann", "Alli Neumann", "Detlev Buck", "Peter Kurth", "Sophia Thomalla", "Anika Mauer", "Merlin Rose", "Sascha Alexander Geršak", "Frederic Linkemann", "Bernd Hölscher"]
 cast_count = 25
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.54
+rating_count = 3446
 cast = ["Cliff Edwards", "Walt Disney"]
 cast_count = 2
 +++

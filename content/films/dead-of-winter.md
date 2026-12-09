@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 5008
 cast = ["Mary Steenburgen", "Roddy McDowall", "Jan Rubeš", "William Russ", "Ken Pogue", "Wayne Robson", "Mark Malone", "Michael Copeman", "Sam Malkin", "Pamela Moller"]
 cast_count = 12
 +++

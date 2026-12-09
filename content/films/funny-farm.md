@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.04
+rating_count = 14604
 cast = ["Chevy Chase", "Madolyn Smith Osborne", "Kevin O'Morrison", "Joseph Maher", "Jack Gilpin", "Caris Corfman", "William Severs", "Mike Starr", "Glenn Plummer", "William Duell"]
 cast_count = 45
 +++

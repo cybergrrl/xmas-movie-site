@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.5
+rating_count = 8291
 cast = ["Bing Crosby", "Ingrid Bergman", "Henry Travers", "William Gargan", "Ruth Donnelly", "Joan Carroll", "Martha Sleeper", "Rhys Williams", "Richard Tyler", "Una O'Connor"]
 cast_count = 29
 +++

@@ -19,6 +19,7 @@ countries = ["Norway"]
 original_language = "Norwegian"
 spoken_languages = ["Norwegian"]
 average_rating = 2.95
+rating_count = 1967
 cast = ["Vilde Zeiner", "Anders Baasmo Christiansen", "Agnes Kittelsen", "Stig Werner Moe", "Eilif Hellum Noraker", "Knut Walle", "Sofie Asplin", "Kristin Zachariassen", "Andreas Cappelen", "Jakob Oftebro"]
 cast_count = 18
 +++

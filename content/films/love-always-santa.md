@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.12
+rating_count = 403
 cast = ["Marguerite Moreau", "Mike Faiola", "Brady Smith", "Robert Jason Black", "Isadora Swann", "Meghan Duffy"]
 cast_count = 6
 +++

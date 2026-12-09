@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.75
+rating_count = 5826
 cast = ["Peter Cushing", "André Morell", "Richard Vernon", "Norman Bird", "Kevin Stoney", "Barry Lowe", "Edith Sharpe", "Lois Daine", "Alan Haywood", "Jimmy Cains"]
 cast_count = 16
 +++

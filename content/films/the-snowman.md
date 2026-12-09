@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.06
+rating_count = 67091
 cast = ["Raymond Briggs"]
 cast_count = 1
 +++

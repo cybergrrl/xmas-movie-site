@@ -19,6 +19,7 @@ countries = ["Macedonia"]
 original_language = "Macedonian"
 spoken_languages = ["English", "Macedonian"]
 average_rating = 3.29
+rating_count = 1296
 cast = ["Lazar Ristovski", "Nikola Ristanovski", "Vlado Jovanovski", "Dejan Aćimović", "Petar Temelkovski", "Sofija Kunovska", "Toni Mihajlovski", "Zvezda Angelovska", "Petar Arsovski", "Samoil Dukovski"]
 cast_count = 32
 +++

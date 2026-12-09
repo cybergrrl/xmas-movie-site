@@ -19,6 +19,7 @@ countries = ["Australia", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.47
+rating_count = 210282
 cast = ["Christine Cavanaugh", "Miriam Margolyes", "Danny Mann", "Hugo Weaving", "Miriam Flynn", "James Cromwell", "Magda Szubanski", "Russi Taylor", "Roscoe Lee Browne", "Evelyn Krape"]
 cast_count = 67
 +++

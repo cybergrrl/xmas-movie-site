@@ -19,6 +19,7 @@ countries = ["United States", "Germany", "Czech Republic"]
 original_language = "English"
 spoken_languages = ["English", "French", "German", "Dutch; Flemish", "Italian"]
 average_rating = 3.74
+rating_count = 591094
 cast = ["Matt Damon", "Franka Potente", "Chris Cooper", "Clive Owen", "Brian Cox", "Adewale Akinnuoye-Agbaje", "Gabriel Mann", "Julia Stiles", "Walton Goggins", "Josh Hamilton"]
 cast_count = 51
 +++

@@ -19,6 +19,7 @@ countries = ["Netherlands", "Sweden"]
 original_language = "Dutch; Flemish"
 spoken_languages = ["Dutch; Flemish"]
 average_rating = 3.18
+rating_count = 216
 cast = ["Derek de Lint", "Jelka van Houten", "Jeroen van Koningsbrugge", "Arjan Ederveen", "Dana Goldberg", "Carla Hardy", "Carla Hardy", "Dennis Reinsma"]
 cast_count = 8
 +++

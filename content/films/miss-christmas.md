@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 815
 cast = ["Brooke D'Orsay", "Marc Blucas", "Luke Roessler", "Erin Boyes", "Fiona Vroom", "James Rha", "Greg Rogers", "Crystal Balint", "Parveen Dosanjh", "Taylor St. Pierre"]
 cast_count = 11
 +++

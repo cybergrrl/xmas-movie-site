@@ -19,6 +19,7 @@ countries = ["Australia", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 238
 cast = ["Georgia Flood", "Ezekiel Simat", "Anthony Phelan", "Christine Amor", "Kaushik Das", "Charlotte Stent", "Leon Cain", "Ling Cooper Tang", "Mansoor Noor", "Josh Pyman"]
 cast_count = 11
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 870
 cast = ["Merritt Patterson", "Steve Lund", "Brittney Wilson", "Carey Feehan", "Victor Zinck Jr.", "P. Lynn Johnson", "Laurie Paton", "Wendy Abbott", "Mark Brandon", "Natalie Gibson"]
 cast_count = 11
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Danish"]
 average_rating = 2.96
+rating_count = 687
 cast = ["Emilie Ullerup", "Corey Sevier", "Kit Caroline Løvenhardt", "Mari-Anne Jespersen", "Kyle Cassie", "Adam Brix", "Filippa Ingrid Rovelt", "Alexander Wordenskjold Andreasen", "Juliana Wimbles", "Sara-Marie Maltha"]
 cast_count = 13
 +++

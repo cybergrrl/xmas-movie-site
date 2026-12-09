@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 509
 cast = ["Ellen Hollman", "Bobby Campo", "Dave Koz", "Cynthia Gibb", "Melanie Nelson", "David Starzyk", "Jon Prescott", "Pamela Roylance", "Jade Harlow", "Colby Strong"]
 cast_count = 10
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.38
+rating_count = 580
 cast = ["Linda Hamilton", "Matthew Harbour", "Romano Orzari", "Alain Goulem", "Michael Elkin", "Martin Neufeld", "Mark Antony Krupa", "Cassian Bopp", "James McGowan", "Michael Sinelnikoff"]
 cast_count = 13
 +++

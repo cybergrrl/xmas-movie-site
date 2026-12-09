@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 3.89
+rating_count = 519749
 cast = ["Bruce Willis", "Madeleine Stowe", "Brad Pitt", "Christopher Plummer", "David Morse", "Jon Seda", "Christopher Meloni", "Joey Perillo", "LisaGay Hamilton", "Matt Ross"]
 cast_count = 68
 +++

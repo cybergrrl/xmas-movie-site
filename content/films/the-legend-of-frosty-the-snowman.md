@@ -19,6 +19,7 @@ countries = ["Canada", "United States", "Philippines"]
 original_language = "English"
 spoken_languages = ["Spanish", "English"]
 average_rating = 2.75
+rating_count = 3770
 cast = ["Burt Reynolds", "Bill Fagerbakke", "Larry Miller", "Grey DeLisle", "Jeannie Elias", "Evan Gore", "David Jeremiah", "Tom Kenny", "Tress MacNeille", "Candi Milo"]
 cast_count = 14
 +++

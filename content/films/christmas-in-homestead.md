@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 1030
 cast = ["Taylor Cole", "Michael Rady", "Brooklyn Rae Silzer", "Jeff Branson", "Brandhyze Stanley", "Katrina Norman", "Sylvia Jefferies", "Michael Nardelli", "Aaron Quick Nelson", "David de Vries"]
 cast_count = 15
 +++

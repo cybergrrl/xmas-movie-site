@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.43
+rating_count = 115846
 cast = ["Tim Allen", "Elizabeth Mitchell", "Judge Reinhold", "Wendy Crewson", "Ann-Margret", "Eric Lloyd", "Spencer Breslin", "Liliana Mumy", "Alan Arkin", "Martin Short"]
 cast_count = 58
 +++

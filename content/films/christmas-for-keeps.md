@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.85
+rating_count = 283
 cast = ["Christa B. Allen", "Ryan Rottman", "Marielle Scott", "Cardi Wong", "Ashley Newbrough", "Everick Golding", "Liza Huget", "Janet Kidder", "Conor Wylie", "Beau de Zwager"]
 cast_count = 18
 +++

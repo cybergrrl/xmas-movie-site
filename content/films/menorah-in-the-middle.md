@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.64
+rating_count = 507
 cast = ["Lucy DeVito", "Jonah Platt", "Cristián de la Fuente", "Adam Busch", "Gina Hecht", "Bruce Nozick", "Sarah Silverman", "Laura Silverman", "Tristan Cunningham", "Leila Weisberg"]
 cast_count = 12
 +++

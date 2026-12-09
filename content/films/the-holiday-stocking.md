@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.15
+rating_count = 306
 cast = ["Nadine Ellis", "B.J. Britt", "Tamala Jones", "Exie Booker", "Karon Riley", "Mykelti Williamson", "Alireza Mirmontazeri", "Cheryl Vienna", "Lonzo Liggins", "Mary Fanning Driggs"]
 cast_count = 16
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 979
 cast = ["Lacey Chabert", "Tyler Hynes", "Sage Kitchen", "Greg Lawson", "Marla Renae", "Constance Marie", "Karen Barker", "Liana Shannon", "Chantelle Han", "Rae Farrer"]
 cast_count = 16
 +++

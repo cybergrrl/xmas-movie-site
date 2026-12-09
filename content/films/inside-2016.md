@@ -19,6 +19,7 @@ countries = ["France", "Spain", "United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.24
+rating_count = 4962
 cast = ["Rachel Nichols", "Laura Harring", "Ben Temple", "Gillian Apter", "Andrea Tivadar", "Craig Stevenson", "Stany Coppet", "Richard Felix", "Steve Howard", "Babou Cham"]
 cast_count = 14
 +++

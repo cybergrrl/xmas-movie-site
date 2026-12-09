@@ -19,6 +19,7 @@ countries = ["Denmark", "Finland", "Germany", "Ireland"]
 original_language = "Finnish"
 spoken_languages = ["Danish", "Finnish"]
 average_rating = 2.96
+rating_count = 1439
 cast = ["Matthew Whelan", "Emma Jenkins", "Paul Tylak", "Roger Gregg", "Dermot Magennis", "Aileen Mythen", "Lucy Smith", "Harry Weld-Moore", "Justin Daniels Anene", "Brenda McDonald"]
 cast_count = 21
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.76
+rating_count = 53104
 cast = ["Paige O'Hara", "Robby Benson", "Jerry Orbach", "David Ogden Stiers", "Bernadette Peters", "Tim Curry", "Haley Joel Osment", "Paul Reubens", "Angela Lansbury", "Frank Welker"]
 cast_count = 23
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 625
 cast = ["Paul Campbell", "Lyndie Greenwood", "Mila Jones", "Oliver Rice", "Robyn Bradley", "Jacqueline Samuda", "Raugi Yu"]
 cast_count = 7
 +++

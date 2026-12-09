@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.19
+rating_count = 1766
 cast = ["Ross Bagdasarian Jr.", "Janice Karman", "Frank Welker", "Charles Berendt", "R.J. Williams", "June Foray"]
 cast_count = 6
 +++

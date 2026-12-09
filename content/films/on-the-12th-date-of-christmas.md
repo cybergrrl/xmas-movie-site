@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 1829
 cast = ["Mallory Jansen", "Tyler Hynes", "Cherissa Richards", "Clare Filipow", "Jan Skene", "Ian Collins", "Zoe Fish", "Melissa Marie Elias", "Brynn Godenir", "Jay Koensgen"]
 cast_count = 18
 +++

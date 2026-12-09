@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.91
+rating_count = 3040
 cast = ["Ron Livingston", "Rachel Bilson", "Rob Riggle", "Arden Myrin", "Thomas Lennon", "Donald Faison", "Beverly D'Angelo", "David Wain", "Jack Jewkes", "Rhino Michaels"]
 cast_count = 18
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.17
+rating_count = 928
 cast = ["Mel Blanc"]
 cast_count = 1
 +++

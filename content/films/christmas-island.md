@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.5
+rating_count = 3492
 cast = ["Rachel Skarsten", "Andrew W. Walker", "Jefferson Brown", "Kate Drummond", "Peter MacNeill", "Lauren Hammersley", "Britt Loder", "Lincoln MacNeil", "Will Coombs", "Anthony L. Jackson"]
 cast_count = 14
 +++

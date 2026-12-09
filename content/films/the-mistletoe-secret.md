@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 607
 cast = ["Kellie Pickler", "Tyler Hynes", "Christopher Russell", "Adrian Neblett", "Beverley Elliott", "Kazumi Evans", "Patrick Duffy", "Mark Dozlaw", "Marlea Cleveland"]
 cast_count = 9
 +++

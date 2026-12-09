@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.15
+rating_count = 1623
 cast = ["Debbie Rochon", "Grant Kramer", "John Mowod", "Dawn Michelucci", "Savannah Calhoun", "Marilyn Eastman", "Julie Wallace Deklavon", "Christopher Boyle", "Terri Lewandowski", "Ed Lewandowski"]
 cast_count = 24
 +++

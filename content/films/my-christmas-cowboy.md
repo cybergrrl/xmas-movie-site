@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.73
+rating_count = 599
 cast = ["Amy Acker", "Luke Macfarlane", "Sara Canning", "Isaiah Haegert", "Danny Mac", "Havana Guppy", "Austin Trapp", "Kelsey Lopes", "Daylin Willis", "Peter Benson"]
 cast_count = 23
 +++

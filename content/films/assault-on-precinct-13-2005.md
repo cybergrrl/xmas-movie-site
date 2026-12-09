@@ -19,6 +19,7 @@ countries = ["United States", "France", "Canada"]
 original_language = "English"
 spoken_languages = ["Serbian", "English"]
 average_rating = 2.94
+rating_count = 24881
 cast = ["Ethan Hawke", "Laurence Fishburne", "John Leguizamo", "Maria Bello", "Ja Rule", "Drea de Matteo", "Matt Craven", "Brian Dennehy", "Gabriel Byrne", "Kim Coates"]
 cast_count = 39
 +++

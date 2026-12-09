@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.28
+rating_count = 10970
 cast = ["Meg Ryan", "David Duchovny", "Rob Gilchrist", "Will Reed", "Patricia Rouse", "Hal Liggett", "Jared Rogers"]
 cast_count = 7
 +++

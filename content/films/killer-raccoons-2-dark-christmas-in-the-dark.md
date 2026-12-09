@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 645
 cast = ["Yang Miller", "Mitch Rose", "Rusnico Canonigo Jr.", "Kasey Cooper", "Jay Hanna", "Sandy Irvine", "Arron Kinser", "Mike Kolar", "Ed Larson", "Nigel Lyons"]
 cast_count = 20
 +++

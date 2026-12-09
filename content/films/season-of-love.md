@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 1852
 cast = ["Dominique Provost-Chalkley", "Janelle Marie", "Jessica Clark", "Emily Goss", "Laur Allen", "Sandra Mae Frank", "Matthew Bridges", "Elana Krausz", "Carolyn Ratteray", "Carlin James"]
 cast_count = 33
 +++

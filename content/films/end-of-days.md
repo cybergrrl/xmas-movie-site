@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Italian"]
 average_rating = 2.74
+rating_count = 49977
 cast = ["Arnold Schwarzenegger", "Gabriel Byrne", "Robin Tunney", "Kevin Pollak", "CCH Pounder", "Derrick O'Connor", "David Weisenberg", "Rainer Judd", "Miriam Margolyes", "Udo Kier"]
 cast_count = 39
 +++

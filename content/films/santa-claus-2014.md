@@ -19,6 +19,7 @@ countries = ["Belgium", "France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.16
+rating_count = 1212
 cast = ["Tahar Rahim", "Victor Cabal", "Amélie Glenn", "Michaël Abiteboul", "Philippe Rebbot", "Annelise Hesme", "Jean-François Cayrey", "Djibril Gueye", "Naoufel Aliju", "Satya Dusaugey"]
 cast_count = 16
 +++

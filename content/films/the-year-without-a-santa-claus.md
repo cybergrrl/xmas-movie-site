@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.66
+rating_count = 40735
 cast = ["Shirley Booth", "Mickey Rooney", "Dick Shawn", "George S. Irving", "Bob McFadden", "Rhoda Mann", "Bradley Bolke", "Ron Marshall", "Colin Duffy", "Christine Winter"]
 cast_count = 10
 +++

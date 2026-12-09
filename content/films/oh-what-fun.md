@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Russian"]
 average_rating = 2.5
+rating_count = 81819
 cast = ["Michelle Pfeiffer", "Denis Leary", "Felicity Jones", "Chloë Grace Moretz", "Dominic Sessa", "Jason Schwartzman", "Rafaella Karnaby", "Drake Shehan", "Devery Jacobs", "Joan Chen"]
 cast_count = 68
 +++

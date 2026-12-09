@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.75
+rating_count = 470791
 cast = ["Rod Taylor", "J. Pat O'Malley", "Betty Lou Gerson", "Martha Wentworth", "Ben Wright", "Cate Bauer", "David Frankham", "Frederick Worlock", "Lisa Davis", "Tom Conway"]
 cast_count = 32
 +++

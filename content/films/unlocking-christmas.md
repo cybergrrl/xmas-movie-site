@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 706
 cast = ["Taylor Cole", "Steve Lund", "Elena Juatco", "Darryl Hinds", "Kathryn Greenwood", "Ron Lea", "Jennifer de Lucia", "Jinny Wong", "Brittany Drisdelle", "Alexandra Augustine"]
 cast_count = 17
 +++

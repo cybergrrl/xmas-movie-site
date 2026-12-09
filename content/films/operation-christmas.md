@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 398
 cast = ["Tricia Helfer", "Marc Blucas", "Lisa Durupt", "Gabrielle Rose", "Jill Teed", "Dee Jay Jackson", "Barclay Hope", "Megan Charpentier", "Brendon Zub", "Chelan Simmons"]
 cast_count = 10
 +++

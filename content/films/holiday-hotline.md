@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 1266
 cast = ["Emily Tennant", "Niall Matter", "Erik Athavale", "Sydney Sabiston", "Dan De Jaeger", "John B. Lowe", "Cora Matheson", "Myla Volk", "Jan Skene", "Michael Strickland"]
 cast_count = 23
 +++

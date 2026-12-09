@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 1.5
+rating_count = 2646
 cast = ["Bill Oberst Jr.", "Samantha Hoepfl", "Erica Soto", "Annette Lawless", "Angelina Leigh", "Richard Goteri", "A.J. Leslie", "Michael Mili", "Jay Dobyns", "Paul Ferm"]
 cast_count = 19
 +++

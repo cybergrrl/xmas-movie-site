@@ -18,6 +18,7 @@ runtime = 90
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.18
+rating_count = 224
 cast = ["Ernest Borgnine", "Katherine Helmond", "Juliette Goglia", "Richard Libertini", "Tracy Nelson", "Jamie Farr", "Quinn K. Redeker", "Timilee Romolini", "Justine Dorsey", "Tom Virtue"]
 cast_count = 15
 +++

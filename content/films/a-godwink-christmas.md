@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.97
+rating_count = 617
 cast = ["Kimberley Sustad", "Paul Campbell", "Kathie Lee Gifford", "Natalie Sharp", "Giles Panton", "Ryan Alexander McDonald", "Dolores Drake", "Kat Ruston", "Lucia Walters", "Jag Bal"]
 cast_count = 14
 +++

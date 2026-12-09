@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.3
+rating_count = 10156
 cast = ["Delroy Lindo", "Idris Elba", "Loretta Devine", "Chris Brown", "Keith D. Robinson", "Laz Alonso", "Columbus Short", "Sharon Leal", "Lauren London", "Lupe Ontiveros"]
 cast_count = 29
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.73
+rating_count = 10800
 cast = ["Lorenzo Music", "Thom Huge", "Gregg Berger", "Pat Carroll", "Pat Harrington Jr.", "David L. Lander", "Julie Payne"]
 cast_count = 7
 +++

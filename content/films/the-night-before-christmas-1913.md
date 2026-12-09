@@ -19,6 +19,7 @@ countries = ["Russia"]
 original_language = "Russian"
 spoken_languages = ["No Language"]
 average_rating = 3.28
+rating_count = 616
 cast = ["Ivan Mosjoukine", "Olga Obolenskaya", "Lidiya Tridenskaya", "Petr Lopuhin", "Aleksandr Kheruvimov", "Pavel Knorr", "Praskovya Maksimova", "A. Sorin"]
 cast_count = 8
 +++

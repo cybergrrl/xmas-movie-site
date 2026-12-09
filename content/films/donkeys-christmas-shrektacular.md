@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.69
+rating_count = 5900
 cast = ["Mike Myers", "Eddie Murphy", "Cameron Diaz", "Antonio Banderas", "Walt Dohrn", "Jon Hamm", "Jane Lynch", "Craig Robinson", "Cody Cameron", "Christopher Knights"]
 cast_count = 15
 +++

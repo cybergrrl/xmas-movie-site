@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.7
+rating_count = 2277
 cast = ["Jonathan Taylor Thomas", "Tom Bosley", "Jenna Elfman", "David L. Lander", "Howie Mandel", "Clea Montville", "David Hyde Pierce", "Jon Polito", "Marlon Wayans", "Trisha Yearwood"]
 cast_count = 19
 +++

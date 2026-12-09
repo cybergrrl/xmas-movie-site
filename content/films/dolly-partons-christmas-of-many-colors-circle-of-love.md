@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.26
+rating_count = 641
 cast = ["Alyvia Alyn Lind", "Dolly Parton", "Jennifer Nettles", "Ricky Schroder", "Gerald McRaney", "Kelli Berglund", "Hannah Nordberg", "Jane McNeill", "Stella Parton", "Kennedy Brice"]
 cast_count = 27
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.51
+rating_count = 5620
 cast = ["Genevieve Hannelius", "Tatiana Gudegast", "Marlowe Peyton", "Aidan Gemme", "Cheryl Ladd", "Danny Woodburn", "Richard Kind", "Josh Feldman", "Kaitlyn Maher", "George Newbern"]
 cast_count = 30
 +++

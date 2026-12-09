@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 2.66
+rating_count = 1958
 cast = ["Candace Cameron Bure", "Eion Bailey", "Natasha Bure", "Mark Deklin", "Cooper Johnson", "Walter Platz", "James Jamison", "Ben Olsen", "Jessica Villeneuve", "Natalie Salins"]
 cast_count = 19
 +++

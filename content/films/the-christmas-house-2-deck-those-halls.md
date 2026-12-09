@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.97
+rating_count = 1121
 cast = ["Robert Buckley", "Ana Ayora", "Jonathan Bennett", "Brad Harder", "Treat Williams", "Sharon Lawrence", "Michelle Harrison", "Matthew James Dowden", "Teryl Rothery", "Chris Gauthier"]
 cast_count = 12
 +++

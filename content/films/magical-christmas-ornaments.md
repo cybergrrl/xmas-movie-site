@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 2.84
+rating_count = 744
 cast = ["Jessica Lowndes", "Brendan Penny", "Tim Matheson", "Farah Merani", "Stephen Huszar", "Judah Katz", "Lindsay Leese", "Anthony Ulc", "Kristen Kurnik", "Hattie Kragten"]
 cast_count = 18
 +++

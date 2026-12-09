@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Spanish"
 spoken_languages = ["French", "Spanish"]
 average_rating = 2.99
+rating_count = 392
 cast = ["Ariel Castro", "Raquel Escribano", "Javier Montó", "Joan Prades", "Gustavo Salmerón", "Ricardo Trenor", "Irene Visedo"]
 cast_count = 7
 +++

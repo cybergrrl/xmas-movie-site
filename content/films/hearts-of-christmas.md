@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 452
 cast = ["Emilie Ullerup", "Kristoffer Polaha", "Sharon Lawrence", "Yan-Kay Crystal Lowe", "Nicholas Carella", "Rachel Hayward", "Bruce Dawson", "Kimberley Sustad", "Jay Hindle", "Brendon Zub"]
 cast_count = 11
 +++

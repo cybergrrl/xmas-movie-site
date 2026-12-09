@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 284
 cast = ["Jennifer Allanson", "Jim McDonald", "Brad Abramenko", "Emily Shanley"]
 cast_count = 4
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 320
 cast = ["Olivia Washington", "Will Adams", "Tina Lifford", "John Earl Jelks", "Opal Alladin", "Jill Knox", "Layla Capers", "Santana Jackson", "Dorcas Sowunmi", "Michael James Scott"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.58
+rating_count = 2568
 cast = ["Blake Woodruff", "Josh Holloway", "Sarah Wayne Callies", "Michael Rooker", "Julian Christopher", "Teryl Rothery", "Jennifer Shirley", "Tara Wilson", "Joel Edgerton", "John Kapelos"]
 cast_count = 17
 +++

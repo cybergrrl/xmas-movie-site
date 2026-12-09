@@ -18,6 +18,7 @@ runtime = 10
 countries = ["United States"]
 original_language = "English"
 average_rating = 3.16
+rating_count = 208
 cast = ["Susan Zizza", "Joseph Frustaci", "John Riley", "Don Jasmine"]
 cast_count = 4
 +++

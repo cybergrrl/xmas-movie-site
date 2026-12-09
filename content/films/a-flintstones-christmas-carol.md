@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.15
+rating_count = 2217
 cast = ["Henry Corden", "Jean Vander Pyl", "Frank Welker", "B.J. Ward", "Russi Taylor", "Don Messick", "John Stephenson", "Marsha Clark", "John Rhys-Davies", "Brian Cummings"]
 cast_count = 10
 +++

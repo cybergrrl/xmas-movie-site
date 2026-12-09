@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.97
+rating_count = 308
 cast = ["Katherine Barrell", "Stephen Huszar", "Paula Boudreau", "Ann Pornel", "Kent Sheridan", "Jonathan Langdon", "James Kall", "Vicki Kim", "Marcia Bennett", "Milton Barnes"]
 cast_count = 14
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.13
+rating_count = 274870
 cast = ["Kristen Stewart", "Mackenzie Davis", "Mary Steenburgen", "Victor Garber", "Alison Brie", "Mary Holland", "Dan Levy", "Burl Moseley", "Aubrey Plaza", "Sarayu Blue"]
 cast_count = 38
 +++

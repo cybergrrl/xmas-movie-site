@@ -19,6 +19,7 @@ countries = ["Australia"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.24
+rating_count = 281
 cast = ["Steve Le Marquand", "Darren Gilshenan", "Nicole Pastor", "Aaron Glenane", "Hannah Joy", "Damian Nixey", "Melissa Brattoni", "Kya Stewart", "George Burgess", "Trudy Ager"]
 cast_count = 10
 +++

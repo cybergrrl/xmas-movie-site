@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.76
+rating_count = 547
 cast = ["Amanda Schull", "Victor Webster", "Barbara Niven", "Verity Marks", "John B. Lowe", "Zachary Cox", "Alec Carlos", "Dutchess Cayetano", "Cherrel Bergen", "Keishon Joseph"]
 cast_count = 10
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.25
+rating_count = 513
 cast = ["Kate Lyn Sheil", "Keith Poulson", "Thomas Matthews", "William Jackson Harper", "Ismenia Mendes", "Joshua Leonard", "Allie Gallerani", "Isiah Whitlock Jr.", "Emily Mortimer", "Tone Tank"]
 cast_count = 53
 +++

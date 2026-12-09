@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 2.76
+rating_count = 401
 cast = ["Karen Cheryl", "Armand Meffre", "Emeric Chapuis", "Alexia Haudot", "Jeanne Herviale", "Dominique Hulin", "Hélène Ruby", "Jean-Louis Foulquier", "Baye Fall"]
 cast_count = 9
 +++

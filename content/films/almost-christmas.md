@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.08
+rating_count = 12043
 cast = ["Kimberly Elise", "Omar Epps", "Danny Glover", "John Michael Higgins", "Romany Malco", "Mo'Nique", "Nicole Ari Parker", "JB Smoove", "Gabrielle Union", "Jessie T. Usher"]
 cast_count = 38
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.08
+rating_count = 778
 cast = ["Michael Ironside", "Lisa Langlois", "Christopher Plummer", "Stefan Wodoslawsky", "Sean McCann", "Robert Morelli", "George Sperdakos", "Claire Rodger", "Eugene Clark", "James Bearden"]
 cast_count = 36
 +++

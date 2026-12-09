@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 316
 cast = ["Nicollette Sheridan", "Bart Johnson", "Amanda Foreman", "Sammi Hanratty", "Tristan Lake Leabu", "Olympia Dukakis", "Ian Short", "Roger Jerome", "Nathan Neorr", "Douglas Scott Sorenson"]
 cast_count = 28
 +++

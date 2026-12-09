@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.72
+rating_count = 2141
 cast = ["Tim Conner", "Johnny Counterfit", "Ron Tinsley", "The Streetcorner Singers"]
 cast_count = 4
 +++

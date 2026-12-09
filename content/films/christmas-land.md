@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.31
+rating_count = 1983
 cast = ["Nikki DeLoach", "Luke Macfarlane", "Maureen McCormick", "Richard Karn", "Chonda Pierce", "Cynthia Gibb"]
 cast_count = 6
 +++

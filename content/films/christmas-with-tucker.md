@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.14
+rating_count = 236
 cast = ["James Brolin", "Gage Munroe", "Josie Bissett", "Ron Lea", "Helen Colliander", "Jamie Lyle", "Jeff Smith", "Meghan Duffy", "John Tench", "Barbara Gordon"]
 cast_count = 10
 +++

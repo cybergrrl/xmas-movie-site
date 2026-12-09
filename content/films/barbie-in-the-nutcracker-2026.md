@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.51
+rating_count = 1869
 cast = ["Tim Curry", "Tatiana Varria", "America Young", "Ritesh Rajan", "Natalie Lashkari", "Alan Adelberg", "Cassandra Lee Morris", "Carla Renata", "Tara Sands", "Lisa Fuson"]
 cast_count = 13
 +++

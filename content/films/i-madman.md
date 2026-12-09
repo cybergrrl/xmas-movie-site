@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.11
+rating_count = 7744
 cast = ["Jenny Wright", "Clayton Rohner", "Randall William Cook", "Stephanie Hodge", "Michelle Jordan", "Vance Valencia", "Mary Baldwin", "Raf Nazario", "Bob Frank", "Bruce Wagner"]
 cast_count = 24
 +++

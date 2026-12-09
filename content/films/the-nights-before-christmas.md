@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.46
+rating_count = 811
 cast = ["Simon Phillips", "Sayla de Goede", "Kate Schroder", "Anne-Carolyne Binette", "Keegan Chambers", "Samantha De Benedet", "Michael Swatton", "Barry Kennedy", "Jennifer Willis", "Ray Chiasson"]
 cast_count = 20
 +++

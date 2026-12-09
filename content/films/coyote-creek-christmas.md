@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.77
+rating_count = 1023
 cast = ["Janel Parrish", "Ryan Paevey", "Cameron Bancroft", "Azriel Dalman", "Naomi King", "Dolores Drake", "Linda Minard", "Nimet Kanji", "Marc-Anthony Massiah", "Ana-Maria Alvarado"]
 cast_count = 13
 +++

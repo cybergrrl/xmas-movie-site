@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.65
+rating_count = 1984
 cast = ["Eva Bourne", "Chandler Massey", "Katherine Barrell", "Alex Hook", "Kate Drummond", "Jenny Raven", "Peter MacNeill", "Barbara Gordon", "Tom Hearn", "Victoria Maria"]
 cast_count = 10
 +++

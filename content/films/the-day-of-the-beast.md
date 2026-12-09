@@ -19,6 +19,7 @@ countries = ["Italy", "Spain"]
 original_language = "Spanish"
 spoken_languages = ["Spanish", "Italian"]
 average_rating = 3.69
+rating_count = 59258
 cast = ["Álex Angulo", "Santiago Segura", "Armando De Razza", "Terele Pávez", "Nathalie Seseña", "Maria Grazia Cucinotta", "Saturnino García", "Gianni Ippoliti", "Jaime Blanch", "David Pinilla"]
 cast_count = 46
 +++

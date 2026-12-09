@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 2.7
+rating_count = 710
 cast = ["Riele Downs", "Lizzy Greene", "Graeme McComb", "Panou", "Patricia Drake", "Matty Finochio"]
 cast_count = 6
 +++

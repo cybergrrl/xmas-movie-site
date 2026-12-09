@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.28
+rating_count = 75700
 cast = ["Jackie Vernon", "June Foray", "Billy De Wolfe", "Jimmy Durante", "Paul Frees", "Suzanne Davidson", "Greg Thomas"]
 cast_count = 7
 +++

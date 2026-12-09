@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 370
 cast = ["Katherine Barrell", "Alberto Frezza", "Lauren Bradley", "Christine Cattell", "Calix Miguel", "Lesley Mirza", "Josh Ssettuba", "Faith Wright", "Malcolm Stewart", "Nelson Wong"]
 cast_count = 23
 +++

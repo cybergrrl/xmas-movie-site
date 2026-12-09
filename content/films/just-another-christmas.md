@@ -19,6 +19,7 @@ countries = ["Brazil"]
 original_language = "Portuguese"
 spoken_languages = ["Portuguese"]
 average_rating = 3.33
+rating_count = 55250
 cast = ["Leandro Hassum", "Elisa Pinheiro", "Arianne Botelho", "Miguel Rômulo", "Louise Cardoso", "Levi Ferreira", "Danielle Winits", "Rodrigo Fagundes", "José Rubens Chachá", "Daniel Filho"]
 cast_count = 38
 +++

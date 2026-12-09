@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 2141
 cast = ["Vella Lovell", "Cheyenne Jackson", "Ana Gasteyer", "Rachel Dratch", "Ryan McPartlin", "Maya Rudolph", "Nils Hognestad", "Michael Benyaer", "Aaron Douglas", "Kwasi Thomas"]
 cast_count = 25
 +++

@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.39
+rating_count = 2109405
 cast = ["Johnny Depp", "Freddie Highmore", "David Kelly", "Helena Bonham Carter", "Noah Taylor", "Missi Pyle", "James Fox", "Deep Roy", "Christopher Lee", "Adam Godley"]
 cast_count = 49
 +++

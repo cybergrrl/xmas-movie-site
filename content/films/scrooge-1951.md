@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.83
+rating_count = 21812
 cast = ["Alastair Sim", "Mervyn Johns", "Glyn Dearman", "George Cole", "Brian Worth", "Michael Hordern", "Kathleen Harrison", "Rona Anderson", "Jack Warner", "Michael Dolan"]
 cast_count = 43
 +++

@@ -19,6 +19,7 @@ countries = ["Iceland", "Norway", "United Kingdom", "United States"]
 original_language = "Norwegian"
 spoken_languages = ["German", "Norwegian", "English"]
 average_rating = 3.26
+rating_count = 21913
 cast = ["Vegar Hoel", "Ørjan Gamst", "Jocelyn DeBoer", "Martin Starr", "Ingrid Haas", "Stig Frode Henriksen", "Kristoffer Joner", "Hallvard Holmen", "Amrita Acharia", "Derek Mears"]
 cast_count = 36
 +++

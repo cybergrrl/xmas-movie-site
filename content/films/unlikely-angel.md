@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 2640
 cast = ["Dolly Parton", "Roddy McDowall", "Allison Mack", "Eli Marienthal", "Brian Kerwin", "Maria del Mar"]
 cast_count = 6
 +++

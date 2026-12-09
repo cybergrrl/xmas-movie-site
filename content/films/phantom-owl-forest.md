@@ -19,6 +19,7 @@ countries = ["Estonia"]
 original_language = "Estonian"
 spoken_languages = ["Estonian"]
 average_rating = 3.51
+rating_count = 922
 cast = ["Paula Rits", "Siim Oskar Ots", "Jaan Rekkor", "Liis Lemsalu", "Priit Võigemast", "Mirtel Pohla", "Märt Pius", "Priit Pius", "Juhan Ulfsak", "Tambet Tuisk"]
 cast_count = 18
 +++

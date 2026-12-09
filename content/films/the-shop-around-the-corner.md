@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.18
+rating_count = 112375
 cast = ["Margaret Sullavan", "James Stewart", "Frank Morgan", "Joseph Schildkraut", "Sara Haden", "Felix Bressart", "William Tracy", "Inez Courtney", "Sarah Edwards", "Edwin Maxwell"]
 cast_count = 24
 +++

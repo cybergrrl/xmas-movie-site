@@ -18,6 +18,7 @@ runtime = 83
 countries = ["United States"]
 original_language = "English"
 average_rating = 2.61
+rating_count = 9163
 cast = ["Nyasha Hatendi", "Latarsha Rose", "Jon Daly", "Dale Dickey", "Jonny Berryman", "Bryan Billy Boone", "Caden Dragomer", "Alex Jayne Go", "Diane Sellers", "Cliff Weissman"]
 cast_count = 13
 +++

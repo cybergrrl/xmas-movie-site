@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 44539
 cast = ["Mike Myers", "Eddie Murphy", "Cameron Diaz", "Antonio Banderas", "Cody Cameron", "Conrad Vernon", "Aron Warner", "Christopher Knights", "Gary Trousdale", "Susan Fitzer"]
 cast_count = 15
 +++

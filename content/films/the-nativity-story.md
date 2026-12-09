@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Portuguese"]
 average_rating = 3.16
+rating_count = 7054
 cast = ["Keisha Castle-Hughes", "Oscar Isaac", "Hiam Abbass", "Shaun Toub", "Ciarán Hinds", "Shohreh Aghdashloo", "Stanley Townsend", "Alexander Siddig", "Nadim Sawalha", "Ériq Ebouaney"]
 cast_count = 45
 +++

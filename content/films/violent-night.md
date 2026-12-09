@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Portuguese", "Spanish"]
 average_rating = 3.01
+rating_count = 318785
 cast = ["David Harbour", "John Leguizamo", "Beverly D'Angelo", "Alex Hassell", "Alexis Louder", "Edi Patterson", "Cam Gigandet", "Leah Brady", "André Eriksen", "Brendan Fletcher"]
 cast_count = 47
 +++

@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 416
 cast = ["Erin Galway-Kendrick", "Liam Neeson", "Robert James-Collier", "Suranne Jones", "Bronagh Waugh", "Pierce Brosnan", "Julian Fellowes", "Kylie Minogue", "Paula Malcomson", "Terry Bamber"]
 cast_count = 54
 +++

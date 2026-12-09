@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 1022
 cast = ["Brett Dalton", "Aimee Teegarden", "Lolita Davidovich", "Steve Bacic", "Martin Roach", "Nancy Sorel", "Cassandra Potenza", "Beverly Ndukwu", "Heidi Fielek", "Danika Frederick"]
 cast_count = 15
 +++

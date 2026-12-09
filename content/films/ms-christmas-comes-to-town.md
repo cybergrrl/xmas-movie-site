@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.11
+rating_count = 367
 cast = ["Erica Durance", "Brennan Elliott", "Barbara Niven", "Chris Gauthier", "Mark Brandon", "Judith Maxie", "Corina Akeson", "Janelle Beadall", "Matthew Del Bel Belluz", "Tim Dixon"]
 cast_count = 10
 +++

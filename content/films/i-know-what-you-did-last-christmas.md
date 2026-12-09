@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.16
+rating_count = 812
 cast = ["Helen Baird", "Dan Robins", "Ashley Bedford", "Leona Clarke", "Connor Horrigan", "Alfie Manser", "Julia Quayle", "Shayli Reagan", "Lauren Staerck", "Katrina Todd"]
 cast_count = 10
 +++

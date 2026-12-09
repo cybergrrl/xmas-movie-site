@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.37
+rating_count = 1586
 cast = ["Lacey Chabert", "Brendan Penny", "Sherry Miller", "Art Hindle", "Anna Hardwick", "Morgan David Jones", "Mark Wiebe", "Steve Belford", "Genevieve Kang", "Robinne Fanfair"]
 cast_count = 15
 +++

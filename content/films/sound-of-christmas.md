@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.06
+rating_count = 255
 cast = ["Lindy Booth", "Robin Dunne", "Micah Kalisch", "Kim Roberts", "Jennifer Gibson", "Farrah Aviva", "Derek McGrath", "Damon Runyan", "Dale Whibley"]
 cast_count = 9
 +++

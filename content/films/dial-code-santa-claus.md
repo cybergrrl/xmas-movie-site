@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.34
+rating_count = 13396
 cast = ["Brigitte Fossey", "Louis Ducreux", "Patrick Floersheim", "Alain Lalanne", "François-Eric Gendron", "Stéphane Legros", "Franck Capillery", "Nicole Raucher", "Gédéon", "Charles de Feral"]
 cast_count = 19
 +++

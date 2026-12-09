@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 617
 cast = ["Tamera Mowry-Housley", "B.J. Britt", "Elijah-Justus Lewis", "Teryl Rothery", "Matthew James Dowden", "Lossen Chambers", "Bobby Stewart", "Tom Pickett", "Tim Beckmann", "Mariesa Crouse"]
 cast_count = 21
 +++

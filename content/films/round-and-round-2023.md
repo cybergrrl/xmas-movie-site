@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.41
+rating_count = 4268
 cast = ["Vic Michaelis", "Bryan Greenberg", "Rick Hoffman", "David Attar", "David Epstein", "Marnie Mahannah", "Amitai Marmorstein", "Miles Marthaller", "Nicole Oliver", "Paula Shaw"]
 cast_count = 19
 +++

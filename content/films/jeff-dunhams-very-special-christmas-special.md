@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.07
+rating_count = 1228
 cast = ["Jeff Dunham", "Brian Haner"]
 cast_count = 2
 +++

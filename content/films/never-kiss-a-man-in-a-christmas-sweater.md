@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 2.76
+rating_count = 1136
 cast = ["Ashley Williams", "Niall Matter", "Lisa MacFadden", "Brendon Zub", "Bethel Lee", "Matthew MacCaull", "Kayden Magnuson", "Calix Fraser", "Parker McLellan", "Jarrod Evanyshyn"]
 cast_count = 20
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Italian"]
 average_rating = 3.24
+rating_count = 1791
 cast = ["John Barrymore", "Billie Burke", "David Manners", "Katharine Hepburn", "Paul Cavanagh", "Henry Stephenson", "Gayle Evers", "Elizabeth Patterson", "Bramwell Fletcher", "Dick French"]
 cast_count = 13
 +++

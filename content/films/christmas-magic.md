@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.07
+rating_count = 289
 cast = ["Kiara Glasco", "Lindy Booth", "Paul McGillion", "Derek McGrath", "Jackie English", "Tricia Braun", "Barbara Gordon", "Marqus Bobesich", "Don Allison", "Louise Nicol"]
 cast_count = 14
 +++

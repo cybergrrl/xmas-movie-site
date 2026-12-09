@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.37
+rating_count = 234
 cast = ["John Nesbitt", "Paul Guilfoyle", "Dorothy Vaughan", "Walter Baldwin", "Connie Leon", "Henry Sylvester", "Roger Gray", "Sam Ash", "Ben Hall", "Joseph P. Mack"]
 cast_count = 10
 +++

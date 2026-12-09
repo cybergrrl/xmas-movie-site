@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.31
+rating_count = 3701
 cast = ["John Cleese", "Munro Chambers", "Kim Rhodes", "Jan Skene", "Candace Smith", "Robert Picardo", "Curtis Armstrong", "Kyle Massey", "John O'Hurley", "Ryan Miller"]
 cast_count = 18
 +++

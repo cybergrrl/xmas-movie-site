@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.77
+rating_count = 1085
 cast = ["Suranne Jones", "Taj Atwal", "Nish Kumar", "Jo Brand", "Jonty Stephens", "Ian Ashpitel", "Rosie Cavaliero", "Mark Benton", "Alex Carter", "Kirsty Averton"]
 cast_count = 36
 +++

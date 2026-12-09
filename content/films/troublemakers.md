@@ -19,6 +19,7 @@ countries = ["Germany", "Italy", "United States"]
 original_language = "Italian"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 3164
 cast = ["Terence Hill", "Bud Spencer", "Boots Southerland", "Ruth Buzzi", "Neil Summers", "Michael Huddleston", "Anne Kasprik", "Eva Haßmann", "Ron Carey", "Fritz Sperberg"]
 cast_count = 42
 +++

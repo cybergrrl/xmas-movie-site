@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.14
+rating_count = 679
 cast = ["Brooke D'Orsay", "Kristoffer Polaha", "Max Archibald", "Chad Willett", "Nathan Lynn", "Greg Rogers", "Cheyenne Rouleau", "Jovanna Huguet", "Camille Sullivan", "Robert Leaf"]
 cast_count = 19
 +++

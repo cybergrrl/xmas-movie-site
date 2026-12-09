@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.15
+rating_count = 3517346
 cast = ["Daniel Radcliffe", "Rupert Grint", "Emma Watson", "Robbie Coltrane", "Michael Gambon", "Gary Oldman", "David Thewlis", "Timothy Spall", "Alan Rickman", "Tom Felton"]
 cast_count = 59
 +++

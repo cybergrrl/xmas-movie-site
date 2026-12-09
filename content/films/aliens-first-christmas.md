@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 438
 cast = ["G. Brian Reynolds", "Brett Sears", "Rachel Rutledge", "Will Gould", "Russ Harris"]
 cast_count = 5
 +++

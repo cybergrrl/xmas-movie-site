@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 4627
 cast = ["Hallee Hirsh", "Spencer Breslin", "Hallie Todd", "Brenda Song", "John Salley", "Susan Ruttan", "John B. Lowe", "Greg Kean", "Jason Schombing", "Bill Fagerbakke"]
 cast_count = 24
 +++

@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["German", "Italian"]
 average_rating = 3.91
+rating_count = 145119
 cast = ["David Hemmings", "Daria Nicolodi", "Gabriele Lavia", "Macha Méril", "Eros Pagni", "Giuliana Calandra", "Piero Mazzinghi", "Glauco Mauri", "Clara Calamai", "Aldo Bonamano"]
 cast_count = 32
 +++

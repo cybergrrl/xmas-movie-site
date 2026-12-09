@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.94
+rating_count = 311
 cast = ["Ashleigh Murray", "Luke James", "Loretta Devine", "Michelle Williams", "Basil Wallace", "Brian Patrick Whitted", "Tia Streaty", "Phillip Simon Lynch", "Hannah Black", "Ashley Tru Ward"]
 cast_count = 18
 +++

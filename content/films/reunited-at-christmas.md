@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 498
 cast = ["Nikki DeLoach", "Mike Faiola", "Eileen Pedde", "Andrew Airlie", "Lisa Durupt", "Noel Johansen", "Tim Bissett", "Trish Allen", "Candus Churchill", "Glynis Davies"]
 cast_count = 17
 +++

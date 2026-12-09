@@ -19,6 +19,7 @@ countries = ["Germany", "Austria"]
 original_language = "German"
 spoken_languages = ["German"]
 average_rating = 3.52
+rating_count = 1292
 cast = ["Martina Gedeck", "Inge Konradi", "Johanna von Koczian", "Mona Seefried", "Erwin Steinhauer", "Gregor Bloéb", "Mariella Hahn", "Thomas Beyrhofer", "Nina Proll", "Barbara Demmer"]
 cast_count = 16
 +++

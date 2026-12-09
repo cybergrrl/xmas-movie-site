@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.07
+rating_count = 701
 cast = ["Janel Parrish", "Daniel Lissing", "Jennifer Oleksiuk", "Gabrielle Rose", "Casey Manderson", "Steve Makaj", "Nat Buchanan", "Eric Yue", "Dhirendra", "Terence Kelly"]
 cast_count = 15
 +++

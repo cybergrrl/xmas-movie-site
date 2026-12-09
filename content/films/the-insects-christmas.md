@@ -19,4 +19,5 @@ countries = ["Russia"]
 original_language = "Russian"
 spoken_languages = ["No Language"]
 average_rating = 3.57
+rating_count = 2948
 +++

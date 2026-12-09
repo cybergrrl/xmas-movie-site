@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 785
 cast = ["Brooke D'Orsay", "Jake Epstein", "Haven Gin", "Juliette Hawk", "David Julian Hirsh", "Curtis Lovell", "Ryder Miller", "Shaye Quinn", "Marika Siewert", "Samaya Stark"]
 cast_count = 16
 +++

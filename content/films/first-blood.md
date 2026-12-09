@@ -19,6 +19,7 @@ countries = ["United States", "Netherlands Antilles"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.87
+rating_count = 373767
 cast = ["Sylvester Stallone", "Richard Crenna", "Brian Dennehy", "Bill McKinney", "Jack Starrett", "Michael Talbott", "Chris Mulkey", "John McLiam", "Alf Humphreys", "David Caruso"]
 cast_count = 39
 +++

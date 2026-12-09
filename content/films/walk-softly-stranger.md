@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.21
+rating_count = 809
 cast = ["Joseph Cotten", "Alida Valli", "Spring Byington", "Paul Stewart", "Jack Paar", "Jeff Donnell", "John McIntire", "Howard Petrie", "Frank Puglia", "Esther Dale"]
 cast_count = 40
 +++

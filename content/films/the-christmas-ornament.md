@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.07
+rating_count = 428
 cast = ["Kellie Martin", "Cameron Mathison", "Jewel Staite", "Laura Mennell", "Brendan Meyer", "Nicole Oliver", "Gwynyth Walsh", "Linda Darlow", "Matthew Kevin Anderson", "Cole Vigue"]
 cast_count = 15
 +++

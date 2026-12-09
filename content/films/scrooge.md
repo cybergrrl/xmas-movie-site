@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "No Language"
 spoken_languages = ["No Language"]
 average_rating = 3.15
+rating_count = 216
 cast = ["Seymour Hicks", "Leedham Bantock", "William Lugg", "Ellaline Terriss", "Dorothy Buckstone", "J.C. Buckstone", "Leonard Calvert", "Osborne Adair", "Adela Measor"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 497
 cast = ["Julia Stiles", "Alex Moffat", "Caroline Rhea", "Kennedy Moyer", "Ben Lewis Doherty", "Mena Suvari", "Al Roker", "David Cross", "Stephen Root", "Blake Sennett"]
 cast_count = 29
 +++

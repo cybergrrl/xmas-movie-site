@@ -19,6 +19,7 @@ countries = ["United States", "Germany"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.14
+rating_count = 16829
 cast = ["Edward Norton", "Jon Voight", "Colin Farrell", "Noah Emmerich", "Jennifer Ehle", "John Ortiz", "Frank Grillo", "Shea Whigham", "Lake Bell", "Carmen Ejogo"]
 cast_count = 98
 +++

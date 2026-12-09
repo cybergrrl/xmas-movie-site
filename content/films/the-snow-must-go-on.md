@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 697
 cast = ["Heather Hemmens", "Corey Cott", "Kaelyn Yoon-MacRae", "Stephanie Sy", "Sal Tait", "Samantha Kendrick", "Rodrigo Beilfuss", "Sullivan McIntyre", "Emily Leung", "Dan De Jaeger"]
 cast_count = 25
 +++

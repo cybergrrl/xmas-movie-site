@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 620
 cast = ["Rachel Boston", "Pascal Lamothe-Kipnes", "Matthew James Dowden", "Max Lloyd-Jones", "Tanner Novlan", "Peter Benson", "Logan Carriere", "Beverley Elliott", "Georgia Waters", "Sabrina Larsen"]
 cast_count = 11
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 557
 cast = ["David Blue", "Jax Connolly", "Ashley Jones", "Preston James Hillier", "Paul Boesing", "Melanie Recker", "Scott Crouse", "Linda Cutts", "Mary Husar", "Tricia Nangkal"]
 cast_count = 19
 +++

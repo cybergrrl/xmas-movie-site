@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.15
+rating_count = 6392
 cast = ["Hunter King", "Tyler Hynes", "Ed Begley Jr.", "Megyn Price", "Diedrich Bader", "Christine Ebersole", "Richard Riehle", "Jamie Addison", "Donna Kelce", "Abraham Benrubi"]
 cast_count = 41
 +++

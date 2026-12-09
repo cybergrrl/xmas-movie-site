@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.77
+rating_count = 275
 cast = ["Brittany Bristow", "Olivier Renaud", "Elisa King", "Justin Nurse", "Jillian Rees-Brown", "Colin Furlong", "Tarun Subramanian", "Nicole Underhay", "Eliza King"]
 cast_count = 9
 +++

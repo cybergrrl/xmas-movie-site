@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.37
+rating_count = 458
 cast = ["Bea Miller", "Neil Patrick Harris", "Jennifer Love Hewitt", "Alfred Molina", "Robb Pruitt", "Andrew Cherry", "Taylor Hay", "Michael Buscemi"]
 cast_count = 8
 +++

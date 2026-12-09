@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.42
+rating_count = 149711
 cast = ["Jennifer Garner", "Ed Helms", "Emma Myers", "Brady Noon", "Rita Moreno", "Matthias Schweighöfer", "Vanessa Carrasco", "Cyrus Arnold", "Ilia Isorelýs Paulino", "Xosha Roquemore"]
 cast_count = 69
 +++

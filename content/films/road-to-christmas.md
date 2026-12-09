@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 1389
 cast = ["Jessy Schram", "Chad Michael Murray", "Teryl Rothery", "Matreya Scarrwener", "Jeff Gonek", "Cardi Wong", "Rebekah Asselstine", "Marlie Collins", "Alisson Amigo", "BJ Harrison"]
 cast_count = 21
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 1032
 cast = ["Tyler Hynes", "Holland Roden", "Steve Bacic", "Brent Stait", "Karen Kruper", "Jay Hindle", "Iris Quinn", "Carey Feehan", "Jason Burkart", "Meghan Gardiner"]
 cast_count = 31
 +++

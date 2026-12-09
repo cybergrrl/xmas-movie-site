@@ -19,6 +19,7 @@ countries = ["Germany", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.61
+rating_count = 140521
 cast = ["Ryan Reynolds", "Amy Smart", "Anna Faris", "Chris Klein", "Christopher Rodriguez Marquette", "Julie Hagerty", "Amy Matysio", "Giacomo Beltrami", "Fred Ewanuick", "Wendy Anderson"]
 cast_count = 52
 +++

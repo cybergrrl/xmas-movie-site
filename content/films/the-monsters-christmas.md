@@ -19,6 +19,7 @@ countries = ["New Zealand"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.13
+rating_count = 507
 cast = ["Lucy McGrath", "Paul Farrell", "Lee Hatherly", "Paul Jenden", "Jane Waddell", "Roger Page", "Ingrid Prosser", "Michael Wilson", "Bernard Kearns", "Jeremy Stephens"]
 cast_count = 10
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.2
+rating_count = 1370
 cast = ["Shelby Allison Brown", "Callie Bussell", "June Tuss", "Karen M. Chan", "Stacey Lee Powell", "Kendahl Landreth", "Jordan Myrick", "Caitlin McWethy"]
 cast_count = 8
 +++

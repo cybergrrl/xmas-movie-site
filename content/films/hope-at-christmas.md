@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 556
 cast = ["Scottie Thompson", "Ryan Paevey", "Erica Tremblay", "Colleen Winton", "Jan Bos", "Juliana Wimbles", "Chris Shields", "Dakota Guppy", "Nelson Wong", "Katey Hoffman"]
 cast_count = 13
 +++

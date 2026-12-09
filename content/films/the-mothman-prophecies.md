@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 62084
 cast = ["Richard Gere", "Laura Linney", "Will Patton", "Debra Messing", "David Eigenberg", "Alan Bates", "Lucinda Jenney", "Nesbitt Blaisdell", "Bill Laing", "Dan Callahan"]
 cast_count = 34
 +++

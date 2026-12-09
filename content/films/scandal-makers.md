@@ -19,6 +19,7 @@ countries = ["South Korea"]
 original_language = "Korean"
 spoken_languages = ["Korean"]
 average_rating = 3.43
+rating_count = 4454
 cast = ["Cha Tae-hyun", "Park Bo-young", "Wang Seok-hyeon", "Hwang Woo-seul-hye", "Im Ji-gyu", "Lim Seung-dae", "Jung Won-joong", "Kim Ki-bang", "Park Young-seo", "Kim Hye-jin"]
 cast_count = 27
 +++

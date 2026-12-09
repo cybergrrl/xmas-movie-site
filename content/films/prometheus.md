@@ -19,6 +19,7 @@ countries = ["United States", "United Kingdom"]
 original_language = "English"
 spoken_languages = ["Gaelic", "English"]
 average_rating = 3.32
+rating_count = 802464
 cast = ["Noomi Rapace", "Michael Fassbender", "Charlize Theron", "Idris Elba", "Guy Pearce", "Logan Marshall-Green", "Sean Harris", "Rafe Spall", "Emun Elliott", "Benedict Wong"]
 cast_count = 45
 +++

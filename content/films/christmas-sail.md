@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 657
 cast = ["Katee Sackhoff", "Patrick Sabongui", "Terry O'Quinn", "Lossen Chambers", "Emma Oliver", "Sunita Prasad", "Jason McKinnon", "Tosca Baggoo", "Paula Giroday", "Sheila Tyson"]
 cast_count = 14
 +++

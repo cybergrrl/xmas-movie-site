@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Portuguese", "Spanish"]
 average_rating = 2.85
+rating_count = 3353
 cast = ["Michael Sheen", "Cary Elwes", "Nathalie Emmanuel", "Katherine Kelly", "Phyllis Logan", "Anna Lundberg", "John Thomson", "Mia McKenna-Bruce", "Sophie Simnett", "Robin Askwith"]
 cast_count = 25
 +++

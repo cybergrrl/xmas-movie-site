@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.28
+rating_count = 571
 cast = ["Maria Olsen", "Anna Harr", "Katie Peabody", "Amelia Haberman", "Shannyn Hall", "Luke Waxman", "Linda Cushma", "Noah Clark", "Michael Harrelson", "Ethan Drew"]
 cast_count = 20
 +++

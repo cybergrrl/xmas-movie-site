@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["Italian", "English"]
 average_rating = 2.54
+rating_count = 1655
 cast = ["Rob Lowe", "Kimberly Williams-Paisley", "Max Morrow", "Maria del Mar", "Hugh Thompson", "Dorian Harewood", "Shirley Douglas", "Amber Marshall", "Geoff Herod"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.22
+rating_count = 515
 cast = ["Nikki DeLoach", "April Telek", "Lucas Bryant", "Matt Hamilton", "Alison Wandzura", "Daphne Hoskins", "Aias Dalman"]
 cast_count = 7
 +++

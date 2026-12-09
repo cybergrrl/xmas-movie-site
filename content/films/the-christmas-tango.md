@@ -19,6 +19,7 @@ countries = ["Greece"]
 original_language = "Greek"
 spoken_languages = ["Greek"]
 average_rating = 3.4
+rating_count = 1115
 cast = ["Giannis Bezos", "Yannis Stankoglou", "Antinoos Albanis", "Vicky Papadopoulou", "Eleni Kokkidou", "Vassilis Risvas", "Vasilis Papadimitriou", "Foivos Kontogiannis", "Giorgos Papageorgiou", "Vangelis Romnios"]
 cast_count = 15
 +++

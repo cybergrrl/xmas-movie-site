@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.2
+rating_count = 20170
 cast = ["Robert Davi", "Claudia Christian", "Michael Lerner", "Bruce Campbell", "Laurene Landon", "Robert Z'Dar", "Clarence Williams III", "Leo Rossi", "Lou Bonacki", "Paula Trickey"]
 cast_count = 52
 +++

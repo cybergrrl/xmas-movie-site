@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.24
+rating_count = 251
 cast = ["Axelle Charvoz", "Kad Merad"]
 cast_count = 2
 +++

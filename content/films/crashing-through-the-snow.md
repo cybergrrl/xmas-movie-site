@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 3.05
+rating_count = 1001
 cast = ["Amy Acker", "Warren Christie", "Summer H. Howell", "Erik Athavale", "Kristian Bruun", "Andrea del Campo", "Brooke Nevin", "Myla Volk", "Jan Skene", "Nicolette Ahow"]
 cast_count = 15
 +++

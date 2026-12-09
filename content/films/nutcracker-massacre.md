@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.2
+rating_count = 825
 cast = ["Patrick Bergin", "Beatrice Fletcher", "Julie Stevens", "May Kelly", "Stephen Staley", "Tony Goodall", "Christophe Monplaisir", "Chrissie Wunna", "Kelly Rian Sanson", "Elspeth Foster"]
 cast_count = 12
 +++

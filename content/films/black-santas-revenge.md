@@ -18,6 +18,7 @@ runtime = 21
 countries = ["United States"]
 original_language = "English"
 average_rating = 3.27
+rating_count = 205
 cast = ["Ken Foree", "David F. Walker", "Todd A. Robinson", "Gracie Starr", "Danny Bruno", "Doug Baum", "Todd E. Freeman", "Von Porter"]
 cast_count = 8
 +++

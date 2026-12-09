@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.59
+rating_count = 4020
 cast = ["Warren William", "May Robson", "Guy Kibbee", "Glenda Farrell", "Ned Sparks", "Walter Connolly", "Jean Parker", "Nat Pendleton", "Barry Norton", "Halliwell Hobbes"]
 cast_count = 32
 +++

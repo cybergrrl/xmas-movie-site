@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.12
+rating_count = 1205
 cast = ["Meredith Thomas", "Jill Awbrey", "Gigi Gustin", "Bill Moseley", "Sheila Ball", "Stephon Strickland", "Moriah N. Boone", "Jenna Kanell", "Philip Estrin", "Joseph \"Jojo\" Martinez"]
 cast_count = 28
 +++

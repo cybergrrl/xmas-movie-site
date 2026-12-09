@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.6
+rating_count = 1821
 cast = ["Lacey Chabert", "Lea Coco", "Jonathan Adams", "Brenden Sunderland", "Lara Gilchrist", "Lane Edwards", "Jill Morrison", "Brenda Crichlow", "Ava Grace Cooper", "Mar Andersons"]
 cast_count = 20
 +++

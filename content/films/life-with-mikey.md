@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 4878
 cast = ["Michael J. Fox", "Nathan Lane", "Cyndi Lauper", "David Krumholtz", "David Huddleston", "Christina Vidal Mitchell", "Victor Garber", "Frances Chaney", "Kathryn Grody", "Mary Alice"]
 cast_count = 81
 +++

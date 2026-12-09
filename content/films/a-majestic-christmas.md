@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 261
 cast = ["Jerrika Hinton", "Christian Vincent", "Helena Marie", "Christopher Hayes", "Karen Glave", "Kevin Hanchard", "Matthew Gagnon", "Ellen David", "Trevor Hayes", "Mylène Dinh-Robic"]
 cast_count = 12
 +++

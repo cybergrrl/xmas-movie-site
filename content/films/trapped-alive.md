@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.51
+rating_count = 1380
 cast = ["Alex Kubik", "Elizabeth Kent", "Cameron Mitchell", "Mark Witsken", "Sullivan Hester", "Michael Nash", "Laura Kalison", "Paul Dean", "Jay Leggett", "Randy Powell"]
 cast_count = 10
 +++

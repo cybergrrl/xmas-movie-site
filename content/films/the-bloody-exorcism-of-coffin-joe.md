@@ -19,6 +19,7 @@ countries = ["Brazil"]
 original_language = "Portuguese"
 spoken_languages = ["Portuguese"]
 average_rating = 3.6
+rating_count = 2689
 cast = ["José Mojica Marins", "Jofre Soares", "Walter Stuart", "Geórgia Gomide", "Adriano Stuart", "Wanda Kosmo", "Alcione Mazzeo", "Marcelo Picchi", "Ariane Arantes", "Merisol Marins"]
 cast_count = 13
 +++

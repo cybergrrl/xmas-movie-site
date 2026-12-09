@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 774
 cast = ["Ginna Claire Mason", "Jordan Litz", "Stephanie Sy", "Paul Essiembre", "Gino Anania", "John B. Lowe", "Charlotte d'Amboise", "Diana Botelho-Urbanski", "Juliette Schroeder", "Harry Nelken"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 231
 cast = ["Tom Arnold", "Candace Cameron Bure", "Christopher Wiehl", "Barbara Niven", "Matt Walton", "Allan F. Nicholls", "Kaily Smith Westbrook", "Heather Remick", "Bruce Bouchard", "Richard Waterhouse"]
 cast_count = 18
 +++

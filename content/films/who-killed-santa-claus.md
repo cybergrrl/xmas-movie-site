@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.44
+rating_count = 833
 cast = ["Harry Baur", "Renée Faure", "Robert Le Vigan", "Raymond Rouleau", "Michel François", "Bernard Daydé", "Marie-Hélène Dasté", "Jean Brochard", "Marcel Pérès", "Fernand Ledoux"]
 cast_count = 21
 +++

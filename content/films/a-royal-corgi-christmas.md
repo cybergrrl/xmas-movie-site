@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.39
+rating_count = 1391
 cast = ["Hunter King", "Jordan Renzo", "Sharon Coade", "Sam McGovern", "Julie Lamberton", "Shane Lennon", "Susannah De Wrixon", "Frank Smith", "Erin McGathy", "Aaron Kane"]
 cast_count = 16
 +++

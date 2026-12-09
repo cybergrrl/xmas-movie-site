@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.65
+rating_count = 3055
 cast = ["Malcolm Barrett", "Lyndie Greenwood", "Jonah Ray Rodrigues", "Felicia Day", "Gavin Stenhouse", "Wil Wheaton", "Rachel Bloom", "Motoki Maxted", "Amir Talai", "Laurel Toupal"]
 cast_count = 19
 +++

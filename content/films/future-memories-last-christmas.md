@@ -19,6 +19,7 @@ countries = ["Japan"]
 original_language = "Japanese"
 spoken_languages = ["Japanese"]
 average_rating = 3.49
+rating_count = 282
 cast = ["Shizuka Kudo", "Misa Shimizu", "David Ito", "Motoya Izumi", "Toshiaki Karasawa", "Fujiko F. Fujio", "Isao Hashizume", "Ichirôta Miyakawa", "Kimie Shingyoji", "Tsuyoshi Ujiki"]
 cast_count = 17
 +++

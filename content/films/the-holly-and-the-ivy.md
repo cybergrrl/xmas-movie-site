@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.53
+rating_count = 2325
 cast = ["Ralph Richardson", "Celia Johnson", "Margaret Leighton", "Denholm Elliott", "John Gregson", "Hugh Williams", "Margaret Halstan", "Maureen Delaney", "William Hartnell", "Robert Flemyng"]
 cast_count = 13
 +++

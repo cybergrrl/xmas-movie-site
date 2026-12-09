@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 2.08
+rating_count = 1626
 cast = ["Jessica Lowndes", "Daniel Lissing", "Adam Hurtig", "Farrah Aviva", "Samantha Kendrick", "Paul Essiembre", "Michael Strickland", "Jan Skene", "Kenton Dyck", "Rayne Galay"]
 cast_count = 11
 +++

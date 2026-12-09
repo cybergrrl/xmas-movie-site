@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 3.87
+rating_count = 3208588
 cast = ["Macaulay Culkin", "Joe Pesci", "Daniel Stern", "John Heard", "Roberts Blossom", "Catherine O'Hara", "Angela Goethals", "Devin Ratray", "Gerry Bamman", "Hillary Wolf"]
 cast_count = 62
 +++

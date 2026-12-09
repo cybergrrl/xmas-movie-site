@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Japanese"]
 average_rating = 2.11
+rating_count = 43240
 cast = ["Robert John Burke", "Nancy Allen", "Rip Torn", "John Castle", "Jill Hennessy", "CCH Pounder", "Mako", "Robert DoQui", "Remy Ryan Hernandez", "Bruce Locke"]
 cast_count = 59
 +++

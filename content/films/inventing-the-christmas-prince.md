@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 447
 cast = ["Tamera Mowry-Housley", "Ronnie Rowe", "Isabel Birch", "Nathanael Vass", "Dan Zukovic", "Mercedes Blanche", "Mark Brandon", "Brady Droulis", "Caitlin Stryker"]
 cast_count = 9
 +++

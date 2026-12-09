@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.36
+rating_count = 52505
 cast = ["Joe Spinell", "Caroline Munro", "Abigail Clayton", "Denise Spagnuolo", "Billy Spagnuolo", "Kelly Piper", "Sharon Mitchell", "Rita Montone", "Hyla Marrow", "Tom Savini"]
 cast_count = 29
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.82
+rating_count = 46404
 cast = ["John Cho", "Kal Penn", "Paula Garcés", "Neil Patrick Harris", "Elias Koteas", "Danneel Ackles", "Thomas Lennon", "Jake Johnson", "Danny Trejo", "Austin Bickel"]
 cast_count = 78
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 349
 cast = ["Chaley Rose", "Rome Flynn", "Chiara Zanni", "Lane Edwards", "Teryl Rothery", "Mike Dopud", "Brenda Crichlow", "Reese Alexander", "Alex Zahara", "Audrey Wise Alvarez"]
 cast_count = 14
 +++

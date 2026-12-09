@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.63
+rating_count = 62769
 cast = ["Katie Cassidy", "Michelle Trachtenberg", "Mary Elizabeth Winstead", "Oliver Hudson", "Lacey Chabert", "Kristen Cloke", "Andrea Martin", "Yan-Kay Crystal Lowe", "Karin Konoval", "Robert Mann"]
 cast_count = 36
 +++

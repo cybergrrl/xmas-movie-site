@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.34
+rating_count = 5210
 cast = ["Jane Levy", "Skylar Astin", "Alex Newell", "John Clarence Stewart", "Andrew Leeds", "Alice Lee", "Michael Thomas Grant", "Kapil Talwalkar", "Bernadette Peters", "Peter Gallagher"]
 cast_count = 35
 +++

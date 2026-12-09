@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.11
+rating_count = 1185
 cast = ["Kristin Davis", "Reed Diamond", "Tim Meadows", "Danielle Brett", "Alexa Gilmour", "Andrew Bush"]
 cast_count = 6
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 137207
 cast = ["Joseph Gordon-Levitt", "Seth Rogen", "Anthony Mackie", "Lizzy Caplan", "Jillian Bell", "Mindy Kaling", "Michael Shannon", "Lorraine Toussaint", "Randall Park", "Ilana Glazer"]
 cast_count = 42
 +++

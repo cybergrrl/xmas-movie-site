@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.13
+rating_count = 702551
 cast = ["Colin Farrell", "Brendan Gleeson", "Ralph Fiennes", "Clémence Poésy", "Thekla Reuten", "Jordan Prentice", "Elizabeth Berrington", "Jérémie Renier", "Mark Donovan", "Éric Godon"]
 cast_count = 28
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.68
+rating_count = 1178
 cast = ["Candace Cameron Bure", "Tim Rozon", "Beth Broderick", "Sunita Prasad", "Caitlin Stryker", "Jason Cermak", "Jesse Filkow", "Anne Marie DeLuise", "Fred Keating", "Lara Gilchrist"]
 cast_count = 17
 +++

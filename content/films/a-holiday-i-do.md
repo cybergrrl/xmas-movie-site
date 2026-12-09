@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.39
+rating_count = 1151
 cast = ["Lindsay Hicks", "Rivkah Reyes", "Marsha Warfield", "Jill Larson", "Rish Mitra", "Colleen Gentry", "Joe Piazza", "Tennille Taraszkiewicz", "Calhoun Koenig", "Kayden Bryce"]
 cast_count = 21
 +++

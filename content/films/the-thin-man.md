@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.96
+rating_count = 44417
 cast = ["William Powell", "Myrna Loy", "Maureen O'Sullivan", "Nat Pendleton", "Minna Gombell", "Porter Hall", "Henry Wadsworth", "William Henry", "Harold Huber", "Cesar Romero"]
 cast_count = 69
 +++

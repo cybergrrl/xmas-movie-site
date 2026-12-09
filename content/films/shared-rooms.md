@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 619
 cast = ["Christopher Grant Pearson", "Alec Manley Wilson", "Ryan Weldon", "Alexander Neil Miller", "Justin Xavier Smith", "Robert Werner", "Daniel Lipshutz", "David Vaughn", "Eric Allen Smith", "Christopher Patrino"]
 cast_count = 11
 +++

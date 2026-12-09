@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.82
+rating_count = 83013
 cast = ["Judy Garland", "Margaret O'Brien", "Mary Astor", "Lucille Bremer", "Leon Ames", "Tom Drake", "Marjorie Main", "Harry Davenport", "June Lockhart", "Henry H. Daniels Jr."]
 cast_count = 46
 +++

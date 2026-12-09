@@ -19,6 +19,7 @@ countries = ["Poland"]
 original_language = "Polish"
 spoken_languages = ["Polish"]
 average_rating = 3.2
+rating_count = 4071
 cast = ["Piotr Adamczyk", "Waldemar Błaszczyk", "Katarzyna Bujakiewicz", "Jan Cięciara", "Agnieszka Dygant", "Roma Gąsiorowska", "Jakub Jankiewicz", "Tomasz Karolak", "Małgorzata Kożuchowska", "Magdalena Lamparska"]
 cast_count = 86
 +++

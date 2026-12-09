@@ -19,6 +19,7 @@ countries = ["United States", "Japan"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 3484
 cast = ["Roger Miller", "Eric Stern", "Paul Frees", "Brenda Vaccaro", "Linda Gary", "Don Messick", "Iris Rainer", "Shelly Hines"]
 cast_count = 8
 +++

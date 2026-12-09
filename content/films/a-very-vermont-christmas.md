@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 517
 cast = ["Katie Leclerc", "Ryan McPartlin", "Joanna Herrington", "John Forest", "Ivan Cecil Walks", "David J. Curtis", "Jenna Lea Scott", "Brett Davern", "Kimaya Diggs", "Ethan Lavigne"]
 cast_count = 11
 +++

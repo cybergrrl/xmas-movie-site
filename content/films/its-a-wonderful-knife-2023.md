@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.44
+rating_count = 41092
 cast = ["Jane Widdop", "Jess McLeod", "Joel McHale", "Katharine Isabelle", "William B. Davis", "Justin Long", "Aiden Howard", "Erin Boyes", "Sean Depner", "Zenia Marshall"]
 cast_count = 23
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.73
+rating_count = 597
 cast = ["Haylie Duff", "Antonio Cupo", "Kendra Anderson", "Sean Michael Kyer", "Melanie Papalia", "Jay Brazeau"]
 cast_count = 6
 +++

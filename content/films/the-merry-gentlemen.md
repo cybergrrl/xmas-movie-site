@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.72
+rating_count = 54401
 cast = ["Britt Robertson", "Chad Michael Murray", "Marla Sokoloff", "Marc Anthony Samuel", "Maxwell Caulfield", "Colt Prattes", "Hector David Jr.", "Michael Gross", "Beth Broderick", "Maria Canals-Barrera"]
 cast_count = 26
 +++

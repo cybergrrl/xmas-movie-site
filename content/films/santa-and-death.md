@@ -19,4 +19,5 @@ countries = ["Moldova"]
 original_language = "English"
 spoken_languages = ["No Language"]
 average_rating = 3.03
+rating_count = 380
 +++

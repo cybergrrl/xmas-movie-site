@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 30340
 cast = ["Dennis Quaid", "Milo Ventimiglia", "Brooke Lena Johnson", "Kathleen Rose Perkins", "Jennifer Tilly", "Thomas Haden Church", "Mary Steenburgen", "Ethan Loomis", "Marissa Jaret Winokur", "Cathryn Michon"]
 cast_count = 30
 +++

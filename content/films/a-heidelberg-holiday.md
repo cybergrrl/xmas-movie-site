@@ -19,6 +19,7 @@ countries = ["Germany", "Serbia", "United States"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 2.53
+rating_count = 1935
 cast = ["Ginna Claire Mason", "Frédéric Brossier", "Nick Wilder", "Rebecca Immanuel", "Zoe Moore", "Alexander Schubert", "Patricia Meeden", "Anne Alexander Sieder", "Adam Johnson", "Eric Carter"]
 cast_count = 23
 +++

@@ -19,6 +19,7 @@ countries = ["Hong Kong SAR China"]
 original_language = "Cantonese"
 spoken_languages = ["Cantonese"]
 average_rating = 3.5
+rating_count = 3239
 cast = ["Yuen Biao", "Yuen Wah", "Maggie Cheung Man-Yuk", "Lam Chung", "Frankie Ng Chi-hung", "Anthony Wong Yiu-Ming", "Eva Lai", "Walter Tso Tat-Wah", "Tai Bo", "Ka Lee"]
 cast_count = 43
 +++

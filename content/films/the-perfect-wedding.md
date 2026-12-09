@@ -17,6 +17,7 @@ director = "Scott Gabriel"
 runtime = 82
 original_language = "English"
 average_rating = 3.03
+rating_count = 407
 cast = ["James Rebhorn", "Kristine Sutherland", "Rico Aragon", "Jason Gaffney", "Sal Rendino"]
 cast_count = 5
 +++

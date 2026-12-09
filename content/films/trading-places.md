@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.63
+rating_count = 169473
 cast = ["Dan Aykroyd", "Eddie Murphy", "Ralph Bellamy", "Don Ameche", "Denholm Elliott", "Jamie Lee Curtis", "Paul Gleason", "Frank Oz", "Jim Belushi", "Kristin Holby"]
 cast_count = 97
 +++

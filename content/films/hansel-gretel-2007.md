@@ -19,6 +19,7 @@ countries = ["South Korea"]
 original_language = "Korean"
 spoken_languages = ["Korean"]
 average_rating = 3.31
+rating_count = 4011
 cast = ["Chun Jung-myung", "Eun Won-jae", "Shim Eun-kyung", "Jin Ji-hee", "Park Hee-soon", "Jang Young-nam", "Kim Kyung-ik", "Go Joon-hee", "Park Lydia", "Yang Mi-yeong"]
 cast_count = 15
 +++

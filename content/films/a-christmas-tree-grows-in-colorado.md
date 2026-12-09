@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 435
 cast = ["Rochelle Aytes", "Mark Taylor", "Laura Bertram", "Peter Bryant", "Dolores Drake", "Matt Hamilton", "Jason McKinnon", "Candus Churchill", "Deborah Finkel", "Mark Dozlaw"]
 cast_count = 15
 +++

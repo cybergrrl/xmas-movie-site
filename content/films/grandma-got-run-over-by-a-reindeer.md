@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.61
+rating_count = 13578
 cast = ["Susan Blu", "Alex Doduk", "Michele Lee", "Elmo Shropshire", "Cam Clarke", "Jim Staahl", "Kathleen Barr", "Maggie O'Hara", "Scott McNeil", "Jim Fisher"]
 cast_count = 10
 +++

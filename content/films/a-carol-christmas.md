@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 428
 cast = ["Tori Spelling", "Gary Coleman", "William Shatner", "Dinah Manoff", "Michael Landes", "Paula Trickey", "Nina Siemaszko", "Jason Brooks", "Holmes Osborne", "Holliston Coleman"]
 cast_count = 19
 +++

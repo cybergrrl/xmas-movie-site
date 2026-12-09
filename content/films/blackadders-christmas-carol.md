@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.81
+rating_count = 6706
 cast = ["Rowan Atkinson", "Tony Robinson", "Miranda Richardson", "Stephen Fry", "Hugh Laurie", "Robbie Coltrane", "Miriam Margolyes", "Jim Broadbent", "Patsy Byrne", "Denis Lill"]
 cast_count = 19
 +++

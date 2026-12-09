@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.57
+rating_count = 5206
 cast = ["Jimmy Bennett", "Adam Taylor Gordon", "Ashley Rose Orr", "Corey Padnos", "Hannah Leigh", "Nick Price", "Jake Miner", "Kaitlyn Maggio", "Bill Melendez"]
 cast_count = 9
 +++

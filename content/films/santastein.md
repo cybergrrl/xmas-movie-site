@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.54
+rating_count = 781
 cast = ["Jared Korotkin", "Ophelia Rivera", "Michael Vitovich", "Kaylie Heyner", "Damien Edwards", "Heather Fisch", "Fernando Morales", "Leo Pereira", "Claire Veater", "Maisy Kay"]
 cast_count = 26
 +++

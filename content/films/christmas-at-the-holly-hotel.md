@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.49
+rating_count = 345
 cast = ["Jesi Jensen", "Joe Kurak", "Kristen Ryda", "Grover McCants", "Karen McCants", "Colleen Gentry", "Callie Bussell", "Dennis Doyle Jr.", "Deborah Chenault-Green", "Jerry Narsh"]
 cast_count = 12
 +++

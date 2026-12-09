@@ -19,6 +19,7 @@ countries = ["Czech Republic", "Germany", "Slovakia"]
 original_language = "Czech"
 spoken_languages = ["Czech"]
 average_rating = 3.13
+rating_count = 624
 cast = ["Vojtěch Kotek", "Leonie Brill", "Tereza Ramba", "Ondřej Sokol", "Anna Geislerová", "Kryštof Hádek", "Matěj Hádek", "Martin Huba", "Zlata Adamovská", "Romana Goščíková"]
 cast_count = 18
 +++

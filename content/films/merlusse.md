@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.66
+rating_count = 951
 cast = ["Henri Poupon", "André Pollack", "Thommeray", "André Robert", "Rellys", "Annie Toinon", "Jean Castan", "Fernand Bruno", "Robert Chaux", "Le Petit Jacques"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.21
+rating_count = 1071897
 cast = ["Kristen Bell", "Idina Menzel", "Josh Gad", "Evan Rachel Wood", "Jonathan Groff", "Sterling K. Brown", "Alfred Molina", "Rachel Matthews", "Jason Ritter", "Martha Plimpton"]
 cast_count = 64
 +++

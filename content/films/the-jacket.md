@@ -19,6 +19,7 @@ countries = ["Germany", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.33
+rating_count = 42407
 cast = ["Adrien Brody", "Keira Knightley", "Kris Kristofferson", "Jennifer Jason Leigh", "Kelly Lynch", "Brad Renfro", "Daniel Craig", "Angel Coulby", "Steven Mackintosh", "Brendan Coyle"]
 cast_count = 33
 +++

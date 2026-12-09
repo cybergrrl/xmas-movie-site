@@ -19,6 +19,7 @@ countries = ["Finland", "France", "Norway", "Sweden"]
 original_language = "Finnish"
 spoken_languages = ["English", "Finnish"]
 average_rating = 3.16
+rating_count = 37136
 cast = ["Onni Tommila", "Jorma Tommila", "Tommi Korpela", "Rauno Juvonen", "Per Christian Ellefsen", "Ilmari Järvenpää", "Peeter Jakobi", "Jonathan Hutchings", "Risto Salmi", "Jens Sivertsen"]
 cast_count = 31
 +++

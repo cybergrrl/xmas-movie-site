@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.77
+rating_count = 587
 cast = ["Rachel Boston", "Marc Bendavid", "Nels Lennarson", "Daryl Shuttleworth", "Jenson Kerr", "Ali Milner", "Venus Terzo", "Karen Holness", "Austin Lennarson", "Graham Croft"]
 cast_count = 25
 +++

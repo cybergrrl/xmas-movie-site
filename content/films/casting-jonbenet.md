@@ -19,6 +19,7 @@ countries = ["Australia", "China", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.31
+rating_count = 19714
 cast = ["Hannah Cagwin", "Aeona Cruz", "Liv Bagley", "Shylee Sagle", "Danika Toolson", "Emma Winslow", "Elle Walker", "Kaydence Lucero", "Nicole Hamilton", "Kit Thompson"]
 cast_count = 70
 +++

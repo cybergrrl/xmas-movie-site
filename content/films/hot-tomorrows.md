@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.31
+rating_count = 577
 cast = ["Ken Lerner", "Ray Sharkey", "Hervé Villechaize", "Victor Argo", "George Memmoli", "Donne Daniels", "Rose Marshall", "Marina Anderson", "Danny Elfman", "Marie-Pascale Elfman"]
 cast_count = 22
 +++

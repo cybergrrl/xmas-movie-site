@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.6
+rating_count = 670
 cast = ["Jason 'Wee Man' Acuña", "Jeffrey Combs", "Mirelly Taylor", "Carly Robell", "Marty Terry", "Dave Coyne", "Joe Hansard", "Mackenzie Astin", "Blake Kaiser", "Larry Nichols"]
 cast_count = 17
 +++

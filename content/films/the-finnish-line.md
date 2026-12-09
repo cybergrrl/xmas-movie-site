@@ -19,6 +19,7 @@ countries = ["Finland", "Iceland"]
 original_language = "English"
 spoken_languages = ["Finnish", "English"]
 average_rating = 3.04
+rating_count = 1001
 cast = ["Kim Matula", "Beau Mirchoff", "Nichole Sakura", "Benedikt Gröndal", "Páll Sigþór Pálsson", "Hinrik Ólafsson", "Arnar Dan Kristjánsson", "Hjörtur Jóhann Jónsson", "Tinna Björt Guðjónsdóttir", "Ingi Hrafn Hilmarsson"]
 cast_count = 20
 +++

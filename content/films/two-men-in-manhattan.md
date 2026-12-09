@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French", "English"]
 average_rating = 3.4
+rating_count = 4344
 cast = ["Jean-Pierre Melville", "Pierre Grasset", "Christiane Eudes", "Ginger Hall", "Jean Darcante", "Paula Dehelly", "Colette Fleury", "Monique Hennessy", "Billy Kearns", "Jean-Pierre Darras"]
 cast_count = 21
 +++

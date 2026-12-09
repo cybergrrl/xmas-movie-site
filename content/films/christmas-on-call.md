@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 834
 cast = ["Sara Canning", "Ser'Darius Blain", "Tamara Almeida", "Paul Essiembre", "Monique Marcker", "Erik Athavale", "Reena Jolly", "John B. Lowe", "Lauren Cochrane", "Adam Hurtig"]
 cast_count = 24
 +++

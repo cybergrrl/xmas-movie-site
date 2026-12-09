@@ -19,6 +19,7 @@ countries = ["Germany"]
 original_language = "German"
 spoken_languages = ["Czech", "German"]
 average_rating = 3.43
+rating_count = 2754
 cast = ["Christoph Maria Herbst", "Bastian Pastewka", "Floriane Daniel", "Sophie von Kessel", "Armin Rohde", "Anja Franke", "Michael Lott", "Natalie Alison", "Gregor Bauer", "Katka Bobovicov"]
 cast_count = 19
 +++

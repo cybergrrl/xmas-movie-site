@@ -18,6 +18,7 @@ runtime = 4
 countries = ["United States"]
 original_language = "English"
 average_rating = 3.01
+rating_count = 833
 cast = ["Reilly Greenwood", "Christina McInulty", "Bryce Martel", "Valeria Jaraiz", "Tajhana Taylor"]
 cast_count = 5
 +++

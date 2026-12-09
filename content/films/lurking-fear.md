@@ -19,6 +19,7 @@ countries = ["Romania", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.41
+rating_count = 3375
 cast = ["Jon Finch", "Blake Adams", "Ashley Laurence", "Vincent Schiavelli", "Jeffrey Combs", "Allison Mackie", "Paul Mantee", "Joseph Leavengood", "Michael Todd", "Cristina Stoica"]
 cast_count = 13
 +++

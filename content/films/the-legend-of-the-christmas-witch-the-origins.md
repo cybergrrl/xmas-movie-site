@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 2.78
+rating_count = 441
 cast = ["Monica Bellucci", "Zoe Massenti", "Fabio De Luigi", "Herbert Ballerina", "Alessandro Haber", "Corrado Guzzanti", "Aurora Lera", "Giulietta Rebeggiani", "Mario Luciani", "Carlotta Scacco"]
 cast_count = 28
 +++

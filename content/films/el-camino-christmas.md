@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.46
+rating_count = 9333
 cast = ["Vincent D'Onofrio", "Jessica Alba", "Dax Shepard", "Tim Allen", "Kurtwood Smith", "Luke Grimes", "Michelle Mylett", "Emilio Rivera", "Kimberly Quinn", "Jimmy O. Yang"]
 cast_count = 29
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.76
+rating_count = 152952
 cast = ["Sabrina Carpenter", "Cara Delevingne", "Chappell Roan", "Jillian Bell", "Kali Uchis", "Kyle Mooney", "Megan Stalter", "Nico Hiraga", "Owen Thiele", "Quinta Brunson"]
 cast_count = 30
 +++

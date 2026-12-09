@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 271
 cast = ["Lauren Holly", "Rick Roberts", "Azer Greco", "Torri Webster", "Stephanie Belding", "Joe Pingue", "Phillip Jarrett", "Dennis O'Connor", "Julian Kennedy", "Catriona Ferguson"]
 cast_count = 15
 +++

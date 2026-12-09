@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.14
+rating_count = 524
 cast = ["Lucia Micarelli", "Michael Rady", "James Saito", "Ashley Erin Campbell", "Nate Bynum", "Jyl Kaneshiro", "Anne Sward", "Annette Ciavarella", "Alanna Vicente", "Mikayla Iverson"]
 cast_count = 30
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 746
 cast = ["Eloise Mumford", "Sean Faris", "Miriam McDonald", "Jacob Blair", "Richard Waugh", "Amanda Lisman", "Jenna Weir", "Mary Long", "Jess Brown"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 2.96
+rating_count = 1357
 cast = ["Erin Karpluk", "James Van Der Beek", "Doris Roberts", "Michael Strusievici", "Valin Shinyei", "Chelah Horsdal", "Johannah Newmarch", "Rikki Gagne", "Candus Churchill", "Wanda Cannon"]
 cast_count = 19
 +++

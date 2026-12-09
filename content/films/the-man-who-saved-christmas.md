@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 295
 cast = ["Jason Alexander", "Kelly Rowan", "Ed Asner", "Jayne Eastwood", "Ari Cohen", "C. David Johnson", "Kenneth Welsh", "Daniel Kash", "Jonathan Higgins", "Jake Brockman"]
 cast_count = 32
 +++

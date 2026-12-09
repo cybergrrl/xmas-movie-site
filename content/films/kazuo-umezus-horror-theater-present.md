@@ -19,6 +19,7 @@ countries = ["Japan"]
 original_language = "Japanese"
 spoken_languages = ["Japanese"]
 average_rating = 3.17
+rating_count = 449
 cast = ["Seiko Iwaido", "Takamasa Suga", "Yoko Mitsuya", "Hitomi Kurihara", "Kazuyuki Nishio", "Sadayoshi Shimane", "Kiyo Ôshiro", "Go Narumi", "Randall Himes"]
 cast_count = 9
 +++

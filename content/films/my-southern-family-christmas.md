@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 1092
 cast = ["Jaicy Elliot", "Ryan Rottman", "Brian McNamara", "Gralen Bryant Banks", "Anniston Almond", "Adeleine Whittle", "Moira Kelly", "Bruce Campbell", "Katie Hughey", "Bri Collins"]
 cast_count = 12
 +++

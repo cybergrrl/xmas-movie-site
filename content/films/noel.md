@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.69
+rating_count = 8207
 cast = ["Susan Sarandon", "Paul Walker", "Penélope Cruz", "Alan Arkin", "Marcus Thomas", "Sonny Marinelli", "Daniel Sunjata", "Chazz Palminteri", "Robin Williams", "Rob Daly"]
 cast_count = 61
 +++

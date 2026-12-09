@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 788
 cast = ["Kristoffer Polaha", "Ashley Newbrough", "Ryan McDonell", "Nhi Do", "Debs Howard", "Bailey Skodje", "Lucia Walters", "Veronika Hadravá", "Michelle Choi-Lee", "Barbara Patrick"]
 cast_count = 11
 +++

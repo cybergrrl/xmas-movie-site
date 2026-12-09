@@ -19,6 +19,7 @@ countries = ["South Korea"]
 original_language = "Korean"
 spoken_languages = ["Korean"]
 average_rating = 3.92
+rating_count = 7830
 cast = ["Han Suk-kyu", "Shim Eun-ha", "Shin Gu", "Oh Ji-hye", "Lee Han-wi", "Jeon Mi-seon", "Gwon Hye-won", "Son Se-kwang", "Choi Sun-joong", "Kim Ae-ra"]
 cast_count = 22
 +++

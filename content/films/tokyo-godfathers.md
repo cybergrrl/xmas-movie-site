@@ -19,6 +19,7 @@ countries = ["Japan"]
 original_language = "Japanese"
 spoken_languages = ["English", "Japanese", "Spanish"]
 average_rating = 4.26
+rating_count = 287009
 cast = ["Aya Okamoto", "Yoshiaki Umegaki", "Tohru Emori", "Satomi Korogi", "Mamiko Noto", "Ryuji Saikachi", "Kyoko Terase", "Rikiya Koyama", "Hiroya Ishimaru", "Koichi Yamadera"]
 cast_count = 42
 +++

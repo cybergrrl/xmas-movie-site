@@ -18,6 +18,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.32
+rating_count = 749
 cast = ["Whoopi Goldberg", "Sofia Carson", "Jordan Fisher"]
 cast_count = 3
 +++

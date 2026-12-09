@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 2147
 cast = ["Barbara Stanwyck", "George Brent", "Lyle Talbot", "Hardie Albright", "David Landau", "Murray Kinnell", "Leila Bennett", "Anne Shirley", "Mae Busch", "Mike Donlin"]
 cast_count = 18
 +++

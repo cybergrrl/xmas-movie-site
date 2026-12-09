@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 3.23
+rating_count = 1391
 cast = ["Sergio Castellitto", "Marco Giallini", "Claudia Gerini", "Carolina Crescentini", "Ilaria Occhini", "Eugenia Costantini", "Eugenio Franceschini", "Giacomo Nasta", "Lorenzo Zurzolo", "Romuald Kłos"]
 cast_count = 17
 +++

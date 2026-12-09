@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.31
+rating_count = 1459
 cast = ["Bob Hope", "Marilyn Maxwell", "Lloyd Nolan", "Jane Darwell", "Andrea King", "Fred Clark", "Jay C. Flippen", "William Frawley", "Harry Bellaver", "Sid Melton"]
 cast_count = 33
 +++

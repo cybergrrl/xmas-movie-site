@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 398
 cast = ["Alison Sweeney", "Niall Matter", "Victor Zinck Jr.", "Laura Soltis", "Colleen Wheeler", "Craig March", "Luisa d'Oliveira", "Dean Paul Gibson", "Kevin Mundy", "Liza Huget"]
 cast_count = 13
 +++

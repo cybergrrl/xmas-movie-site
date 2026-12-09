@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Spanish", "English"]
 average_rating = 3.39
+rating_count = 823
 cast = ["Burt Lancaster", "Dorothy McGuire", "Edmund Gwenn", "Millard Mitchell", "Minor Watson", "Howard St. John", "Hugh Sanders", "James Millican", "George Adrian", "Rico Alaniz"]
 cast_count = 60
 +++

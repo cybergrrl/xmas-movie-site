@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.18
+rating_count = 1367
 cast = ["Emilia Clarke", "Gerard Butler", "Simone Ashley", "Asim Chaudhry", "Mawaan Rizwan", "Simon Day", "Tom Allen", "Lenny Rush", "Naomi McDonald", "Mae Muller"]
 cast_count = 17
 +++

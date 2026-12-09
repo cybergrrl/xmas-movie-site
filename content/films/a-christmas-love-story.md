@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 769
 cast = ["Kristin Chenoweth", "Scott Wolf", "Kevin G. Quinn", "Keith Robinson", "Jennifer Aspen", "Maria Howell", "Eric Close", "Scarlett Blum", "Lucia Scarano", "Lacey Katena"]
 cast_count = 17
 +++

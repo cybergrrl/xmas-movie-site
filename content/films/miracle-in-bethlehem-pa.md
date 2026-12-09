@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.53
+rating_count = 1208
 cast = ["Laura Vandervoort", "Benjamin Ayres", "Amy Groening", "Braden Blair", "Teryl Rothery", "Angela Narth", "Darcy Fehr", "Kate Trotter", "Lauren Cochrane", "John B. Lowe"]
 cast_count = 13
 +++

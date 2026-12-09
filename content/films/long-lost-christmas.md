@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.94
+rating_count = 492
 cast = ["Taylor Cole", "Benjamin Ayres", "Camille Mitchell", "Jacqueline Ann Steuart", "Grant Vlahovic", "Stefania Indelicato", "Liza Huget", "Malcolm Anthony Clarke", "Nelson Wong", "Mateo Gallant"]
 cast_count = 13
 +++

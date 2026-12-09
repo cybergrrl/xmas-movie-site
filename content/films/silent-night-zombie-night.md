@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.64
+rating_count = 341
 cast = ["Jack Forcinito", "Andy Hopper", "Nadine Stenovitch", "Lew Temple", "Vernon Wells", "Felissa Rose", "Timothy Muskatell", "Jimmy Williams", "Domiziano Arcangeli", "Jordan Lawson"]
 cast_count = 12
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 439
 cast = ["Jocelyn Hudon", "Steve Lund", "Kathryn Kohut", "Randy Thomas", "Melinda Michael", "Ish Morris", "Paul Constable", "Susan Hamann", "Kate MacLellan", "Jennifer Austin"]
 cast_count = 11
 +++

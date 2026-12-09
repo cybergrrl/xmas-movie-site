@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.13
+rating_count = 1216
 cast = ["Simon Phillips", "Sayla de Goede", "Laurel Brady", "Jeff Ellenberger", "Robert Nolan", "Barry Kennedy", "Susannah Mackay", "Jennifer Baker", "Amy Tremblay"]
 cast_count = 9
 +++

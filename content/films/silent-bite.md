@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.43
+rating_count = 828
 cast = ["Simon Phillips", "Nick Biskupek", "Chad Ridgely", "Michael Swatton", "Sienna Star", "Camille Blott", "Sayla de Goede", "Louisa Capulet", "Kelly Schwartz", "Dan Molson"]
 cast_count = 12
 +++

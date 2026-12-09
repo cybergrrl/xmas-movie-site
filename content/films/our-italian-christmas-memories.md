@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 416
 cast = ["Sarah Power", "Beau Bridges", "Craig March", "Jesse Irving", "Markian Tarasiuk", "Chris Cope", "Parveen Dosanjh", "Morgana Wyllie", "Gwenda Lorenzetti", "Parveen Dosanjh"]
 cast_count = 21
 +++

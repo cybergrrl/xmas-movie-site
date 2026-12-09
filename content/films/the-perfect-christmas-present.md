@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 642
 cast = ["Tara Holt", "Sam Page", "Ta'Rhonda Jones", "Emily Peterson", "Phillip Edward Van Lear", "Stacia Crawford", "Sam Guinan-Nyhart", "Dan Brown", "Richard Butts", "Annie McKinnie"]
 cast_count = 12
 +++

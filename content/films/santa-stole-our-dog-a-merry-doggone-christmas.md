@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.76
+rating_count = 306
 cast = ["Ed Asner", "Carrie Schroeder", "Yvette Rachelle", "Chase Pollock", "Samuel Portugal", "Elaine Partnow", "Yves Bright", "Juliana Sada", "Little Bear", "Bryan Michael Stoller"]
 cast_count = 41
 +++

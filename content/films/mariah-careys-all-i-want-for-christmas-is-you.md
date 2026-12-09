@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.39
+rating_count = 1749
 cast = ["Mariah Carey", "Breanna Yde", "Henry Winkler", "Laya DeLeon Hayes", "Montse Hernandez", "Issac Ryan Brown", "Bria Danielle Singleton", "Phil Morris", "Lacey Chabert", "Charlie Adler"]
 cast_count = 20
 +++

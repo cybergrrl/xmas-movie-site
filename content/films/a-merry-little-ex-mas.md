@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.06
+rating_count = 49576
 cast = ["Alicia Silverstone", "Oliver Hudson", "Jameela Jamil", "Pierson Fodé", "Wilder Hudson", "Emily Hall", "Bert Cardozo", "Timothy Innes", "Derek McGrath", "Geoffrey Owens"]
 cast_count = 17
 +++

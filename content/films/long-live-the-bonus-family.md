@@ -19,6 +19,7 @@ countries = ["Sweden"]
 original_language = "Swedish"
 spoken_languages = ["Swedish"]
 average_rating = 3.12
+rating_count = 1746
 cast = ["Vera Vitali", "Erik Johansson", "Fredrik Hallgren", "Niklas Engdahl", "Marianne Mörck", "Jacob Lundqvist", "Frank Dorsin", "Johan Ulveson", "Emma Peters", "Klara Hodell Risberg"]
 cast_count = 23
 +++

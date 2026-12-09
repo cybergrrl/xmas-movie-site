@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.58
+rating_count = 1900
 cast = ["Jim Parsons", "Mark Hamill", "Kate Micucci", "Ed Asner", "Max Charles", "Fred Armisen", "Rachael MacFarlane", "Kevin Michael Richardson", "Jay Leno", "Gilbert Gottfried"]
 cast_count = 13
 +++

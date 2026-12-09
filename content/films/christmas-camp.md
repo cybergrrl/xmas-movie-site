@@ -18,6 +18,7 @@ runtime = 90
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.82
+rating_count = 371
 cast = ["Lily Anne Harrison", "Bobby Campo", "Ben Gavin", "John James", "Geraldine Leer", "Shadner Ifrene", "Milan Williams", "Megan McQueen", "Reece Ennis", "Alexandra Mazzucchelli"]
 cast_count = 14
 +++

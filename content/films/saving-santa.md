@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.5
+rating_count = 1465
 cast = ["Martin Freeman", "Tim Curry", "Tim Conway", "Pam Ferris", "Ashley French", "Joan Collins", "David Cowgill", "Noel Clarke", "Newell Alexander", "Holly Dorff"]
 cast_count = 21
 +++

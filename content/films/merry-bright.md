@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.77
+rating_count = 1117
 cast = ["Jodie Sweetin", "Andrew W. Walker", "Sharon Lawrence", "Stephanie Moroz", "Darren Martens", "Nancy Sorel", "Paul Essiembre", "Pilar Floyd", "Jason Wishnowski", "Ryder Morcilla"]
 cast_count = 11
 +++

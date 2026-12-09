@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 545
 cast = ["Gunnar Hansen", "Michael R. Smith", "Lawrence E. Campbell", "Robin Roberts", "Tres Holton", "Courtney Ballard", "Lora Podell", "H. Ray York", "Johnny Tamblyn", "Jeff Jordan"]
 cast_count = 17
 +++

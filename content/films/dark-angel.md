@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 16600
 cast = ["Dolph Lundgren", "Brian Benben", "Betsy Brantley", "Matthias Hues", "Jay Bilas", "Jim Haynie", "David Ackroyd", "Suzanne Savoy", "Sherman Howard", "Sam Anderson"]
 cast_count = 26
 +++

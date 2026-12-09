@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.37
+rating_count = 64461
 cast = ["Vanessa Hudgens", "Josh Whitehouse", "Emmanuelle Chriqui", "Harry Jarvis", "Ella Kenion", "Isabelle Franca", "Mimi Gianopulos", "Jean-Michel Le Gal", "Arnold Pinnock", "Scott Ryan Yamamura"]
 cast_count = 27
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Italian"]
 average_rating = 2.85
+rating_count = 77035
 cast = ["Kelli Maroney", "Tony O'Dell", "Russell Todd", "Karrie Emerson", "Barbara Crampton", "Nick Segal", "John Terlesky", "Suzee Slater", "Paul Bartel", "Mary Woronov"]
 cast_count = 29
 +++

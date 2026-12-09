@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.6
+rating_count = 9351
 cast = ["Sylvia Sidney", "Fredric March", "Adrianne Allen", "Richard 'Skeets' Gallagher", "George Irving", "Esther Howard", "Florence Britton", "Charles Coleman", "Cary Grant", "Kent Taylor"]
 cast_count = 33
 +++

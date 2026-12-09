@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.44
+rating_count = 7545
 cast = ["Dolly Parton", "Christine Baranski", "Treat Williams", "Jenifer Lewis", "Josh Segarra", "Jeanine Mason", "Mary Lane Haskell", "Matthew Johnson", "Selah Kimbro Jones", "Douglas Sills"]
 cast_count = 25
 +++

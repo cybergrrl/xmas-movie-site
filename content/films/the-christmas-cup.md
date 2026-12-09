@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.53
+rating_count = 459
 cast = ["Rhiannon Fish", "Ben Rosenbaum", "Natasha Burnett", "Michael Teigen", "Tetiana Ostapowych", "Harlow Robbins", "Roark Critchlow", "Farrah Hahn", "Jonas Janz", "Jaeda Lily Miller"]
 cast_count = 21
 +++

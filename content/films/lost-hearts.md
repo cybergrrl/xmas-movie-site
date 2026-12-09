@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English", "Italian"]
 average_rating = 3.48
+rating_count = 3463
 cast = ["Simon Gipps-Kent", "Joseph O'Conor", "James Mellor", "Susan Richards", "Christopher Davis", "Michelle Foster", "Roger Milner"]
 cast_count = 7
 +++

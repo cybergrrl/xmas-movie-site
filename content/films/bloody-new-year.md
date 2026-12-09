@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.48
+rating_count = 6798
 cast = ["Suzy Aitchison", "Nikki Brooks", "Colin Heywood", "Mark Powley", "Catherine Roman", "Julian Ronnie", "Steve Emerson", "Steve Wilsher", "Jon Glentoran", "Val Graham"]
 cast_count = 19
 +++

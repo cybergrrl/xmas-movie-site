@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 1084223
 cast = ["Taron Egerton", "Jason Bateman", "Sofia Carson", "Danielle Deadwyler", "Theo Rossi", "Logan Marshall-Green", "Dean Norris", "Sinqua Walls", "Gil Perez-Abraham", "Tonatiuh"]
 cast_count = 95
 +++

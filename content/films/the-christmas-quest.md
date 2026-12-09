@@ -19,6 +19,7 @@ countries = ["Iceland", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Icelandic"]
 average_rating = 2.72
+rating_count = 2033
 cast = ["Lacey Chabert", "Kristoffer Polaha", "Derek Riddell", "Aldís Amah Hamilton", "Jóel Sæmundsson", "Hanna María Karlsdóttir", "Thor Tulinius", "Isla McRae", "Bergur Þór Ingólfsson", "Stefán Jónsson"]
 cast_count = 15
 +++

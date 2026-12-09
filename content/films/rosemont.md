@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.11
+rating_count = 308
 cast = ["Grace Zabriskie", "Lauren Swickard", "Brad Dourif", "Brendan Michael Coughlin", "Michael Gross", "Lochlyn Munro", "Ayla Kell", "Garet Allen", "Hunter Ellis", "Annette Wright"]
 cast_count = 14
 +++

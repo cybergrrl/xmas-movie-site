@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 848
 cast = ["Candace Cameron Bure", "Warren Christie", "Jaycie Dotin", "Chelsea Gill", "Matt Mazur", "Craig Haas", "Neil Webb", "Kate Gajdosik", "Chris Gauthier", "Brenda Crichlow"]
 cast_count = 18
 +++

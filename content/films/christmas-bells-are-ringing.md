@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 602
 cast = ["Emilie Ullerup", "Josh Kelly", "Rebecca Staab", "Roz Murray", "Hamza Fouad", "Teagan Vincze", "Mark Humphrey", "Cameron McDonald", "Samantha Rose", "Leana Yu"]
 cast_count = 18
 +++

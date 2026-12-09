@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.27
+rating_count = 312303
 cast = ["Tim Allen", "Judge Reinhold", "Wendy Crewson", "Eric Lloyd", "David Krumholtz", "Larry Brandenburg", "Mary Gross", "Paige Tamada", "Peter Boyle", "Judith Scott"]
 cast_count = 59
 +++

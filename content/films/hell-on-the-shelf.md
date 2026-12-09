@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.56
+rating_count = 343
 cast = ["Mark Polonia", "Titus Himmelberger", "Dave Fife", "Natalie Himmelberger", "Adrienne Fife", "Christopher Beacom", "Ethan Maldona"]
 cast_count = 7
 +++

@@ -19,6 +19,7 @@ countries = ["Belgium", "Netherlands"]
 original_language = "Dutch; Flemish"
 spoken_languages = ["Dutch; Flemish"]
 average_rating = 2.59
+rating_count = 1242
 cast = ["Jan Decleir", "Mo Bakker", "Kürt Rogiers", "Bracha van Doesburgh", "Amber Metdepenningen", "Sien Eggers", "Yassine Ouaich", "Pommelien Thijs", "Celest Henri Cornelis", "C.C. DeNeira"]
 cast_count = 21
 +++

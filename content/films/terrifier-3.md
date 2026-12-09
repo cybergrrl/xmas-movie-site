@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 517511
 cast = ["Lauren LaVera", "David Howard Thornton", "Samantha Scaffidi", "Elliott Fullam", "Margaret Anne Florence", "Bryce Johnson", "Alexa Blair Robertson", "Antonella Rose", "Mason Mecartea", "Krsy Fox"]
 cast_count = 58
 +++

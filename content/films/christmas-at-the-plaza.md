@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.56
+rating_count = 4010
 cast = ["Elizabeth Henstridge", "Ryan Paevey", "Bruce Davison", "Julia Duffy", "Karen Holness", "David Lafontaine", "Nelson Wong", "Wanda Cannon", "Adam Hurtig", "Emilea Wilson"]
 cast_count = 18
 +++

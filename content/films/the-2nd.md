@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.92
+rating_count = 2061
 cast = ["Ryan Phillippe", "Casper Van Dien", "Jack Griffo", "Lexi Simonsen", "Richard Burgi", "Samaire Armstrong", "Jacob Grodnik", "Randy Charach", "William Katt", "Chris Jai Alex"]
 cast_count = 31
 +++

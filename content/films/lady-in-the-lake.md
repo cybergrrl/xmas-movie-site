@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 7590
 cast = ["Robert Montgomery", "Audrey Totter", "Lloyd Nolan", "Tom Tully", "Leon Ames", "Jayne Meadows", "Dick Simmons", "Morris Ankrum", "Lila Leeds", "William Roberts"]
 cast_count = 44
 +++

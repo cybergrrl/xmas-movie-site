@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 378
 cast = ["Johnny Francis Wolf", "Megan Pearson", "Michael Brecher", "Joseph L. Johnson", "Eric Messner", "Lisa Oberg", "Monalisa Arias", "Annika Backstrom", "Tara Chiusano", "Melissa Dunphy"]
 cast_count = 23
 +++

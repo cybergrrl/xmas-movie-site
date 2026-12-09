@@ -18,6 +18,7 @@ runtime = 77
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.64
+rating_count = 761
 cast = ["John Anderson", "Charles Gould", "Quinn Jackson", "Chloe Roe"]
 cast_count = 4
 +++

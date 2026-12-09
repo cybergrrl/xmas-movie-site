@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 1253
 cast = ["Aimee Teegarden", "Andrew W. Walker", "James Tupper", "Kendall Cross", "Georgia Orchard", "Ava Telek", "Colby McClendon", "Lisa Paxton", "Aadila Dosani", "Kapila Rego"]
 cast_count = 28
 +++

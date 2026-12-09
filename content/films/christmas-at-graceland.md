@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.75
+rating_count = 671
 cast = ["Kellie Pickler", "Wes Brown", "Ned Vaughn", "Rhoda Griffis", "Sara Antonio", "Tamara Austin", "Tommy Cresswell", "Angela Fox", "Kourtney Hansen"]
 cast_count = 9
 +++

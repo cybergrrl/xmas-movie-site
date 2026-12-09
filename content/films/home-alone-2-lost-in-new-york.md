@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 3.62
+rating_count = 1331439
 cast = ["Macaulay Culkin", "Joe Pesci", "Daniel Stern", "Catherine O'Hara", "John Heard", "Brenda Fricker", "Tim Curry", "Devin Ratray", "Gerry Bamman", "Rob Schneider"]
 cast_count = 77
 +++

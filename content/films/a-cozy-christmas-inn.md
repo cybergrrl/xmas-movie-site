@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 797
 cast = ["Jodie Sweetin", "David O'Donnell", "Vivica A. Fox", "Brian Doyle-Murray", "Peter Jacobson", "Jennifer Aspen", "Kim Shaw", "Page Petrucka", "Anita Rice", "Yolanda Stange"]
 cast_count = 15
 +++

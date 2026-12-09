@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.83
+rating_count = 8098
 cast = ["Jocelyn Hudon", "Stephen Huszar", "Kelly Rutherford", "Rebecca Dalton", "Eric Hicks", "Joey Fatone", "Melinda Shankar", "Gabrielle Graham", "Samantha Helt", "Ted Atherton"]
 cast_count = 20
 +++

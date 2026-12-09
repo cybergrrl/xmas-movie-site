@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.78
+rating_count = 319246
 cast = ["Steve Martin", "John Candy", "Laila Robins", "Michael McKean", "Dylan Baker", "Kevin Bacon", "Olivia Burnette", "Carol Bruce", "Diana Douglas", "Martin Ferrero"]
 cast_count = 40
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.53
+rating_count = 2802
 cast = ["Jim Cummings", "Peter Cullen", "John Fiedler", "Paul Winchell", "Edan Gross", "Ken Sansom", "Michael Gough", "Nicholas Melody", "Patricia Parris"]
 cast_count = 9
 +++

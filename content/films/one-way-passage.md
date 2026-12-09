@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.78
+rating_count = 6116
 cast = ["William Powell", "Kay Francis", "Aline MacMahon", "Frank McHugh", "Warren Hymer", "Frederick Burton", "Glen Cavender", "Mike Donlin", "Stanley Fields", "Willie Fung"]
 cast_count = 22
 +++

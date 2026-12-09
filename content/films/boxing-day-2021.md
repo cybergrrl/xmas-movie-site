@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 2688
 cast = ["Aml Ameen", "Aja Naomi King", "Leigh-Anne Pinnock", "Marianne Jean-Baptiste", "Tamara Lawrance", "Sheyi Cole", "Stephen Dillane", "Robbie Gee", "Samson Kayo", "Joshua Maloney"]
 cast_count = 25
 +++

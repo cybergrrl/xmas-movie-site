@@ -19,6 +19,7 @@ countries = ["Japan"]
 original_language = "Japanese"
 spoken_languages = ["Japanese"]
 average_rating = 4.27
+rating_count = 24362
 cast = ["Tomokazu Sugita", "Aya Hirano", "Minori Chihara", "Yuko Goto", "Daisuke Ono", "Natsuko Kuwatani", "Yuki Matsuoka", "Minoru Shiraishi", "Megumi Matsumoto", "Sayaka Aoki"]
 cast_count = 10
 +++

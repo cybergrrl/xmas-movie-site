@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.2
+rating_count = 409
 cast = ["Eric Mabius", "Kristin Booth", "Yan-Kay Crystal Lowe", "Geoff Gustafson", "Kaj-Erik Eriksen", "Marci T. House", "Ava Telek", "Rob Estes", "Marion Ross", "Leanne Lapp"]
 cast_count = 13
 +++

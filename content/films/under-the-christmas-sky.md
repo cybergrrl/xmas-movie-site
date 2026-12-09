@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 579
 cast = ["Jessica Parker Kennedy", "Ryan Paevey", "Sydney Sabiston", "Andrew Bushell", "Sarah Luby", "Cherrel Bergen", "Emmy Richardson", "Lam An", "Candace Smith", "Felix Montgomery"]
 cast_count = 15
 +++

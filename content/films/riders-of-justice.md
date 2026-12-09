@@ -19,6 +19,7 @@ countries = ["Denmark", "Sweden"]
 original_language = "Danish"
 spoken_languages = ["Arabic", "Danish", "Estonian"]
 average_rating = 3.85
+rating_count = 92428
 cast = ["Mads Mikkelsen", "Nikolaj Lie Kaas", "Lars Brygmann", "Nicolas Bro", "Andrea Heick Gadeberg", "Gustav Lindh", "Roland Møller", "Albert Rudbeck Lindhardt", "Morten Suurballe", "Jesper Ole Feit Andersen"]
 cast_count = 43
 +++

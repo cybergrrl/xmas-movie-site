@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 712
 cast = ["Katherine Barrell", "Chandler Massey", "Evan Roderick", "Beverley Breuer", "Marissa Leong", "Karee Everett", "Keith MacKechnie", "Sunita Prasad", "Vincent Dangerfield", "Brittany Hunt"]
 cast_count = 19
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.92
+rating_count = 10928
 cast = ["Richard Beymer", "Bill Moseley", "Samantha Scully", "Eric DaRe", "Laura Harring", "Elizabeth Hoffman", "Robert Culp", "Richard C. Adams", "Melissa Hellman", "Isabel Cooley"]
 cast_count = 38
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.08
+rating_count = 6788
 cast = ["Eric Pospisil", "Kathleen Barr", "John Goodman", "Whoopi Goldberg", "Debbie Reynolds", "Bob Newhart", "Eric Idle", "Richard Simmons", "Alec Willows", "Lee Tockar"]
 cast_count = 23
 +++

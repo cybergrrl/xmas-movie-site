@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 2498
 cast = ["Alexandra Swarens", "Olivia Buckle", "Kate McIntyre", "Joseph Miller", "Andrew Perkins", "Tatiana Ivan"]
 cast_count = 6
 +++

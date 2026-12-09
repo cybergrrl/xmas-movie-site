@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 766
 cast = ["Jennifer Love Hewitt", "Brian Hallisay", "Greg Grunberg", "Debra Christofferson", "Joseph C. Phillips", "Rico Aragon", "Lynn Andrews", "Sarah Adina", "Ashley Cole", "Atticus Hallisay"]
 cast_count = 14
 +++

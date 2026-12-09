@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 234
 cast = ["Chad Ridgely", "Michael Buonomo", "Jim Klock", "Doug Burch", "Mike Capozzi", "Aikido Burgess", "Melissa Saint-Amand", "William Mark McCullough", "Amber Jean", "Anthony Paderewski"]
 cast_count = 15
 +++

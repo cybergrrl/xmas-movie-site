@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.27
+rating_count = 27917
 cast = ["Eric Freeman", "James Newman", "Elizabeth Kaitan", "Jean Miller", "Darrel Guilbeau", "Brian Michael Henley", "Corrine Gelfan", "Michael Combatti", "Ken Weichert", "Ron Moriarty"]
 cast_count = 78
 +++

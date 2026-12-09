@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.54
+rating_count = 9833
 cast = ["Maud Adams", "Tommy Hinkley", "Allyce Beasley", "Clint Howard", "Neith Hunter", "Marjean Holden", "Jeanne Bates", "Laurel Lockhart", "Ben Slack", "Conan Yuzna"]
 cast_count = 24
 +++

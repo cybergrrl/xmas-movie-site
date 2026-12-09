@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.3
+rating_count = 1587
 cast = ["Dia Frampton", "Andi René Christensen", "Janet Ivey", "Hayat Nesheiwat", "Stella Parton", "Andrew Brennen", "Jon Lee", "Geoffrey Davin", "Sarah Daddario", "Sterling Victorian"]
 cast_count = 25
 +++

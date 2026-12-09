@@ -19,6 +19,7 @@ countries = ["Italy", "United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Italian"]
 average_rating = 2.27
+rating_count = 3529
 cast = ["Danny DeVito", "Andie MacDowell", "Lucy DeVito", "Antonella Rose", "Wilmer Valderrama", "José Zúñiga", "Adrian Dunbar", "Valéria Cavalli", "Mario de la Rosa", "Tommaso Sacco"]
 cast_count = 34
 +++

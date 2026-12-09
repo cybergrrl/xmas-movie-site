@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 3.71
+rating_count = 11871
 cast = ["Irene Dunne", "Charles Boyer", "Maria Ouspenskaya", "Lee Bowman", "Astrid Allwyn", "Maurice Moscovitch", "Mary Bayless", "Scotty Beckett", "Ferike Boros", "Mary Bovard"]
 cast_count = 31
 +++

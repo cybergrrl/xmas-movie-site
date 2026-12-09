@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.1
+rating_count = 460860
 cast = ["Kevin Spacey", "Russell Crowe", "Guy Pearce", "James Cromwell", "Kim Basinger", "Danny DeVito", "David Strathairn", "Ron Rifkin", "Graham Beckel", "Amber Smith"]
 cast_count = 95
 +++

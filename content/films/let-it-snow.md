@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 2.8
+rating_count = 1038
 cast = ["Candace Cameron Bure", "Jesse Hutch", "Alan Thicke", "Gabrielle Rose", "Dan Willmott", "Alison Thornton", "Samantha Ferris", "Emma Tremblay"]
 cast_count = 8
 +++

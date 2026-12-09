@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.69
+rating_count = 906
 cast = ["Rebecca Dalton", "Jonathan Keltz", "David Pinard", "Joanna Douglas", "Susan Hamann", "Debra Hale", "Adriana Vasquez"]
 cast_count = 7
 +++

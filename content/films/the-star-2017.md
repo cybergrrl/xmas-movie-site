@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.61
+rating_count = 14898
 cast = ["Steven Yeun", "Gina Rodriguez", "Zachary Levi", "Keegan-Michael Key", "Kelly Clarkson", "Anthony Anderson", "Kris Kristofferson", "Ving Rhames", "Gabriel Iglesias", "Patricia Heaton"]
 cast_count = 44
 +++

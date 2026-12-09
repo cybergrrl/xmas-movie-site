@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.23
+rating_count = 2048
 cast = ["Jeremy Morris"]
 cast_count = 1
 +++

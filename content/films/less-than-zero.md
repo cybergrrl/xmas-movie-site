@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["German", "English", "Spanish"]
 average_rating = 3.19
+rating_count = 28774
 cast = ["Andrew McCarthy", "Jami Gertz", "Robert Downey Jr.", "James Spader", "Tony Bill", "Nicholas Pryor", "Donna Mitchell", "Michael Bowen", "Sarah Buxton", "Lisanne Falk"]
 cast_count = 37
 +++

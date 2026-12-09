@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 628
 cast = ["Sarah Ramos", "Carlo Marks", "Marilu Henner", "Michele Scarabelli", "Barbara Pollard", "Rubi Tupper", "Zahf Paroo", "Roark Critchlow", "Kayla Deorksen", "Briton T. Maxwell"]
 cast_count = 10
 +++

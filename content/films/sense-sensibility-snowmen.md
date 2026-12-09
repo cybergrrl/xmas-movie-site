@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 2.76
+rating_count = 825
 cast = ["Erin Krakow", "Luke Macfarlane", "Kimberley Sustad", "Jason McKinnon", "Anna Van Hooft", "Jan Bos", "Ellen Kennedy", "Shiraine Haas", "Keon Boateng", "Deborah Ramsay"]
 cast_count = 23
 +++

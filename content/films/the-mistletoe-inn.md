@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 812
 cast = ["Alicia Witt", "David Alpay", "Casey Manderson", "Lucie Guest", "Linden Banks", "Tiffani Timms", "Benita Ha", "Shiren Van Cooten", "Marion Eisman", "Krzysztof Bryjak"]
 cast_count = 14
 +++

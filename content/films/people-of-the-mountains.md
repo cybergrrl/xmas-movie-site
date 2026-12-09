@@ -19,6 +19,7 @@ countries = ["Hungary"]
 original_language = "Hungarian"
 spoken_languages = ["Hungarian"]
 average_rating = 3.63
+rating_count = 691
 cast = ["János Görbe", "Alice Szellay", "Péterke Ferency", "József Bihari", "Lajos Gárday", "Oszkár Borovszky", "Lenke Egyed", "Imre Toronyi", "György Kürthy", "Elemér Baló"]
 cast_count = 19
 +++

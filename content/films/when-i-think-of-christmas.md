@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.75
+rating_count = 497
 cast = ["Shenae Grimes-Beech", "Niall Matter", "Beth Broderick", "Michelle Creber", "Daniel Bacon", "Jana Benoit", "Alistair Abell", "Remy Marthaller", "Maria Yanagisawa", "Tara Pratt"]
 cast_count = 15
 +++

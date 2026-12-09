@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.97
+rating_count = 837
 cast = ["Emily Hampshire", "Joey Lawrence", "Linda Darlow", "Marilu Henner", "Serge Houde", "L. Harvey Gold", "Paula Shaw", "Chris Gauthier", "Christina Sicoli", "Lisa Durupt"]
 cast_count = 10
 +++

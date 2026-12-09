@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.26
+rating_count = 625
 cast = ["Sam Elliott", "John Corbett", "Sarah Paulson", "Karen Allen", "Emily Alyn Lind", "Elizabeth McLaughlin", "Max Charles", "Richard Fitzpatrick", "Jeremy Akerman", "Eric Keenleyside"]
 cast_count = 16
 +++

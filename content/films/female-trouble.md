@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.94
+rating_count = 60307
 cast = ["Divine", "David Lochary", "Mary Vivian Pearce", "Mink Stole", "Edith Massey", "Cookie Mueller", "Susan Walsh", "Michael Potter", "Ed Peranio", "Paul Swift"]
 cast_count = 41
 +++

@@ -19,6 +19,7 @@ countries = ["United States", "Japan"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 907
 cast = ["Greer Garson", "Zero Mostel", "David Jay", "Bob McFadden", "Ray Owens", "Allen Swift"]
 cast_count = 6
 +++

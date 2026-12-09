@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 580
 cast = ["Brooke Nevin", "Steve Byers", "Patrick Duffy", "Kathleen Laskey", "Dale Whibley", "Jocelyn Hudon", "Charlie Boyle", "Vanessa Burns", "Conrad Coates", "Adrian Groulx"]
 cast_count = 17
 +++

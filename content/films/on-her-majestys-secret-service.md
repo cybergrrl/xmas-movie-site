@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 3.44
+rating_count = 121062
 cast = ["George Lazenby", "Diana Rigg", "Telly Savalas", "Gabriele Ferzetti", "Ilse Steppat", "Bernard Lee", "Lois Maxwell", "George Baker", "Bernard Horsfall", "Desmond Llewelyn"]
 cast_count = 32
 +++

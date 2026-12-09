@@ -19,6 +19,7 @@ countries = ["United States", "Argentina", "Hong Kong SAR China"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 14445
 cast = ["Matilda Fleming", "Maria Dizzia", "Ben Shenkman", "Francesca Scorsese", "Elsie Fisher", "Michael Cera", "Gregg Turkington", "Sawyer Spielberg", "Chris Lazzaro", "Leo Chan"]
 cast_count = 58
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["No Language"]
 average_rating = 4.14
+rating_count = 111781
 cast = ["Charlie Chaplin", "Mack Swain", "Tom Murray", "Henry Bergman", "Malcolm Waite", "Georgia Hale", "Jack Adams", "Frank Aderias", "Leona Aderias", "Lillian Adrian"]
 cast_count = 62
 +++

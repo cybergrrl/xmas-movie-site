@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.64
+rating_count = 412
 cast = ["Erica Deutschman", "Chad Connell", "Tianna Nori", "Michael Dickson", "Chris Violette", "Karen Waddell", "Samantha Madely", "Jennifer Vallance", "Richard Nash", "Ron Kologie"]
 cast_count = 10
 +++

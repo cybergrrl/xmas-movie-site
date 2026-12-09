@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 716
 cast = ["Angela Kinsey", "Lillian Doucet-Roche", "Alec Santos", "Andy Thompson", "Colleen Wheeler", "Jordan Ninkovich", "Fred Ewanuick", "Brian Baumgartner", "Barbara Pollard", "Garry Chalk"]
 cast_count = 19
 +++

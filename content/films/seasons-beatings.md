@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French", "English", "Russian"]
 average_rating = 3.26
+rating_count = 1532
 cast = ["Sabine Azéma", "Emmanuelle Béart", "Charlotte Gainsbourg", "Claude Rich", "Françoise Fabian", "Jean-Pierre Darroussin", "Isabelle Carré", "Samuel Labarthe", "Marie de Villepin"]
 cast_count = 9
 +++

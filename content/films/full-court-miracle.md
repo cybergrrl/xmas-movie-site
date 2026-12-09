@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.71
+rating_count = 3295
 cast = ["Alex D. Linz", "Richard T. Jones", "R.H. Thomson", "Sean Marquette", "Jase Blankfort", "Erik Knudsen", "David Sazant", "Sheila McCarthy", "Linda Kash", "Jason Blicker"]
 cast_count = 20
 +++

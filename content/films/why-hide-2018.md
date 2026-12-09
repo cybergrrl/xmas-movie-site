@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.19
+rating_count = 1184
 cast = ["Charlotte Atkinson", "Elsie Bennett", "Lorna Brown", "Mark Chatterton", "Orla Cottingham", "William Holstead", "Danny Webb"]
 cast_count = 7
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.73
+rating_count = 50904
 cast = ["Willem Dafoe", "Julianne Nicholson", "Christopher Heyerdahl", "Richard Dormer", "Adrien Dorval", "Madeline Wickins", "Michael Greyeyes", "Nive Nielsen", "Nikolai Nikolaeff", "Thorbjørn Harr"]
 cast_count = 16
 +++

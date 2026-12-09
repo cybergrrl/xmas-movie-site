@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Armenian", "English"]
 average_rating = 3.88
+rating_count = 265714
 cast = ["Kitana Kiki Rodriguez", "Mya Taylor", "Karren Karagulian", "Mickey O'Hagan", "Alla Tumanian", "James Ransone", "Luiza Nersisyan", "Arsen Grigoryan", "Ian Edwards", "Scott Krinsky"]
 cast_count = 72
 +++

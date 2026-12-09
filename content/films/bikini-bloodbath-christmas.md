@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.73
+rating_count = 208
 cast = ["Debbie Rochon", "Rachael Robbins", "Niki Rubin", "Lloyd Kaufman", "Phil Hall", "Dick Boland", "Sheri Lynn", "Monique Dupree", "Margaret Rose Champagne", "Sarah Dauber"]
 cast_count = 22
 +++

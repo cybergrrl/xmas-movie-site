@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 686
 cast = ["Ann Harding", "Clive Brook", "Conrad Nagel", "Cecilia Loftus", "Beryl Mercer", "O. P. Heggie", "Flora Sheffield", "David Torrence", "Wally Albright", "Ronnie Cosby"]
 cast_count = 18
 +++

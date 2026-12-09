@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 3.55
+rating_count = 145980
 cast = ["James McAvoy", "Hugh Laurie", "Bill Nighy", "Jim Broadbent", "Imelda Staunton", "Ashley Jensen", "Marc Wootton", "Laura Linney", "Eva Longoria", "Ramona Marquez"]
 cast_count = 47
 +++

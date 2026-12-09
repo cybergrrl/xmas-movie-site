@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 169283
 cast = ["Riley Keough", "Jaeden Martell", "Lia McHugh", "Richard Armitage", "Alicia Silverstone", "Katelyn Wells", "Rebecca Faulkenberry", "Danny Keough", "Lola Reid"]
 cast_count = 9
 +++

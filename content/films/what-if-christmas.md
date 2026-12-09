@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 480
 cast = ["Lori Loughlin", "Tom Cavanagh", "Jonathan Whittaker", "Kari Wong", "Lyla Elliott", "Marisa McIntyre", "Rosemary Dunsmore", "Lanette Ware", "Connie Manfredi", "Ralph Small"]
 cast_count = 12
 +++

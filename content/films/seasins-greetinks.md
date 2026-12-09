@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.4
+rating_count = 617
 cast = ["William 'Billy' Costello", "William Pennell", "Bonnie Poe"]
 cast_count = 3
 +++

@@ -19,6 +19,7 @@ countries = ["Denmark", "Finland", "Germany", "Ireland"]
 original_language = "Finnish"
 spoken_languages = ["Finnish"]
 average_rating = 2.91
+rating_count = 2760
 cast = ["Kari Hietalahti", "Juha Veijonen", "Kari Ketonen", "Risto Kaskilahti", "Erik Carlson", "Elina Knihtilä", "Mikko Kivinen", "Vuokko Hovatta", "Aarre Karén", "Riku Nieminen"]
 cast_count = 25
 +++

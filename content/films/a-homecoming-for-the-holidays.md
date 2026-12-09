@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 316
 cast = ["Laura Osnes", "Stephen Huszar", "P. Lynn Johnson", "Jan Bos", "Havana Guppy", "Donald Heng", "Paula Giroday", "Natalie von Rotsburg", "Jesse Irving", "Markian Tarasiuk"]
 cast_count = 10
 +++

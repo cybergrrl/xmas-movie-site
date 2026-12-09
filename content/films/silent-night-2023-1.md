@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["No Language"]
 average_rating = 2.36
+rating_count = 51604
 cast = ["Joel Kinnaman", "Kid Cudi", "Harold Torres", "Catalina Sandino Moreno", "Valeria Santaella", "Vinny O'Brien", "Acoyani Chacon", "Angeles Woo", "Alejandro De Los Monteros", "Robert 'Rock' Galotti"]
 cast_count = 23
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.3
+rating_count = 429
 cast = ["Dick Van Dyke", "Miko Hughes", "Ashley Johnson", "Melinda Peterson", "Phil Proctor", "Hal Smith", "Melinda Peterson", "Phil Proctor", "Neil Ross", "B.J. Ward"]
 cast_count = 11
 +++

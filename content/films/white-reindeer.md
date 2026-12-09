@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 2239
 cast = ["Anna Margaret Hollyman", "Laura Lemar-Goldsborough", "Lydia Hyslop", "Joe Swanberg", "Chris Doubek", "Yvonne Erickson", "Kevin Clark", "Fernanda Tapia", "Kim Park", "Nathan Williams"]
 cast_count = 35
 +++

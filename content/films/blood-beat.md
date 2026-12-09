@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 8198
 cast = ["Helen Benton", "Terry Brown", "Dana Day", "James Fitzgibbons", "Claudia Peyton", "Peter Spelson", "Franck Miley", "Carol Wagner", "Charlie White", "Andrea Cauchon"]
 cast_count = 10
 +++

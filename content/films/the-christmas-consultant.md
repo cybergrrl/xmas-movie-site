@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 2.77
+rating_count = 470
 cast = ["David Hasselhoff", "Caroline Rhea", "Barclay Hope", "Jess McLeod", "Eliza Faria", "Darien Provost", "Lanette Ware", "Aleks Paunovic"]
 cast_count = 8
 +++

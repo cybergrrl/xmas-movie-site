@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.48
+rating_count = 1660
 cast = ["Monica Engesser", "Amelia Haberman", "James Ray", "Kevin Tye", "Sean G.P. Anderson", "Robert Conway", "Carrie Fee"]
 cast_count = 7
 +++

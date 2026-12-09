@@ -19,6 +19,7 @@ countries = ["Romania", "Spain"]
 original_language = "Romanian"
 spoken_languages = ["Romanian"]
 average_rating = 3.72
+rating_count = 639
 cast = ["Mircea Andreescu", "Ioana Flora", "Gabriela Hamzescu", "Luca Toma", "Adrian Văncică"]
 cast_count = 5
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 451
 cast = ["Torrey DeVitto", "Steve Lund", "Emily Coutts", "Linda Thorson", "Kalinka Pétrie", "Harmon Walsh", "Sean McCann", "Michael Gordin Shore", "Halle Nunes", "Kathy Imrie"]
 cast_count = 21
 +++

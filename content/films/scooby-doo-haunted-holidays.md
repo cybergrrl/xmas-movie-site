@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.13
+rating_count = 6239
 cast = ["Frank Welker", "Mindy Cohn", "Matthew Lillard", "Grey DeLisle", "Dee Bradley Baker", "Carlos Alazraqui", "Crispin Freeman", "Fred Tatasciore"]
 cast_count = 8
 +++

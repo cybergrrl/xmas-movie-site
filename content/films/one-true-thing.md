@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.5
+rating_count = 6879
 cast = ["Meryl Streep", "Renée Zellweger", "William Hurt", "Tom Everett Scott", "Lauren Graham", "Nicky Katt", "James Eckhouse", "Patrick Breen", "Gerrit Graham", "David Byron"]
 cast_count = 63
 +++

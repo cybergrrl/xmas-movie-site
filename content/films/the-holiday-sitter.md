@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 3628
 cast = ["Jonathan Bennett", "George Krissa", "Chelsea Hobbs", "Everett Andres", "Amy Goodmurphy", "Matthew James Dowden", "Todd Matthews", "Nathan Parrott", "Ross Linton", "Mila Morgan"]
 cast_count = 11
 +++

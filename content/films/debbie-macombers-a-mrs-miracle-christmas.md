@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.2
+rating_count = 335
 cast = ["Kaitlin Doubleday", "Steve Lund", "Caroline Rhea", "Paula Shaw", "Bethany Brown", "Jordyn Ashley Olson", "Jason Cermak", "Alice Comer", "Kehli O'Byrne", "Althea Kaye"]
 cast_count = 17
 +++

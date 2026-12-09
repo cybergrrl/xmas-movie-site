@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.43
+rating_count = 409
 cast = ["James Dunn", "Zasu Pitts", "Boots Mallory", "Minna Gombell", "Terrance Ray", "Will Stanton", "Henry Kolker", "Walter Walker", "Astrid Allwyn", "Claude King"]
 cast_count = 19
 +++

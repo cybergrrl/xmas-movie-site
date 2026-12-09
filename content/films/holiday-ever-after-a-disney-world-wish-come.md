@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.02
+rating_count = 12087
 cast = ["Lacey Chabert", "Travis Van Winkle", "Christy Carlson Romano", "Richard Kind", "Bryce Durfee", "Taegen Burns", "Asher Alexander", "Justin Bruening", "Levi Sternshein", "Holly Robinson Peete"]
 cast_count = 39
 +++

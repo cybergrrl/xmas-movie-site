@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.29
+rating_count = 9621
 cast = ["Lacey Chabert", "Wes Brown", "Peter Jacobson", "Melissa Peterman", "Stephen Tobolowsky", "Walter Platz", "Ellen Travolta", "Kristoffer Polaha", "Eric Mabius", "Jake Stormoen"]
 cast_count = 22
 +++

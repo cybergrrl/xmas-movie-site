@@ -19,6 +19,7 @@ countries = ["Japan"]
 original_language = "Japanese"
 spoken_languages = ["Japanese"]
 average_rating = 3.59
+rating_count = 1382
 cast = ["Yumi Adachi", "Shinobu Otake", "Tsunehiko Watase", "Yuta Yamazaki", "Mitsuko Kusabue", "Toki Shiozawa", "Masanobu Ando", "Haruka Suenaga", "Gajirō Satō", "Kirin Kiki"]
 cast_count = 25
 +++

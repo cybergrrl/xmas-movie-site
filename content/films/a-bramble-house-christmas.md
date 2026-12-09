@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.97
+rating_count = 950
 cast = ["Autumn Reeser", "David Haydn-Jones", "Teryl Rothery", "Liam Hughes", "Hilary Jardine", "Julia Benson", "Andrew Airlie", "Bruce Dawson"]
 cast_count = 8
 +++

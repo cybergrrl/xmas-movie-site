@@ -19,6 +19,7 @@ countries = ["Denmark", "Norway", "Sweden"]
 original_language = "Norwegian"
 spoken_languages = ["German", "Norwegian", "Polish", "English"]
 average_rating = 3.53
+rating_count = 372
 cast = ["Svein Scharffenberg", "Gørild Mauseth", "Zbigniew Zamachowski", "Kari Simonsen", "Bjarte Hjelmeland", "Benedikte Lindbeck", "Geir Kvarme", "Turid Gunnes", "Wiesława Mazurkiewicz", "Krister Henriksson"]
 cast_count = 15
 +++

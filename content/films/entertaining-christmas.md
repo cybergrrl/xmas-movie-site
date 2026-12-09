@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 481
 cast = ["Jodie Sweetin", "Brendan Fehr", "Jane Moffat", "Ana Araújo", "Tamara Almeida", "Marcia Bennett", "Howard Hoover", "Elizabeth Whitmere", "Elva Mai Hoover", "Nneka Elliott"]
 cast_count = 14
 +++

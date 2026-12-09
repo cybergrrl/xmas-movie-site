@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.67
+rating_count = 986
 cast = ["Merritt Patterson", "Luke Macfarlane", "Jesse Hutch", "Julia Benson", "Jessica Steen", "Alix West Lefler", "Darien Martin", "Hrothgar Mathews", "Suki Kaiser", "Bobby Stewart"]
 cast_count = 16
 +++

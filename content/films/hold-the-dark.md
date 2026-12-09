@@ -19,6 +19,7 @@ countries = ["Switzerland", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 47556
 cast = ["Jeffrey Wright", "Alexander Skarsgård", "James Badge Dale", "Riley Keough", "Julian Black Antelope", "Tantoo Cardinal", "Macon Blair", "Jonathan Whitesell", "Peter McRobbie", "Beckam Crawford"]
 cast_count = 36
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.53
+rating_count = 484
 cast = ["Charles Fleischer", "Sid Haig", "Caroline Williams", "P. J. Soles", "Dick Miller", "Sadie Katz", "Sarah French", "Victoria De Mare", "Louise Rosealma", "Mikaela Moody"]
 cast_count = 14
 +++

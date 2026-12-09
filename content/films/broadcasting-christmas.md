@@ -19,6 +19,7 @@ countries = ["Brazil"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.68
+rating_count = 1061
 cast = ["Melissa Joan Hart", "Dean Cain", "Cynthia Gibb", "Jackée Harry", "Richard Kline", "Krista Braun", "Todd Litzinger", "Josiah Harvey"]
 cast_count = 8
 +++

@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.44
+rating_count = 77688
 cast = ["Alysson Paradis", "Béatrice Dalle", "Nathalie Roussel", "François-Régis Marchasson", "Jean-Baptiste Tabourin", "Dominique Frot", "Claude Lulé", "Hyam Zaytoun", "Tahar Rahim", "Emmanuel Guez"]
 cast_count = 14
 +++

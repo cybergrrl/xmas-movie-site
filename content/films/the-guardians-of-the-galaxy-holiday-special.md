@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.32
+rating_count = 401498
 cast = ["Chris Pratt", "Dave Bautista", "Karen Gillan", "Pom Klementieff", "Vin Diesel", "Bradley Cooper", "Sean Gunn", "Rhett Miller", "Murry Hammond", "Ken Bethea"]
 cast_count = 33
 +++

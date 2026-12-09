@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.54
+rating_count = 2128
 cast = ["Mae Clarke", "Douglass Montgomery", "Doris Lloyd", "Frederick Kerr", "Enid Bennett", "Bette Davis", "Ethel Griffies", "Rita Carlyle", "Ruth Handforth", "Billy Bevan"]
 cast_count = 13
 +++

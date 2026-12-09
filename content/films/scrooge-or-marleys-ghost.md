@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "No Language"
 spoken_languages = ["No Language"]
 average_rating = 2.9
+rating_count = 1558
 cast = ["Daniel Smith"]
 cast_count = 1
 +++

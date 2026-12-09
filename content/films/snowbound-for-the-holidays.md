@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.08
+rating_count = 320
 cast = ["Vanessa Lengies", "Marcus Rosner", "Kathryn Greenwood", "Ron Lea", "Skywalker Hughes", "Seán Cullen", "Kate Drummond", "Nelu Handa", "Chris Farquhar", "Lisa Cromarty"]
 cast_count = 11
 +++

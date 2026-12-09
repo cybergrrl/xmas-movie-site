@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 965
 cast = ["Jill Wagner", "Mark Deklin", "Holly Robinson Peete", "Barbara Niven", "Andrew Francis", "Ashley Williams", "Michelle Martin", "Daryl Shuttleworth", "Rukiya Bernard", "Chris Cope"]
 cast_count = 25
 +++

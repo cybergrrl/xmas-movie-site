@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 3.37
+rating_count = 281556
 cast = ["Bruce Willis", "Bonnie Bedelia", "William Sadler", "John Amos", "Franco Nero", "William Atherton", "Dennis Franz", "Art Evans", "Fred Thompson", "Tom Bower"]
 cast_count = 94
 +++

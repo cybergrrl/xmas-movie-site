@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 684
 cast = ["Ashley Williams", "Keith D. Robinson", "Kevin Nealon", "Kimberly Williams-Paisley", "Jacob Buster", "Anna Holbrook", "Jim Byrnes", "Logan Donovan", "Anna Daines", "Joe Balanza"]
 cast_count = 20
 +++

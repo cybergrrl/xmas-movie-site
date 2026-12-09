@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.34
+rating_count = 1302
 cast = ["Mayim Bialik", "Ryan McPartlin", "Jo Marie Payton", "Reginald VelJohnson", "Trilby Glover", "Candice Azzara", "Brian Doyle-Murray", "Roxana Ortega", "Rob Mathes", "Carol Mack"]
 cast_count = 24
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.05
+rating_count = 411259
 cast = ["Michael Caine", "Dave Goelz", "Steve Whitmire", "Jerry Nelson", "Frank Oz", "David Rudman", "Don Austen", "Jessica Fox", "Robert Tygner", "Steven Mackintosh"]
 cast_count = 67
 +++

@@ -19,6 +19,7 @@ countries = ["United States", "Japan"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.18
+rating_count = 306
 cast = ["Garry Chalk", "Tony Ail", "Nathan Aswell", "Bailee Reid", "Ian James Corlett", "Michael Donovan", "Kathleen Barr", "Lillian Carlson", "Kent Gallie", "Phil Hayes"]
 cast_count = 17
 +++

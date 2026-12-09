@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 3.65
+rating_count = 114942
 cast = ["Queen Latifah", "LL Cool J", "Timothy Hutton", "Giancarlo Esposito", "Alicia Witt", "Gérard Depardieu", "Jane Adams", "Michel Estime", "Susan Kellermann", "Jascha Washington"]
 cast_count = 90
 +++

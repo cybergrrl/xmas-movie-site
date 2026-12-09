@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 605
 cast = ["Danica McKellar", "Brennan Elliott", "Zarrin Darnell-Martin", "Chad Connell", "Gage Graham-Arbuthnot", "Hattie Kragten", "Dan Lauria", "Angela Asher", "David Keeley", "Kenny Wong"]
 cast_count = 20
 +++

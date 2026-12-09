@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.12
+rating_count = 256
 cast = ["John Dye", "Kathy Ireland", "Mary Donnelly-Haskell", "Liz Torres", "James Kirk", "Kirsten Zien", "Douglas Campbell", "Rebecca Toolan", "Robin Avery", "Rachelle Carson-Begley"]
 cast_count = 10
 +++

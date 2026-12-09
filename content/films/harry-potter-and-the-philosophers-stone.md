@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.84
+rating_count = 3534670
 cast = ["Daniel Radcliffe", "Rupert Grint", "Emma Watson", "Richard Harris", "Tom Felton", "Alan Rickman", "Robbie Coltrane", "Maggie Smith", "Richard Griffiths", "Ian Hart"]
 cast_count = 64
 +++

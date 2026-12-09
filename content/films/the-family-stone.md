@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.06
+rating_count = 262642
 cast = ["Dermot Mulroney", "Sarah Jessica Parker", "Diane Keaton", "Luke Wilson", "Claire Danes", "Rachel McAdams", "Craig T. Nelson", "Tyrone Giordano", "Brian J. White", "Elizabeth Reaser"]
 cast_count = 26
 +++

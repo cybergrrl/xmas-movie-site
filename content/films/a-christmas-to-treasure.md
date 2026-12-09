@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.55
+rating_count = 866
 cast = ["Taylor Frey", "Kyle Dean Massey", "Katie Walder", "Mary-Margaret Humes", "Roberto Aguire", "Nikki McKenzie", "Cort McCown", "Norman Towns", "Autumn Federici", "Sherry Mandujano"]
 cast_count = 11
 +++

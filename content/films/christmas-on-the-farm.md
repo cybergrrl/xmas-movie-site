@@ -19,6 +19,7 @@ countries = ["Australia"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.5
+rating_count = 1068
 cast = ["Poppy Montgomery", "Darren McMullen", "Hugh Sheridan", "Nicholas Brown", "Jeanette Cronin", "Carie Kawa", "Asmara Feik", "Demi Harman", "Lynn Gilmartin", "Molly Wright"]
 cast_count = 22
 +++

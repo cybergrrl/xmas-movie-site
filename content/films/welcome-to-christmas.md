@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 2.87
+rating_count = 568
 cast = ["Jennifer Finnigan", "Eric Mabius", "Sarah Edmondson", "James Kirk", "Lauren McNamara", "Jovanna Huguet", "Taylor Hastings", "Susan Hogan", "Payton Lepinski", "Daniel Bacon"]
 cast_count = 13
 +++

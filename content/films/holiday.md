@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.97
+rating_count = 35993
 cast = ["Katharine Hepburn", "Cary Grant", "Doris Nolan", "Lew Ayres", "Edward Everett Horton", "Henry Kolker", "Binnie Barnes", "Jean Dixon", "Henry Daniell", "Edward Biby"]
 cast_count = 29
 +++

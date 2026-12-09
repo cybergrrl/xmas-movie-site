@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.52
+rating_count = 1489
 cast = ["Walt Disney", "Pinto Colvig"]
 cast_count = 2
 +++

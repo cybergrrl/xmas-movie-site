@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 2979
 cast = ["Bette Midler", "Woody Allen", "Bill Irwin", "Daren Firestone", "Rebecca Nickels", "Paul Mazursky", "Joan Delaney", "Gregory Moore", "Jonathan Guss", "Darrell Mason"]
 cast_count = 26
 +++

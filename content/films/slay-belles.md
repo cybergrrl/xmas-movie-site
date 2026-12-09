@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.38
+rating_count = 1222
 cast = ["Barry Bostwick", "Kristina Klebe", "Susan Slaughter", "Hannah 'Minx' Wagner", "Diane Salinger", "Stephen Ford", "Joel Ezra Hebner", "Richard Moll", "Rich Manley", "Matt Eskew"]
 cast_count = 37
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.41
+rating_count = 5530
 cast = ["Lionel Barrymore", "Maureen O'Sullivan", "Frank Lawton", "Rafaela Ottiano", "Robert Greig", "Lucy Beaumont", "Henry B. Walthall", "Grace Ford", "Pedro de Cordoba", "Arthur Hohl"]
 cast_count = 32
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.28
+rating_count = 3352
 cast = ["Chrissy Metz", "Annalise Basso", "Connor Paolo", "Scout Taylor-Compton", "George Schichtle", "Brisbyn Hood", "Nicole Holmes", "Kennedy Cochran", "Tara Karsian"]
 cast_count = 9
 +++

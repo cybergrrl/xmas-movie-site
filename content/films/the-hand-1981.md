@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 6411
 cast = ["Michael Caine", "Andrea Marcovicci", "Annie McEnroe", "Bruce McGill", "Viveca Lindfors", "Rosemary Murphy", "Mara Hobel", "Pat Corley", "Nicholas Hormann", "Edward Marshall"]
 cast_count = 22
 +++

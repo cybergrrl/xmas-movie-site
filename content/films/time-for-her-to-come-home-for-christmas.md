@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 481
 cast = ["Shenae Grimes-Beech", "Chris Carmack", "Janet Kidder", "Lauren Jackson", "Grace Leer", "Brian Markinson", "Kathleen Duborg", "Katrina Reynolds", "Jay Brazeau", "Josh Zaharia"]
 cast_count = 11
 +++

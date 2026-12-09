@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 11163
 cast = ["Eden Brolin", "Olivia Luccardi", "William Baldwin", "Owen Campbell", "Brad Carter", "Virginia Rand", "Guinevere Turner", "Sam Quartin", "Billy Blair", "Bruce Davis"]
 cast_count = 22
 +++

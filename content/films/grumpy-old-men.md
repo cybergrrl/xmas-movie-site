@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.4
+rating_count = 32627
 cast = ["Jack Lemmon", "Walter Matthau", "Ann-Margret", "Burgess Meredith", "Daryl Hannah", "Kevin Pollak", "Ossie Davis", "Buck Henry", "Christopher McDonald", "John Carroll Lynch"]
 cast_count = 15
 +++

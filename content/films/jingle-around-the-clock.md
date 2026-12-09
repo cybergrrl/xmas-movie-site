@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 657
 cast = ["Brooke Nevin", "Michael Cassidy", "Jeremy Guilbaut", "Andrea Brooks", "David Stuart", "Nelson Wong", "Katerina Katelieva", "Lara Gilchrist", "P. Lynn Johnson", "Catherine Lough Haggquist"]
 cast_count = 14
 +++

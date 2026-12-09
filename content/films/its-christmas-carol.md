@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.82
+rating_count = 766
 cast = ["Emmanuelle Vaugier", "Carrie Fisher", "Olivia Cheng", "Tygh Runyan", "Patti Allan", "Chelah Horsdal", "Rebecca Davis", "Susan Hogan", "Robin Douglas", "Jim Thorburn"]
 cast_count = 24
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 11994
 cast = ["Anna Kendrick", "Melanie Lynskey", "Mark Webber", "Lena Dunham", "Joe Swanberg", "Jude Swanberg", "Chris Swanson", "Eldar Kim", "Megan Mercier", "Chris Renton"]
 cast_count = 31
 +++

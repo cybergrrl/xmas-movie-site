@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.85
+rating_count = 1248
 cast = ["Randy Quaid", "Shane Johnson", "Josh Hammond", "Jason Dohring", "Kiersten Warren", "Adam Vernier", "Taylor Stanley", "Kelly Mullis", "Karl Johnson"]
 cast_count = 9
 +++

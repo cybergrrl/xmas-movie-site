@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 651
 cast = ["Katrina Law", "Carlo Marks", "Steve Bacic", "Islie Hirvonen", "Anthony Bolognese", "Madeline Hirvonen", "Morgana Wyllie", "Brenda Matthews", "Robyn Bradley", "James Yi"]
 cast_count = 16
 +++

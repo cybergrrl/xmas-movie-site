@@ -18,6 +18,7 @@ runtime = 70
 countries = ["United States"]
 original_language = "English"
 average_rating = 3.18
+rating_count = 338
 cast = ["Aleen Isley", "Eric J Holmes", "Sarah Brunner", "Michael Barnett", "Steve Rudzinski", "Paul Stermer", "Paul Anderson", "Melissa Sapienza", "Katy Grant", "Michael Smyth"]
 cast_count = 16
 +++

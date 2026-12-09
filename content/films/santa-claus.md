@@ -19,4 +19,5 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["No Language"]
 average_rating = 3.32
+rating_count = 237
 +++

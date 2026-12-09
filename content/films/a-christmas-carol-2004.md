@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.04
+rating_count = 2161
 cast = ["Kelsey Grammer", "Jesse L. Martin", "Jane Krakowski", "Jason Alexander", "Jennifer Love Hewitt", "Geraldine Chaplin", "Beth Curry", "Ruthie Henshall", "Linzi Hateley", "Julian Ovenden"]
 cast_count = 20
 +++

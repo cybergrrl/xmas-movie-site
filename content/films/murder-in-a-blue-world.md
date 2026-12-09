@@ -19,6 +19,7 @@ countries = ["Spain", "France"]
 original_language = "Spanish"
 spoken_languages = ["Italian", "Spanish"]
 average_rating = 3.25
+rating_count = 1194
 cast = ["Sue Lyon", "Christopher Mitchum", "Jean Sorel", "Ramón Pons", "Charly Bravo", "Alfredo Alba", "Antonio del Real", "David Carpenter", "Ramón Fernández Tejela", "Fernando Hilbeck"]
 cast_count = 15
 +++

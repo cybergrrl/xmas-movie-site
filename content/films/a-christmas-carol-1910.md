@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["No Language"]
 average_rating = 3.05
+rating_count = 1351
 cast = ["Marc McDermott", "Charles Ogle", "William Bechtel", "Viola Dana", "Carey Lee", "Shirley Mason"]
 cast_count = 6
 +++

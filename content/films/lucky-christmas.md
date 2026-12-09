@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.82
+rating_count = 471
 cast = ["Elizabeth Berkley", "Jason Gray-Stanford", "Samantha Kendrick", "Julia Arkos", "Mitchell Kummen", "Mike Bell", "Megan MacArton", "Robert Huculak", "Stephen Eric McIntyre", "Kelly Wolfman"]
 cast_count = 19
 +++

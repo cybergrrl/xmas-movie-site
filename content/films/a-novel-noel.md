@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.77
+rating_count = 1010
 cast = ["Julie Gonzalo", "Brendan Penny", "Kaitlyn Bernard", "Christiaan Westerveld", "Kheon Clarke", "Christine Chatelain", "Nicole Oliver", "Darcy Laurie", "Sunita Prasad", "Tanya Clarke"]
 cast_count = 10
 +++

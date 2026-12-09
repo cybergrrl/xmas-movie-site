@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 439
 cast = ["Jay Leno", "Ed Asner", "Kathy Bates", "Madison Davenport", "Colin Ford", "Brad Garrett", "Shirley Jones", "Norm Macdonald", "Daniel Roebuck", "Andy Griffith"]
 cast_count = 20
 +++

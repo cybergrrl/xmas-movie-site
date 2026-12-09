@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.51
+rating_count = 740
 cast = ["Matthew Kennedy", "Adam Brooks", "Conor Sweeney", "Jeremy Gillespie", "Steven Kostanski"]
 cast_count = 5
 +++

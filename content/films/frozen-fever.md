@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 59759
 cast = ["Kristen Bell", "Idina Menzel", "Jonathan Groff", "Josh Gad", "Santino Fontana", "Chris Williams", "Paul Briggs", "Bailey Ryon", "Mitchell Sink"]
 cast_count = 9
 +++

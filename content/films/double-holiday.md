@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 703
 cast = ["Kristoffer Polaha", "Carly Pope", "Barbara Eve Harris", "Laura Cilevitz", "Ellen David", "Gryffin Hanvelt", "Kyana Teresa", "Matthew Stefiuk", "Judah Katz", "Chad Connell"]
 cast_count = 19
 +++

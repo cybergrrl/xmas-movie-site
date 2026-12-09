@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.3
+rating_count = 11402
 cast = ["Bing Crosby", "Barry Fitzgerald", "Frank McHugh", "James Brown", "Gene Lockhart", "Jean Heather", "Porter Hall", "Fortunio Bonanova", "Eily Malyon", "Risë Stevens"]
 cast_count = 42
 +++

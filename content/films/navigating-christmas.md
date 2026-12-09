@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 857
 cast = ["Chelsea Hobbs", "Stephen Huszar", "Lindsay Gibson", "Tanja Dixon-Warren", "Bobby Stewart", "Everett Andres", "Nahanni Mitchell", "Katherine Haysbert", "Lochlyn Munro", "Laura Lyall"]
 cast_count = 10
 +++

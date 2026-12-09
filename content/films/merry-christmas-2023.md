@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 2.74
+rating_count = 1803
 cast = ["Franck Dubosc", "Emmanuelle Devos", "Danièle Lebrun", "Danielle Fichaud", "Jean-François Cayrey", "Frédéric Deleersnyder"]
 cast_count = 6
 +++

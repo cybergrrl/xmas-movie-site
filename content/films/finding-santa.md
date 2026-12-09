@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 1079
 cast = ["Jodie Sweetin", "Eric Winter", "Katey Hoffman", "Jay Brazeau", "Dolores Drake", "Billy Wickman", "Karen Holness", "Laura Mitchell", "Ian Rozylo", "Brenden Sunderland"]
 cast_count = 18
 +++

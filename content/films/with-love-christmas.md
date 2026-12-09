@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 664
 cast = ["Emilie Ullerup", "Aaron O'Connell", "Rebecca Davis", "Lindsay Winch", "Kazumi Evans", "Milo Shandel", "Rustin Gresiuk", "Jett Klyne", "Ava Julien", "Jason Tremblay"]
 cast_count = 16
 +++

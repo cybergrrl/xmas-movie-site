@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.11
+rating_count = 961
 cast = ["Janel Parrish", "Jeremy Jordan", "Marisol Nichols", "Sadie Coleman", "Piper Rubio", "Anne Sward", "Nova Patten", "Jon Stafford", "Carrie Morgan", "Ashli Auguillard"]
 cast_count = 21
 +++

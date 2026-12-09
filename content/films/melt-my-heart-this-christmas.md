@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.62
+rating_count = 853
 cast = ["Laura Vandervoort", "Stephen Huszar", "Darrin Baker", "Jennifer Wigmore", "Madeline Leon", "John Koensgen", "Tristen Huang", "Jinny Wong", "Tristen Sky"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 2337
 cast = ["Lyndsy Fonseca", "Chandler Massey", "Erika Slezak", "Eric Freeman", "Paige Herschell", "Matt Walton", "Nicholas Delany", "Lea Thompson", "Christopher Lloyd", "Sorika Horng"]
 cast_count = 16
 +++

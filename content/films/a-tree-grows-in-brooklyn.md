@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.93
+rating_count = 4891
 cast = ["Dorothy McGuire", "Joan Blondell", "James Dunn", "Lloyd Nolan", "James Gleason", "Ted Donaldson", "Peggy Ann Garner", "Ruth Nelson", "John Alexander", "B.S. Pully"]
 cast_count = 89
 +++

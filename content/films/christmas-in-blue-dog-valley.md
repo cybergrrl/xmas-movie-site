@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 596
 cast = ["Andrew W. Walker", "Erin Cahill"]
 cast_count = 2
 +++

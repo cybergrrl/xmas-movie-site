@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 3.87
+rating_count = 10284
 cast = ["Rosalind Russell", "Forrest Tucker", "Coral Browne", "Peggy Cass", "Jan Handzlik", "Roger Smith", "Fred Clark", "Connie Gilchrist", "Yuki Shimoda", "Patric Knowles"]
 cast_count = 97
 +++

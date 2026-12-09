@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 998
 cast = ["Mitchell Anderson", "Juliette Cummins", "Xander Berkeley", "Thom Babbes", "Duane Whitaker", "Troy Evans", "Geoffrey Forward", "Gyl Roland", "Stacey Travis", "Lynn Philip Seibel"]
 cast_count = 15
 +++

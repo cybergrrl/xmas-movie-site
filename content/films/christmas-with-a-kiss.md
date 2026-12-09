@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.44
+rating_count = 989
 cast = ["Mishael Morgan", "Ronnie Rowe", "Jaime M. Callica", "Jayd Deroché", "André Bédard", "JaNae Armogan"]
 cast_count = 6
 +++

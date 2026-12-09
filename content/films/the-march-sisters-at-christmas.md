@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 247
 cast = ["Julie Berman", "Kaitlin Doubleday", "Molly Kunz", "Justin Bruening", "Charlie Hofheimer", "Mark Famiglietti", "John Shea", "Melissa Farman", "Paula Plum", "Robert E. Walsh"]
 cast_count = 41
 +++

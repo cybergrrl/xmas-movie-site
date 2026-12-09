@@ -19,6 +19,7 @@ countries = ["Finland"]
 original_language = "Finnish"
 spoken_languages = ["Finnish"]
 average_rating = 3.23
+rating_count = 326
 cast = ["Milka Ahlroth", "Anna Paavilainen", "Mari Rantasila", "Eero Ritala", "Martti Suosalo", "Tommi Korpela", "Irmeli-Unelma Hyde", "Eino Heiskanen", "Samuli Niittymäki", "Niina Koponen"]
 cast_count = 11
 +++

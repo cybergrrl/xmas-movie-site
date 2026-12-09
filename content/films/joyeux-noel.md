@@ -19,6 +19,7 @@ countries = ["Belgium", "France", "Germany", "Romania", "United Kingdom"]
 original_language = "French"
 spoken_languages = ["German", "French", "Latin", "English"]
 average_rating = 3.72
+rating_count = 25014
 cast = ["Diane Kruger", "Benno Fürmann", "Guillaume Canet", "Gary Lewis", "Dany Boon", "Daniel Brühl", "Alex Ferns", "Steven Robertson", "Frank Witter", "Bernard Le Coq"]
 cast_count = 60
 +++

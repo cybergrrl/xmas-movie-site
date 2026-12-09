@@ -18,6 +18,7 @@ runtime = 73
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.64
+rating_count = 337
 cast = ["Jim Klock", "Mike Capozzi", "Coel Mahal", "Kyra Kennedy", "Delton Goodrum", "Chuck Roberts", "Jennifer Meakin", "Crystal Cameron", "Brittany Decatur", "Christopher Fonts"]
 cast_count = 10
 +++

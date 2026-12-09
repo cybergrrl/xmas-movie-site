@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 419
 cast = ["Cindy Busby", "Jake Epstein", "Kathryn Davis", "Darrin Baker", "Ashley Newbrough", "Zoë Barrett-Wood", "Susan Hamann", "Scott Gibson", "Ariel Gerard", "Ben Lindgren"]
 cast_count = 11
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.36
+rating_count = 3042
 cast = ["Seth Green", "Kevin Smith", "Paul Scheer", "Taran Killam", "'Weird Al' Yankovic", "Bruce Vilanch", "Gilbert Gottfried", "Donny Osmond", "Miki Herman", "Jonathan W. Rinzler"]
 cast_count = 33
 +++

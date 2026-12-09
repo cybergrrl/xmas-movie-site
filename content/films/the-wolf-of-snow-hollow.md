@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.25
+rating_count = 76727
 cast = ["Jim Cummings", "Riki Lindhome", "Robert Forster", "Chloe East", "Jimmy Tatro", "Marshall Allman", "Laura Coover", "Jessica Park", "Annie Hamilton", "Kelsey Edwards"]
 cast_count = 17
 +++

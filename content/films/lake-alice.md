@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.65
+rating_count = 1914
 cast = ["Brando Eaton", "Michael Shamus Wiles", "Peter O'Brien", "Eileen Dietz", "Laura Niemi", "Craig Rees", "Brad Schmidt", "Caroline Tudor", "Patrick Burch"]
 cast_count = 9
 +++

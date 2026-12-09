@@ -18,6 +18,7 @@ runtime = 69
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.56
+rating_count = 269
 cast = ["Nate Trevors", "Edson Camacho", "Simon Jackson", "Carli Rader", "Wes Bruff", "Marco Guzmán"]
 cast_count = 6
 +++

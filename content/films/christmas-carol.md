@@ -19,6 +19,7 @@ countries = ["South Korea"]
 original_language = "Korean"
 spoken_languages = ["Korean"]
 average_rating = 3.7
+rating_count = 11846
 cast = ["Jinyoung", "Kim Young-min", "Kim Dong-hwi", "Song Geon-hee", "Heo Dong-won", "Hwang In-sung", "Seo Jin-won", "Kim Jeong-jin", "Yun Yoo-sun", "Jung Hae-kyun"]
 cast_count = 19
 +++

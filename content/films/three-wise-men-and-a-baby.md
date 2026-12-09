@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.13
+rating_count = 3961
 cast = ["Paul Campbell", "Tyler Hynes", "Andrew W. Walker", "Margaret Colin", "Ali Liebert", "Fiona Vroom", "Matt Hamilton", "Paul Almeida", "Jill Teed", "Nicole Major"]
 cast_count = 28
 +++

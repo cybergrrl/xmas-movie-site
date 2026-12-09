@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.72
+rating_count = 2387
 cast = ["Robert Buckley", "Ana Ayora", "Treat Williams", "Sharon Lawrence", "Jonathan Bennett", "Brad Harder", "Celeste 'Coco' Conn", "Nathan Parrott", "Mattia Castrillo", "Michelle Harrison"]
 cast_count = 26
 +++

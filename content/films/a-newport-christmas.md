@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 1596
 cast = ["Ginna Claire Mason", "Wes Brown", "Talia Robinson", "Evan Alexander Smith", "David O'Donnell", "Paige Cummings", "Joseph Dellger", "Tracey B. Wilson", "Regina Schneider", "Amanda Marie Lungaro"]
 cast_count = 13
 +++

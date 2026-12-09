@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 2.85
+rating_count = 1731
 cast = ["Jonathan Bennett", "Brandon Routh", "Eden Sher", "Laurel Lefkow", "Nigel Whitmey", "Frédéric Brossier", "Anand Desai-Barochia", "Jill Winternitz", "Harry Ditson", "Bettina Kenney"]
 cast_count = 17
 +++

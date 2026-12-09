@@ -18,6 +18,7 @@ runtime = 110
 countries = ["United States"]
 original_language = "English"
 average_rating = 3.61
+rating_count = 204
 cast = ["Megan Fairchild", "Fiona Brennan", "Adam Hendrickson", "Colby Clark", "Justin Peck", "Joaquín de Luz", "Adrian Danchig-Waring", "Brittany Pollack", "Teresa Reichlen", "Antonio Carmena"]
 cast_count = 15
 +++

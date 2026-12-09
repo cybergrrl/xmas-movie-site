@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 731
 cast = ["Vincent Price", "Taylor Holmes", "Patrick Whyte", "Nelson Leigh", "Robert Hyatt", "Jill St. John", "Robert Clarke", "Earl Lee", "Queenie Leonard", "Mike Miller"]
 cast_count = 12
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.24
+rating_count = 10541
 cast = ["Lukas Haas", "Len Cariou", "Alex Rocco", "Katherine Helmond", "Jason Presson", "Renata Vanni", "Angelo Bertolini", "Joelle Jacobi", "Jared Rushton", "Gregory Levinson"]
 cast_count = 26
 +++

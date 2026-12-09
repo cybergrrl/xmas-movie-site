@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["German", "English", "Spanish"]
 average_rating = 2.34
+rating_count = 4841
 cast = ["Merritt Patterson", "Andrew Cooper", "Brittany Bristow", "Nicholas Banks", "Geraldine Fitzgerald", "India Fowler", "Esh Alladi", "Antonio Aakeel", "Reece Griffin", "Linda Marshall Miller"]
 cast_count = 12
 +++

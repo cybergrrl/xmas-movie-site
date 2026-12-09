@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.12
+rating_count = 656
 cast = ["Andy Garcia", "Mary-Louise Parker", "Mandy Moore", "Riley Smith", "Cheri Oteri", "Mark Jeffrey Miller", "Ric Reitz", "Greg Perrow", "Jason Davis", "Andrea Powell"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Portuguese", "Spanish"]
 average_rating = 3.15
+rating_count = 5223
 cast = ["Joe Alaskey", "Bob Bergen", "Billy West", "June Foray", "Maurice LaMarche", "Jim Cummings", "Tara Strong", "Jim Jackman", "Paul Julian"]
 cast_count = 9
 +++

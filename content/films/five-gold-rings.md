@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.85
+rating_count = 685
 cast = ["Holland Roden", "Nolan Gerard Funk", "Henriette Ivanans", "Susan Loewen", "Daina Leitold", "Susanna Portnoy", "Myla Volk", "Suzanne Pringle", "Kristen Harris", "Robert Nahum"]
 cast_count = 14
 +++

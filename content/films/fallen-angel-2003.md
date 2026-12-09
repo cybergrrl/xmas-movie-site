@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.22
+rating_count = 253
 cast = ["Gary Sinise", "Joely Richardson", "Gordon Pinsent", "Boyd Banks", "Michael Rhoades", "Jordy Benattar", "Rick Roberts", "Jake Brockman", "Ryan Simpkins", "Bruce Gooch"]
 cast_count = 21
 +++

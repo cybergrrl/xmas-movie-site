@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.75
+rating_count = 488
 cast = ["Noemi Gonzalez", "Stephen Huszar", "Mishka Thébaud", "Ann Pirvu", "Diana Salvatore", "Amanda Martínez", "Juan Chioran", "Allison Feliciano", "Derick Agyemang", "Risha Nanda"]
 cast_count = 15
 +++

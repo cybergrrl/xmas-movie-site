@@ -19,6 +19,7 @@ countries = ["Czechoslovakia", "East Germany"]
 original_language = "Czech"
 spoken_languages = ["Czech"]
 average_rating = 3.97
+rating_count = 34168
 cast = ["Libuše Šafránková", "Pavel Trávníček", "Carola Braunbock", "Rolf Hoppe", "Karin Lesch", "Dana Hlaváčová", "Jan Libíček", "Vítězslav Jandák", "Jaroslav Drbohlav", "Vladimír Menšík"]
 cast_count = 42
 +++

@@ -19,6 +19,7 @@ countries = ["Brazil"]
 original_language = "Portuguese"
 spoken_languages = ["German", "Portuguese"]
 average_rating = 2.88
+rating_count = 1553
 cast = ["Luís Lobianco", "Karina Ramil", "Giulia Benite", "Pedro Miranda", "Lorena Queiroz", "Jandira Martini", "Arthur Kohl", "Eliana Guttman", "Amélia Bittencourt", "Marcelo Laham"]
 cast_count = 27
 +++

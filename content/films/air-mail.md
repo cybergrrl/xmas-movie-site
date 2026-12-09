@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.42
+rating_count = 585
 cast = ["Ralph Bellamy", "Gloria Stuart", "Pat O'Brien", "Slim Summerville", "Lilian Bond", "Russell Hopton", "David Landau", "Leslie Fenton", "Frank Albertson", "Hans Fuerberg"]
 cast_count = 34
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 935
 cast = ["Eloise Mumford", "Michael Stahl-David", "Christopher Lloyd", "William Shatner", "Tess Atkins", "Laura Soltis", "Christina Jastrzembska", "Rob Heschl", "Sean McNamara", "Aubrey Arnason"]
 cast_count = 17
 +++

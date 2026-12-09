@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.48
+rating_count = 50055
 cast = ["Christina Milian", "Devale Ellis", "Kofi Siriboe", "Kalen Allen", "Mitch Grassi", "Scott Hoying", "Kirstin Maldonado", "Kevin Olusola", "Matt Sallee", "Priyanka"]
 cast_count = 40
 +++

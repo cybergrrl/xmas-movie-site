@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.73
+rating_count = 7953
 cast = ["Georgia Acken", "Mena Massoud", "Olivia Scott Welch", "Gus Kenworthy", "Chloë Levine", "Derek Johns", "Laurent Pitre", "Madison Baines", "Sophie McIntosh", "Isabelle Boulton"]
 cast_count = 20
 +++

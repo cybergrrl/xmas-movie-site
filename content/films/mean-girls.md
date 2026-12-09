@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Swahili", "English", "German", "Vietnamese"]
 average_rating = 3.81
+rating_count = 3668438
 cast = ["Lindsay Lohan", "Rachel McAdams", "Lizzy Caplan", "Lacey Chabert", "Amanda Seyfried", "Daniel Franzese", "Jonathan Bennett", "Rajiv Surendra", "Tina Fey", "Tim Meadows"]
 cast_count = 68
 +++

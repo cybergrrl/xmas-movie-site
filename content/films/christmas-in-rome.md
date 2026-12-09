@@ -19,6 +19,7 @@ countries = ["Italy", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Italian"]
 average_rating = 2.5
+rating_count = 2573
 cast = ["Lacey Chabert", "Sam Page", "Franco Nero", "Holly Hayes", "Bryan Bounds", "Fernanda Diniz", "Petar Cvirn", "Natasha Estelle", "Francesca De Martini", "Simone Spinazzè"]
 cast_count = 13
 +++

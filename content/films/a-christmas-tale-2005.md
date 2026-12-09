@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 3.26
+rating_count = 1825
 cast = ["Maru Valdivielso", "Christian Casas", "Roger Babià", "Pau Poch", "Daniel Casadellà", "Ivana Baquero", "Elsa Pataky", "José Torija", "Loquillo", "Saurí"]
 cast_count = 13
 +++

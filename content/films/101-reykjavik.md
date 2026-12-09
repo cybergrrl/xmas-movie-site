@@ -19,6 +19,7 @@ countries = ["Denmark", "France", "Germany", "Iceland", "Norway"]
 original_language = "Icelandic"
 spoken_languages = ["English", "Icelandic", "Spanish"]
 average_rating = 3.31
+rating_count = 3228
 cast = ["Victoria Abril", "Hilmir Snær Guðnason", "Hanna María Karlsdóttir", "Þrúður Vilhjálmsdóttir", "Þröstur Leó Gunnarsson", "Ólafur Darri Ólafsson", "Gudmundur Thorvaldsson", "Baltasar Kormákur", "Lilja Nótt Þórarinsdóttir", "Jóhann Sigurðarson"]
 cast_count = 47
 +++

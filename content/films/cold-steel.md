@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 2.93
+rating_count = 902
 cast = ["Brad Davis", "Sharon Stone", "Jonathan Banks", "Jay Acovone", "Adam Ant", "Eddie Egan", "Sy Richardson", "Anne Haney", "Heidi Kozak", "Ron Karabatsos"]
 cast_count = 12
 +++

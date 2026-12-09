@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.5
+rating_count = 104652
 cast = ["Owen Campbell", "Charlie Tahan", "Elizabeth Cappuccino", "Max Talisman", "Sawyer Barth", "Amy Hargreaves", "Adea Lennox", "Ethan Botwick", "Philip H. Ashley", "Justin Rose"]
 cast_count = 15
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 3.1
+rating_count = 385
 cast = ["Jill Wagner", "Lucas Bryant", "Cassidy Nugent", "Clare Filipow", "Oscar Farrell", "Tom Pickett", "Annabel Kershaw", "Jason Burkart", "Jayce Barreiro", "Vera Ann Frederickson"]
 cast_count = 17
 +++

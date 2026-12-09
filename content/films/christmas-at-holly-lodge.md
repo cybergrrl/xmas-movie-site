@@ -19,6 +19,7 @@ countries = ["United States", "Canada", "United Arab Emirates"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 653
 cast = ["Alison Sweeney", "Jordan Bridges", "Sheryl Lee Ralph", "Latonya Williams", "Yan-Kay Crystal Lowe", "Toby Levins", "Audrey Smallman", "Adrian Hough", "Aria DeMaris", "Arpad Balogh"]
 cast_count = 22
 +++

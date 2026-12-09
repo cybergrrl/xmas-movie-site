@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 61439
 cast = ["Zoey Deutch", "Kendrick Sampson", "Ray Nicholson", "Leah Sava Jeffries", "Shay Mitchell", "Jojo T. Gibbs", "Javicia Leslie", "Chido Nwokocha", "Connor Hines", "Rose Abdoo"]
 cast_count = 27
 +++

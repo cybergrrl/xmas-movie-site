@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.33
+rating_count = 80536
 cast = ["Mike Weinberg", "French Stewart", "Missi Pyle", "Erick Avari", "Barbara Babcock", "Jason Beghe", "Joanna Going", "Chelsea Russo", "Gideon Jacobs", "Clare Carey"]
 cast_count = 17
 +++

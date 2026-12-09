@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.63
+rating_count = 590
 cast = ["Jess Anderson", "Christopher Bower", "Joseph Caban", "Steve Christopher", "Dixie Gers", "Ryan King", "David E. McMahon", "Michael Merchant", "Cassondra Brian", "Ian F. Scott"]
 cast_count = 18
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 2778
 cast = ["Bret Iwan", "Kaitlyn Robrock", "Tony Anselmo", "Tress MacNeille", "Bill Farmer", "April Winchell", "Eric Bauza", "Jason Marsden"]
 cast_count = 8
 +++

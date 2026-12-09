@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.07
+rating_count = 509
 cast = ["Barbara Stanwyck", "Robert Cummings", "Diana Lynn", "Patric Knowles", "Peggy Wood", "Robert Benchley", "Willie Best", "Natalie Wood", "Gregory Marshall", "Mary Young"]
 cast_count = 37
 +++

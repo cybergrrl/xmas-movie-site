@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.43
+rating_count = 5732
 cast = ["Dan Haggerty", "Julie Austin", "Deanna Lund", "Borah Silver", "Mansell Rivers-Bland", "Christopher Graham", "Laura Lichstein", "Stacey Dye", "Winter Monk", "Jeff Austin"]
 cast_count = 36
 +++

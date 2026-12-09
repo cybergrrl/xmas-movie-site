@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.48
+rating_count = 1392
 cast = ["Jessy Schram", "Sam Page", "Crystal Balint", "Hayley Sales", "Cheryl Ladd", "Andrew Kavadas", "Nicole LaPlaca", "Gerard Plunkett", "Mike Carpenter"]
 cast_count = 9
 +++

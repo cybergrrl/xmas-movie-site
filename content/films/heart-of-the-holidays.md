@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 631
 cast = ["Vanessa Lengies", "Corey Sevier", "René Escobar Jr.", "Paul Sun-Hyung Lee", "Jayne Eastwood", "Andrew Bushell", "Tara Joshi", "Maria Ricossa", "Tina Jung", "Bill Lake"]
 cast_count = 11
 +++

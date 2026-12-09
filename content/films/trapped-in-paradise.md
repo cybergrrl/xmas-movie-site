@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["Italian", "English"]
 average_rating = 2.85
+rating_count = 13236
 cast = ["Nicolas Cage", "Jon Lovitz", "Dana Carvey", "Mädchen Amick", "Florence Stanley", "Donald Moffat", "Angela Paton", "John Ashton", "Richard Jenkins", "Paul Lazar"]
 cast_count = 27
 +++

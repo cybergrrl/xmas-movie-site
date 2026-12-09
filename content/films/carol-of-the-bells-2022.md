@@ -19,6 +19,7 @@ countries = ["Poland", "Ukraine"]
 original_language = "Ukrainian"
 spoken_languages = ["Ukrainian", "German", "Polish", "Russian"]
 average_rating = 3.84
+rating_count = 1517
 cast = ["Yana Koroliova", "Andrii Mostrenko", "Polina Gromova", "Joanna Opozda", "Mirosław Haniszewski", "Khrystyna Ushytska", "Tomasz Sobczak", "Alla Binieieva", "Evgeniya Solodovnik", "Timofey Dmitrienko"]
 cast_count = 28
 +++

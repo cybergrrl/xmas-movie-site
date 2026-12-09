@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 4348
 cast = ["Harley Jane Kozak", "Jamey Sheridan", "Thora Birch", "Ethan Embry", "Kevin Nealon", "Andrea Martin", "Lauren Bacall", "Amy Oberer", "Renée Taylor", "Leslie Nielsen"]
 cast_count = 54
 +++

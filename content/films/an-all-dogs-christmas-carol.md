@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 2524
 cast = ["Steven Weber", "Dom DeLuise", "Bebe Neuwirth", "Sheena Easton", "Ernest Borgnine", "Charles Nelson Reilly", "Beth Andersen", "Taylor Emerson", "Myles Jeffrey", "Aria Noelle Curzon"]
 cast_count = 12
 +++

@@ -19,6 +19,7 @@ countries = ["Sweden"]
 original_language = "Swedish"
 spoken_languages = ["Swedish"]
 average_rating = 3.18
+rating_count = 2112
 cast = ["Jonas Karlsson", "Simon Larson", "Jennie Silfverhjelm", "Vanna Rosenberg", "Filip Berg", "Ingela Olsson", "Claes Månsson", "Adam Pålsson", "Peter Dalle", "Josefin Neldén"]
 cast_count = 27
 +++

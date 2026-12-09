@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.39
+rating_count = 3974
 cast = ["Nia Fairweather", "Adriana DeMeo", "Chris Noth", "Otoja Abit", "Cooper Koch", "David Anzuelo", "Denny Dillon", "Natasha Goodman", "Camilla Harden", "Tyra Ferrell"]
 cast_count = 15
 +++

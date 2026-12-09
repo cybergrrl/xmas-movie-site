@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 448
 cast = ["Amy Groening", "Michael Rady", "Taylor Blake", "Randy Apostle", "Adam Hurtig", "Stephanie Sy", "Lois Brothers", "Robert Nahum", "Donna Fletcher", "Aaron Merke"]
 cast_count = 12
 +++

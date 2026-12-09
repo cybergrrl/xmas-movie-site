@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 405
 cast = ["Tatyana Ali", "Dondré Whitfield", "Dennis Haysbert", "Patti LaBelle", "Amanda Brooks", "Shi Ne Nielson", "Alyshia Ochse", "Greyson Chadwick", "Kelly Collins Lintz", "Jaida - Iman Benjamin"]
 cast_count = 19
 +++

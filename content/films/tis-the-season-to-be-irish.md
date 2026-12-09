@@ -19,6 +19,7 @@ countries = ["United States", "Ireland"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.62
+rating_count = 1204
 cast = ["Fiona Gubelmann", "Eoin Macken", "Rosemary Henderson", "Jolly Abraham", "David Herlihy", "Flavia Watson", "Tara Egan Langley", "Shane O'Reilly", "Rowan Finken", "Sophia Adli"]
 cast_count = 12
 +++

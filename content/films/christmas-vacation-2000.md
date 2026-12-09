@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 2.94
+rating_count = 3510
 cast = ["Massimo Boldi", "Christian De Sica", "Megan Gale", "Enzo Salvi", "Carmen Electra", "Monica Scattini", "Irene Ferri", "Virginie Marsan", "Francesca Romana Messere", "Micaela Ramazzotti"]
 cast_count = 31
 +++

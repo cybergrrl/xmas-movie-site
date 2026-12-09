@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 2.61
+rating_count = 388
 cast = ["Diego Abatantuono", "Nino Frassica", "Michele Foresta", "Violante Placido", "Carol Alt", "Elio", "Nini Salerno", "Primo Reggiani", "Valentina Filippeschi", "Paolo Hendel"]
 cast_count = 17
 +++

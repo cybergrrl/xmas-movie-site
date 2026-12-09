@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.19
+rating_count = 4364
 cast = ["Madelaine Petsch", "Mena Massoud", "Max Lloyd-Jones", "Kayleigh Shikanai", "Jamison Belushi", "Jayne Eastwood", "Neil Crone", "Morgan David Jones", "Aldrin Bundoc", "AJ Zoldy"]
 cast_count = 20
 +++

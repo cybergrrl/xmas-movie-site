@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.61
+rating_count = 572
 cast = ["Margaret Sullavan", "John Boles", "Edna May Oliver", "Billie Burke", "Benita Hume", "Reginald Denny", "George Meeker", "Jimmy Butler", "Noel Francis", "Geneva Mitchell"]
 cast_count = 71
 +++

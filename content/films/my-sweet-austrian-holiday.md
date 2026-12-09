@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 568
 cast = ["Brittany Bristow", "Will Kemp", "Richard Sheridan Willis", "Suzanne McKenney", "Catherine Disher", "Jinesea Bianca Lewis", "Toni Ellwand", "Adam Boncz", "Bryan Okes", "Casey Dudley"]
 cast_count = 11
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.57
+rating_count = 602
 cast = ["Caroline Williams", "Lauren-Marie Taylor", "Tom Malloy", "Nicholas Vince", "David Lenik", "Tom Moynahan", "Cedric Gegel", "Johnny Vivash", "Peyton Michelle Edwards", "Natalie Veater"]
 cast_count = 18
 +++

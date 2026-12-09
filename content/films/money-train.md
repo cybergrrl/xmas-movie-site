@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 19303
 cast = ["Wesley Snipes", "Woody Harrelson", "Jennifer Lopez", "Robert Blake", "Chris Cooper", "Joe Grifasi", "Scott Sowers", "Skipp Sudduth", "Aida Turturro", "Vincent Pastore"]
 cast_count = 49
 +++

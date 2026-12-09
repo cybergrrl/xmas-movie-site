@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 891
 cast = ["Kimberley Sustad", "John Brotherton", "Laura Soltis", "Matthew Kevin Anderson", "Leila Harrison", "Kallie Hu", "Garfield Wilson", "Nik Andrews", "Marissa Leong", "Veronica Long"]
 cast_count = 13
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.72
+rating_count = 828
 cast = ["Rudolf Ising", "Johnny Murray"]
 cast_count = 2
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.82
+rating_count = 551
 cast = ["Natalie Hall", "Alec Santos", "Presley Allard", "Henry Alessandroni", "Stephanie Herrera", "Kathryn Davis", "Ashley Newbrough", "Cindy Busby", "Steve McCormick", "Darrin Baker"]
 cast_count = 11
 +++

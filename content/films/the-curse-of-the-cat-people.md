@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.41
+rating_count = 12808
 cast = ["Simone Simon", "Kent Smith", "Jane Randolph", "Ann Carter", "Eve March", "Julia Dean", "Elizabeth Russell", "Erford Gage", "Sir Lancelot", "Nita Hunter"]
 cast_count = 11
 +++

@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.15
+rating_count = 1543
 cast = ["John C. Reilly", "Alex Wolff", "Hailey Benton Gates", "Samia Benazzouz", "Chloe Park", "Valerio Santucci", "Francesca Figus", "Tania Hanyoung Park", "Shi Yang"]
 cast_count = 9
 +++

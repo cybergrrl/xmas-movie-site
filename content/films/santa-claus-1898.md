@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["No Language"]
 average_rating = 3.18
+rating_count = 3748
 cast = ["Laura Bayley", "Dorothy Smith", "Harold Smith"]
 cast_count = 3
 +++

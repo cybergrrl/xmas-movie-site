@@ -19,6 +19,7 @@ countries = ["United States", "Japan"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 4071
 cast = ["Red Buttons", "Ethel Merman", "Mickey Rooney", "Alan Sues", "Jackie Vernon", "Shelley Winters", "Paul Frees", "Billie Mae Richards", "Harold Peary", "Shelby Flint"]
 cast_count = 19
 +++

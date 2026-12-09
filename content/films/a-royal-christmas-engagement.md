@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.59
+rating_count = 325
 cast = ["Paige Bach", "James Nitti", "John Schneider", "Louie Chapman", "Samantha Dawson", "Mariah Robinson", "John Colton", "Angela Nicholas", "Addam Bramich", "Anna Simone Scott"]
 cast_count = 15
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.76
+rating_count = 3966
 cast = ["Sorrell Booke", "Gene Evans", "Taylor Lacher", "Joan McCall", "Shelley Morrison", "Carolyn Stellar", "John Durren", "Leif Garrett", "Gail Smale", "Dawn Lyn"]
 cast_count = 13
 +++

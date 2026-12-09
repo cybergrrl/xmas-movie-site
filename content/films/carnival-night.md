@@ -19,6 +19,7 @@ countries = ["Soviet Union"]
 original_language = "Russian"
 spoken_languages = ["Russian"]
 average_rating = 3.72
+rating_count = 4057
 cast = ["Igor Ilyinsky", "Lyudmila Gurchenko", "Yuri Belov", "Georgiy Kulikov", "Sergei Filippov", "Olga Vlasova", "Andrei Tutyshkin", "Tamara Nosova", "Gennadi Yudin", "Vladimir Zeldin"]
 cast_count = 65
 +++

@@ -18,6 +18,7 @@ runtime = 90
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.14
+rating_count = 980
 cast = ["Nikki DeLoach", "Kristoffer Polaha", "Sharon Lawrence", "Eliza Hayes Maher", "Brad Paisley", "Rob Mayes", "Erin Cahill", "Susan Silvestri", "J.T. Nagle", "Luke Benward"]
 cast_count = 43
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.59
+rating_count = 9351
 cast = ["Jane Higginson", "Tracy Fraim", "Brian Bremer", "William Thorne", "Neith Hunter", "Amy L. Taylor", "Mickey Rooney", "Eric Welch", "Van Quattro", "Clint Howard"]
 cast_count = 21
 +++

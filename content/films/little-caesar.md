@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.5
+rating_count = 20369
 cast = ["Edward G. Robinson", "Douglas Fairbanks Jr.", "Glenda Farrell", "William Collier Jr.", "Sidney Blackmer", "Ralph Ince", "Thomas E. Jackson", "Stanley Fields", "Maurice Black", "George E. Stone"]
 cast_count = 32
 +++

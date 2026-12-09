@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.71
+rating_count = 170849
 cast = ["Noah Schnapp", "Alex Garfin", "Hadley Belle Miller", "Mariel Sheets", "Marleik 'Mar Mar' Walker", "Rebecca Bloom", "Anastasia Bredikhina", "Venus Schultheis", "Francesca Capaldi", "Bill Melendez"]
 cast_count = 43
 +++

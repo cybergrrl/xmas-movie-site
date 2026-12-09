@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.72
+rating_count = 18541
 cast = ["Jake Borelli", "Niko Terho", "Britt Baron", "Japhet Balaban", "Peter Paige", "Karamo Brown", "Becca Hurd", "Matt Lusk", "Jamaal Fields-Green", "Destiny Hernandez"]
 cast_count = 28
 +++

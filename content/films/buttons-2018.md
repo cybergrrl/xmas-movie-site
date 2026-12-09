@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 352
 cast = ["Kate Winslet", "Robert Redford", "Dick Van Dyke", "Angela Lansbury", "Katie McGrath", "Ioan Gruffudd", "Jane Seymour", "Roma Downey", "Paul Greene", "Robert Picardo"]
 cast_count = 57
 +++

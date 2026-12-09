@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.53
+rating_count = 160004
 cast = ["Kelly Sheridan", "Kirby Morrow", "Tim Curry", "Peter Kelamis", "Christopher Gaze", "Ian James Corlett", "French Tickner", "Kathleen Barr", "Cathy Weseluck", "Alex Doduk"]
 cast_count = 20
 +++

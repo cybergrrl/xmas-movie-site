@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 519
 cast = ["Katie Findlay", "Wyatt Nash", "Andrea Brooks", "Faith Ford", "Ted McGinley", "Kazumi Evans", "Steve Bacic"]
 cast_count = 7
 +++

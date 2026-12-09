@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 3307
 cast = ["Elise Bauman", "Tattiawna Jones", "Ricki Lake", "Wendy Crewson", "Enrico Colantoni", "Shawn Ahmed", "Sonia Dhillon Tully", "Connie Manfredi", "Madelyn Keys", "Louise Kerr"]
 cast_count = 12
 +++

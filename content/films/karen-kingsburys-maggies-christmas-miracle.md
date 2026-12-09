@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.04
+rating_count = 615
 cast = ["Jill Wagner", "Luke Macfarlane", "Laura Soltis", "Viv Leacock", "Lane Edwards", "Françoise Yip", "Kelsey Kupecky", "Jordyn Ashley Olson", "Marcus Zane", "Glynis Davies"]
 cast_count = 16
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.36
+rating_count = 10524
 cast = ["Bethany Joy Lenz", "Kristoffer Polaha", "Colton Little", "A.K. Benninghofen", "Annabelle Borke", "Jennifer Cortese", "Jonathan Frakes", "David Alexander", "Tommy Cresswell", "Robert Picardo"]
 cast_count = 20
 +++

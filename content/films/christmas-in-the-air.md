@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 473
 cast = ["Catherine Bell", "Eric Close", "Ken Tremblett", "Malcolm Stewart", "Emily Holmes", "Trinity Likins", "Jesse Filkow", "David Stuart", "Gretal Montgomery", "Cardi Wong"]
 cast_count = 15
 +++

@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.67
+rating_count = 8844
 cast = ["Catherine Deneuve", "Jean-Paul Roussillon", "Anne Consigny", "Mathieu Amalric", "Chiara Mastroianni", "Melvil Poupaud", "Emmanuelle Devos", "Hippolyte Girardot", "Laurent Capelluto", "Émile Berling"]
 cast_count = 27
 +++

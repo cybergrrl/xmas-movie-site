@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.68
+rating_count = 1635
 cast = ["Steven Hubbell", "Casey O'Keefe", "Gwen Van Dam", "D.J. Hale", "Whitney Nielsen", "David Ruprecht", "Dakota Shepard", "Joseph Keane", "Cole Gleason", "Ryan Carnahan"]
 cast_count = 11
 +++

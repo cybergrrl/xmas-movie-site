@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 4263
 cast = ["Anna Camp", "Adam Pally", "Pete Burris", "Frank Nicotero", "Derek Russo", "Candy McLellan", "Tom Glynn", "Keith Flippen", "Donnie Evans", "Holly Stevenson"]
 cast_count = 12
 +++

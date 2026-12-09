@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 769
 cast = ["Julie Gonzalo", "Ronnie Rowe", "BJ Harrison", "Lucia Walters", "Alison Araya", "Donna Benedicto", "Kehli O'Byrne", "Keenan Mentzos", "Lindsay Gibson", "Matty Finochio"]
 cast_count = 17
 +++

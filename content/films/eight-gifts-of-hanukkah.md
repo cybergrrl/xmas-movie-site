@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.12
+rating_count = 705
 cast = ["Inbar Lavi", "Jake Epstein", "Sheila Tyson", "Barry W. Levy", "Alice Rose", "Natalie Malaika", "Amitai Marmorstein", "Michael Denis", "Oliver Rice", "Doron Bell"]
 cast_count = 16
 +++

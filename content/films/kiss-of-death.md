@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.65
+rating_count = 8810
 cast = ["Victor Mature", "Brian Donlevy", "Coleen Gray", "Richard Widmark", "Taylor Holmes", "Howard Smith", "Karl Malden", "Anthony Ross", "Robert Adler", "Rollin Bauer"]
 cast_count = 74
 +++

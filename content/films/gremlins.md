@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 3.64
+rating_count = 729716
 cast = ["Zach Galligan", "Phoebe Cates", "Hoyt Axton", "Frances Lee McCain", "Corey Feldman", "Keye Luke", "John Louie", "Dick Miller", "Jackie Joseph", "Polly Holliday"]
 cast_count = 55
 +++

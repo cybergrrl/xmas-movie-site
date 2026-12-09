@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Catalan; Valencian"
 spoken_languages = ["Catalan; Valencian", "English", "Spanish"]
 average_rating = 3.31
+rating_count = 2335
 cast = ["Miki Esparbé", "Bárbara Santa-Cruz", "Alberto San Juan", "Victoria Luengo", "Àlex Maruny", "Montserrat Carulla", "Asunción Balaguer", "Berto Romero", "Abel Folk", "Clara Segura"]
 cast_count = 30
 +++

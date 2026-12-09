@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.76
+rating_count = 401
 cast = ["Mario López", "Dean Cain", "Paris Hilton", "Gary Valentine", "Elisa Donovan", "Brennan Bailey", "Kayley Stallings", "Michael William Arnold", "Casper Van Dien", "Joey Diaz"]
 cast_count = 19
 +++

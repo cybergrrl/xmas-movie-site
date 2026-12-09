@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.3
+rating_count = 19747
 cast = ["Holly Hunter", "Robert Downey Jr.", "Anne Bancroft", "Charles Durning", "Dylan McDermott", "Geraldine Chaplin", "Steve Guttenberg", "Cynthia Stevenson", "Claire Danes", "Emily Ann Lloyd"]
 cast_count = 31
 +++

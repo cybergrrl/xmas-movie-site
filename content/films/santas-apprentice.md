@@ -19,6 +19,7 @@ countries = ["France", "Australia", "Ireland"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.41
+rating_count = 1892
 cast = ["Nathan Simony", "Benoît Allemane", "Julie Gayet", "Lorànt Deutsch", "Pierre-François Martin-Laval", "Line Renaud", "Isabelle Mergault", "Bruno Salomone", "Jean-Pierre Marielle"]
 cast_count = 9
 +++

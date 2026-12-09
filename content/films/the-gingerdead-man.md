@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.8
+rating_count = 17780
 cast = ["Gary Busey", "Robin Sydney", "Ryan Locke", "Larry Cedar", "Jonathan Chase", "Alexia Aleman", "Margaret Blye", "Newell Alexander", "James Snyder", "E. Dee Biddlecome"]
 cast_count = 18
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.87
+rating_count = 169738
 cast = ["Boris Karloff", "June Foray", "Dal McKennon", "Thurl Ravenscroft"]
 cast_count = 4
 +++

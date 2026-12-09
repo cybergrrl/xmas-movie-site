@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.3
+rating_count = 19265
 cast = ["Eliza Taylor", "Andie MacDowell", "Jake Lacy", "Ben Rosenbaum", "Neil Crone", "Michael Xavier", "Lori Hallier", "Anthony Sherwood", "Mag Ruffman", "Bill Lake"]
 cast_count = 18
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.6
+rating_count = 136110
 cast = ["Matthew McConaughey", "Jennifer Garner", "Michael Douglas", "Breckin Meyer", "Lacey Chabert", "Robert Forster", "Anne Archer", "Emma Stone", "Daniel Sunjata", "Noureen DeWulf"]
 cast_count = 47
 +++

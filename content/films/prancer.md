@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.17
+rating_count = 7191
 cast = ["Rebecca Harrell Tickell", "Sam Elliott", "John Duda", "Rutanya Alda", "Cloris Leachman", "Ariana Richards", "Abe Vigoda", "Michael Constantine", "Mark Rolston", "Johnny Galecki"]
 cast_count = 27
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.38
+rating_count = 2265
 cast = ["Barbara Stanwyck", "George Brent", "Warner Anderson", "Lucile Watson", "John Ridgely", "Eve Arden", "Jerome Cowan", "Esther Dale", "Scotty Beckett", "Bobby Cooper"]
 cast_count = 20
 +++

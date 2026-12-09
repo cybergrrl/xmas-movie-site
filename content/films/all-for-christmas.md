@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.57
+rating_count = 12191
 cast = ["Whitney Leavitt", "Jesse Kove", "Autumn Federici", "JaNa Craig", "Meredith Thomas", "Ansley Gordon", "Whitney Leavitt", "Jenna Michno", "Yan-Kay Crystal Lowe", "Ciarra Carter"]
 cast_count = 20
 +++

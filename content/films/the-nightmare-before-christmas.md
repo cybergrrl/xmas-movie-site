@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.97
+rating_count = 2145762
 cast = ["Danny Elfman", "Chris Sarandon", "Catherine O'Hara", "William Hickey", "Glenn Shadix", "Paul Reubens", "Ken Page", "Edward Ivory", "Susan McBride", "Debi Durst"]
 cast_count = 36
 +++

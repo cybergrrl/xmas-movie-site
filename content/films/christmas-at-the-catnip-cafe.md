@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 2163
 cast = ["Paul Campbell", "Erin Cahill", "Frances Flanagan", "Ian Collins", "Meganne Young", "Mila Morgan", "Jess Brown", "William Carson", "Sarah Almonte Peguero", "Kwesi Ameyaw"]
 cast_count = 20
 +++

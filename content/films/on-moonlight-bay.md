@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.33
+rating_count = 2382
 cast = ["Doris Day", "Gordon MacRae", "Jack Smith", "Leon Ames", "Rosemary DeCamp", "Mary Wickes", "Ellen Corby", "Billy Gray", "Henry East", "Jeffrey Stevens"]
 cast_count = 18
 +++

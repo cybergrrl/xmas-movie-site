@@ -19,6 +19,7 @@ countries = ["Finland", "France", "Norway"]
 original_language = "English"
 spoken_languages = ["Norwegian", "English"]
 average_rating = 2.55
+rating_count = 16435
 cast = ["Martin Starr", "Amrita Acharia", "Kiran Shah", "Townes Bunner", "Zoe Winther-Hansen", "Calle Hellevang Larsen", "Henriette Steenstrup", "Jeppe Beck Laursen", "Eldar Vågan", "Marianne Jonger"]
 cast_count = 15
 +++

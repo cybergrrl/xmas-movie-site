@@ -17,6 +17,7 @@ director = "Alan Maxson, Shawn Schminke"
 runtime = 53
 original_language = "English"
 average_rating = 2.69
+rating_count = 313
 cast = ["Alan Maxson"]
 cast_count = 1
 +++

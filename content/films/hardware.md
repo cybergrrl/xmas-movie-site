@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.26
+rating_count = 21619
 cast = ["Dylan McDermott", "Stacey Travis", "John Lynch", "William Hootkins", "Carl McCoy", "Iggy Pop", "Mark Northover", "Paul McKenzie", "Oscar James", "Lemmy Kilmister"]
 cast_count = 20
 +++

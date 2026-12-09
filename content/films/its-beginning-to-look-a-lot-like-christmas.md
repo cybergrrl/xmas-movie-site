@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 523
 cast = ["Tricia Helfer", "Eric Mabius", "April Telek", "Aliza Vellani", "Raf Rogers", "Colleen Winton", "Michael Kopsa", "Peter Benson", "Viv Leacock", "Byron Noble"]
 cast_count = 11
 +++

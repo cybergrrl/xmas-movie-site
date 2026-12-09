@@ -19,6 +19,7 @@ countries = ["Belgium", "Denmark", "Finland", "France", "Germany", "Ireland", "N
 original_language = "Finnish"
 spoken_languages = ["English", "Finnish"]
 average_rating = 3.12
+rating_count = 6155
 cast = ["Olli Jantunen", "Hannu-Pekka Björkman", "Vuokko Hovatta", "Vesa Vierikko", "Jussi Lampi", "Risto Kaskilahti", "Minttu Mustakallio", "Juha Veijonen", "Puntti Valtonen", "Elina Knihtilä"]
 cast_count = 25
 +++

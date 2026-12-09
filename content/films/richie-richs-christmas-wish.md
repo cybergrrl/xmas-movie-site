@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.19
+rating_count = 3067
 cast = ["David Gallagher", "Eugene Levy", "Keene Curtis", "Jake Richardson", "Martin Mull", "Lesley Ann Warren", "Richard Fancy", "Marla Maples", "Michelle Trachtenberg", "Blake Jeremy Collins"]
 cast_count = 56
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 3.64
+rating_count = 1137051
 cast = ["Cameron Diaz", "Kate Winslet", "Jude Law", "Jack Black", "Eli Wallach", "Edward Burns", "Rufus Sewell", "Miffy Englefield", "Emma Pritchard", "Sarah Parish"]
 cast_count = 63
 +++

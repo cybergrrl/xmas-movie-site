@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.13
+rating_count = 5078
 cast = ["Shelley Winters", "Mark Lester", "Chloe Franks", "Ralph Richardson", "Lionel Jeffries", "Hugh Griffith", "Rosalie Crutchley", "Pat Heywood", "Judy Cornwell", "Michael Gothard"]
 cast_count = 14
 +++

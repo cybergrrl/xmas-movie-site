@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 248
 cast = ["Jessalyn Gilsig", "Sergio Di Zio", "Roger Doche", "Graham Abbey", "Richard Waugh", "Samantha Espie", "Lindsay Leese", "Marium Carvell", "Brian R. Pearcy", "Chris Chinchilla"]
 cast_count = 14
 +++

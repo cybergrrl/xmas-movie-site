@@ -19,6 +19,7 @@ countries = ["France", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.76
+rating_count = 531
 cast = ["Ashley Newbrough", "Kyle Dean Massey", "Lindsey Gort", "John DeLuca", "Stepfanie Kramer", "Ashley Fink", "Spencer Squire", "Alice Hunter", "Courtney Hope", "Kathleen Kinmont"]
 cast_count = 19
 +++

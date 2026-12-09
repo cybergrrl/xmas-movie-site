@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.08
+rating_count = 1772
 cast = ["Ali Liebert", "Katherine Barrell", "Barbara Niven", "Andrew J. Hampton", "Robert Wisden", "Caitriona Murphy", "Rebecca Staab", "Lukas Pfob", "Katrina Reynolds", "Jody Quine"]
 cast_count = 29
 +++

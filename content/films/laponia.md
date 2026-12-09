@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 3.32
+rating_count = 1880
 cast = ["Ángela Cervantes", "Vebjørn Enger", "Natalia Verbeke", "Julián López", "Blanca Ramírez", "Adrián Gámiz Lara", "José Luis Cartes", "Ander Aldekoa", "Davinia Fernández Barba"]
 cast_count = 9
 +++

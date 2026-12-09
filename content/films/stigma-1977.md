@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.42
+rating_count = 3011
 cast = ["Peter Bowles", "Kate Binchy", "Maxine Gordon", "Jon Laurimore", "Christopher Blake", "John Judd"]
 cast_count = 6
 +++

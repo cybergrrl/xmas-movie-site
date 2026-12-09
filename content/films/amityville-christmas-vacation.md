@@ -18,6 +18,7 @@ runtime = 50
 countries = ["United States"]
 original_language = "English"
 average_rating = 2.65
+rating_count = 731
 cast = ["Steve Rudzinski", "Aleen Isley", "Marci Leigh", "Autumn Ivy", "Garrett Hunter", "Scott Lewis", "Bill Murphy", "Joshua Antoon", "Ben Dietels"]
 cast_count = 9
 +++

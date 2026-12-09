@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.26
+rating_count = 2812
 cast = ["Edward Petherbridge", "Preston Lockwood", "Barbara Ewing", "Lalla Ward", "Lucy Griffiths", "Oliver Maguire", "Clifford Kershaw", "Cyril Appleton", "David Pugh", "Glynn Sweet"]
 cast_count = 10
 +++

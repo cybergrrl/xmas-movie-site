@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.36
+rating_count = 3470
 cast = ["Emily Osment", "Ryan Rottman", "Kelly Hu", "Jacob Buster", "Trinity Roberts", "Sarah Jackson", "Scott Christopher", "Jake Stormoen", "Melanie Stone", "Kalli Theirinae"]
 cast_count = 19
 +++

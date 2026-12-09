@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 923
 cast = ["Erin Cahill", "Brittany Ishibashi", "Ali Liebert", "Wes Brown", "Dee Wallace", "Ryan Sands", "Lyndie Greenwood", "Ritchie Montgomery", "Jessica Lemon Wilkinson", "Amia Edwards"]
 cast_count = 12
 +++

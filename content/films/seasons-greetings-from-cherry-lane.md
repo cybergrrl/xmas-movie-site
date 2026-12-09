@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 516
 cast = ["Jonathan Bennett", "Corey Cott", "Sarah Dugdale", "Shannon Kook", "Vincent Rodriguez III", "Laura Soltis", "Brandi Alexander", "Jacqueline Samuda", "Rryla McIntosh", "Annabelle Borke"]
 cast_count = 19
 +++

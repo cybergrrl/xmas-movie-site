@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 1795
 cast = ["Hilarie Burton Morgan", "Matt Dallas", "Gabriel Tigerman", "Dana Barron", "Danneel Ackles", "Tony Cavalero", "Meredith Baxter", "Michael Gross", "Jessica Tuck", "Michelle Hurd"]
 cast_count = 22
 +++

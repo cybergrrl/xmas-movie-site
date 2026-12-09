@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.06
+rating_count = 444
 cast = ["Tim Curry", "Joey Mazzarino", "Kevin Clash", "Caroll Spinney", "Kristin Chenoweth", "Rickey Boyd", "Matt Vogel", "Jim Martin", "Frank Oz", "Jim Henson"]
 cast_count = 41
 +++

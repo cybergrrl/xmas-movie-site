@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.33
+rating_count = 2271
 cast = ["Jo Ann Harris", "Sam Groom", "Steve Railsback", "Dick Butkus", "June Lockhart", "Denise Galik", "Jere Rae Mansfield", "Alexandra Morgan", "Colleen Camp", "Robin Hoff"]
 cast_count = 13
 +++

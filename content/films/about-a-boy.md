@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States", "France", "Germany"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.58
+rating_count = 166840
 cast = ["Hugh Grant", "Nicholas Hoult", "Toni Collette", "Rachel Weisz", "Natalia Tena", "Victoria Smurfit", "Augustus Prew", "Sharon Small", "Madison Cook", "Jordan Cook"]
 cast_count = 42
 +++

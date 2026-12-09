@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 3.08
+rating_count = 11015
 cast = ["Aldo Baglio", "Giovanni Storti", "Giacomo Poretti", "Angela Finocchiaro", "Giovanni Esposito", "Sara D'Amario", "Silvana Fallisi", "Antónia Lišková", "Lucia Ocone", "Mara Maionchi"]
 cast_count = 23
 +++

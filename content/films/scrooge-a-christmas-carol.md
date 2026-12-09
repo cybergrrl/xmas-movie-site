@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 21890
 cast = ["Luke Evans", "Olivia Colman", "Jessie Buckley", "Johnny Flynn", "Fra Fee", "Giles Terera", "Trevor Dion Nicholas", "James Cosmo", "Jonathan Pryce", "Oliver Jenkins"]
 cast_count = 22
 +++

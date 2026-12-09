@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 483
 cast = ["Duane Henry", "Tia Mowry", "Jordana Lajoie", "Giles Panton", "Milo Shandel", "Jocelyn Ott", "Melody Niemann", "Heather-Claire Nortey", "Kazumi Evans", "Melissa Peterman"]
 cast_count = 13
 +++

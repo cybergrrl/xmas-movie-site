@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.44
+rating_count = 937
 cast = ["Alissa Skovbye", "Derek Klena", "Erica Durance", "Tanja Dixon-Warren", "Louriza Tronco", "Kheon Clarke", "Nathan Lynn", "Aman Mann", "Ingrid Park", "Stewart Prince"]
 cast_count = 10
 +++

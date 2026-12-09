@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.89
+rating_count = 3471
 cast = ["Michael Yarmush", "Oliver Grainger", "Bruce Dinsmore", "Daniel Brochu", "Jodie Resther", "Melissa Altro", "Luke Reid", "Arthur Holden", "Sonja Ball", "Joanna Noyes"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 1561
 cast = ["Jared Padalecki", "Marcia Gay Harden", "Peter O'Toole", "Chris Elliott", "Charlotte Rae", "Ed Asner", "Aaron Ashmore", "Richard Burgi", "Geoffrey Lewis", "Richard Moll"]
 cast_count = 28
 +++

@@ -19,6 +19,7 @@ countries = ["United States", "United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.2
+rating_count = 145900
 cast = ["Johnny Depp", "Rupert Grint", "Daisy Ridley", "Ian McKellen", "Andrea Riseborough", "Sam Claflin", "Tramell Tillman", "Arthur Conti", "Ellie Bamber", "Henry Lloyd-Hughes"]
 cast_count = 46
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.07
+rating_count = 904
 cast = ["Amelia Brantley", "Bryson Holl", "Caroline Lassetter", "Taylor Buckley", "Tim Sauer", "Emily Lynne Aiken"]
 cast_count = 6
 +++

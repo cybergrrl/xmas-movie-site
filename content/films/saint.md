@@ -19,6 +19,7 @@ countries = ["Netherlands"]
 original_language = "Dutch; Flemish"
 spoken_languages = ["German", "Dutch; Flemish"]
 average_rating = 2.71
+rating_count = 6464
 cast = ["Huub Stapel", "Egbert Jan Weeber", "Caro Lenssen", "Bert Luppes", "Escha Tanihatu", "Jim Deddes", "Joey van der Velden", "Barbara Sarafian", "Jaap Spijkers", "Ben Ramakers"]
 cast_count = 32
 +++

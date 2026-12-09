@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 974
 cast = ["Rachael Leigh Cook", "Greyston Holt", "Jon Cor", "Robyn Bradley", "Erica Elliot", "Sebastian Stewart", "Keith MacKechnie", "Raylene Harewood", "Matt Clarke", "Patricia Harras"]
 cast_count = 23
 +++

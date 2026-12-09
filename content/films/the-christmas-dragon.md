@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.34
+rating_count = 1168
 cast = ["Bailee Michelle Johnson", "Melanie Stone", "Jake Stormoen", "Adam Johnson", "Michael Flynn", "Heather Beers", "Jacob Buster", "Renny Grames", "Eve Mauro", "Talon G. Ackerman"]
 cast_count = 14
 +++

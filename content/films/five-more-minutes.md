@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.19
+rating_count = 391
 cast = ["Nikki DeLoach", "David Haydn-Jones", "Sherry Miller", "Alexander Jones", "Leanne Lapp", "Serge Houde", "Jason McKinnon", "Eric Keenleyside", "Natalie Paige Smith", "Mila Jones"]
 cast_count = 12
 +++

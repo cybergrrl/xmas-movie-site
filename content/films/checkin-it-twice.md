@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.61
+rating_count = 1634
 cast = ["Kim Matula", "Kevin McGarry", "Brittany Mitchell", "Jamila Hall", "Craig March", "Desiree Zurowski", "Kairo Ellis", "Jason Jensen", "Ryan Doherty", "Tucker Bowman"]
 cast_count = 32
 +++

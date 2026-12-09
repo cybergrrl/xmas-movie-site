@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.62
+rating_count = 1121
 cast = ["Maya Rudolph", "Chris Diamantopoulos", "Ana Gasteyer", "Andy Walken", "Matthew Broderick", "Tyler Wladis", "Jane Krakowski", "David Alan Grier", "Ken Jeong", "Nick Mara"]
 cast_count = 23
 +++

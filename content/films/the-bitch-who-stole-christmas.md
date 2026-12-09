@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 2.83
+rating_count = 2812
 cast = ["Krysta Rodriguez", "Andy Ridings", "Anna Maria Horsford", "RuPaul", "Michelle Visage", "Peppermint", "Brooke Lynn Hytes", "Ginger Minj", "Jan Sport", "Jaymes Mansfield"]
 cast_count = 50
 +++

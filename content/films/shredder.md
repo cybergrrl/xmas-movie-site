@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.55
+rating_count = 4445
 cast = ["Scott Weinger", "Lindsey McKeon", "Juleah Weikel", "Billy O'Sullivan", "Holly Towne", "Brad Hawkins", "Peter Riggs", "Candace Moon", "Ron Varela", "Seth Reston"]
 cast_count = 14
 +++

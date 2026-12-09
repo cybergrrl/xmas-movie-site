@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.19
+rating_count = 3814
 cast = ["K-von", "Joseph Porter", "Kelsey Sanders", "John Vulich", "Michelle Bauer", "Frank Nicotero", "Greg Nicotero", "John Carl Buechler", "David DeCoteau", "Kenneth J. Hall"]
 cast_count = 23
 +++

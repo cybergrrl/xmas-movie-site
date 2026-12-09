@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.03
+rating_count = 61791
 cast = ["Jack Black", "Robert Timothy Smith", "Keegan-Michael Key", "Brianne Howey", "Hayes MacArthur", "P.J. Byrne", "Jaden Carson Baker", "Kai Cech", "Post Malone", "Gavin Munn"]
 cast_count = 27
 +++

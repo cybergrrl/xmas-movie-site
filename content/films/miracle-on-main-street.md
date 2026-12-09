@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.22
+rating_count = 316
 cast = ["Margo", "Walter Abel", "William Collier Sr.", "Jane Darwell", "Lyle Talbot", "Wynne Gibson", "Veda Ann Borg", "Pat Flaherty", "Dorothy Devore", "Jean Brooks"]
 cast_count = 10
 +++

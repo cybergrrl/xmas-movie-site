@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.54
+rating_count = 1310
 cast = ["Mira Sorvino", "Cameron Mathison", "Jesse Filkow", "Brenda Crichlow", "Elle McKinnon", "Ona Grauer", "Latonya Williams", "Steve Bacic", "Bailey Skodje", "Eric Keenleyside"]
 cast_count = 10
 +++

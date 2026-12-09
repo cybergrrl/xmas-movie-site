@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 631
 cast = ["Rachel Boston", "Neal Bledsoe", "Jennifer Vallance", "Kathryn Davis", "Lisa Michelle Cornelius", "Tessa Kozma", "Stuart Hughes", "Michael Spencer-Davis", "Tyson Kirk", "Mélodie Tossa"]
 cast_count = 11
 +++

@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 823
 cast = ["Katie Findlay", "Jordan Fisher", "Jeff Reyes", "Zenia Marshall", "Olly Atkins", "Carey Feehan", "Katrina Reynolds", "Brenda Crichlow", "Paul Moniz de Sa", "Suzanne Ristic"]
 cast_count = 15
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.44
+rating_count = 3151
 cast = ["Amanda Righetti", "Laur Allen", "Lindsay Wagner", "Archie Kao", "Dia Frampton", "Aaron Branch", "Patrick O'Sullivan", "Brittany Goodwin", "Kelly Bartram", "James David West"]
 cast_count = 13
 +++

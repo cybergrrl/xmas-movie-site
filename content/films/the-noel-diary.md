@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.39
+rating_count = 29403
 cast = ["Justin Hartley", "Barrett Doss", "Bonnie Bedelia", "Essence Atkins", "James Remar", "Aaron Costa Ganis", "Jeff Corbett", "Andrea Sooch", "Lucia Spina", "Shelby Reitman Renee"]
 cast_count = 25
 +++

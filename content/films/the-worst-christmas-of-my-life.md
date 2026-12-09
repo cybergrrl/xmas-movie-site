@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 3.06
+rating_count = 3356
 cast = ["Fabio De Luigi", "Cristiana Capotondi", "Antonio Catania", "Anna Bonaiuto", "Dino Abbrescia", "Laura Chiatti", "Diego Abatantuono", "Andrea Mingardi", "Ale", "Franz"]
 cast_count = 14
 +++

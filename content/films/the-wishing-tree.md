@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 201
 cast = ["Jason Gedrick", "Erica Cerra", "Carrie Genzel", "Richard Harmon", "Amitai Marmorstein", "Emmalyn Estrada", "Teryl Rothery", "John Innes", "Erica Carroll", "Kurt Max Runte"]
 cast_count = 15
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.26
+rating_count = 42730
 cast = ["Vanessa Hudgens", "Remy Hii", "Sam Palladio", "Nick Sagar", "Amanda Donohoe", "Florence Hall", "Ricky Norwood", "Suanne Braun", "Sian Ejiwunmi-Le Berre", "Mark Fleischmann"]
 cast_count = 37
 +++

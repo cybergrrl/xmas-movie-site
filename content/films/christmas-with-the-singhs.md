@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English", "Hindi"]
 average_rating = 2.92
+rating_count = 809
 cast = ["Anuja Joshi", "Benjamin Hollingsworth", "Michele Scarabelli", "Daylin Willis", "Manoj Sood", "Greg Rogers", "Nimet Kanji", "Rami Kahlon", "Lydia Campbell"]
 cast_count = 9
 +++

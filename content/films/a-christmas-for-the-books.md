@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 341
 cast = ["Chelsea Kane", "Drew Seeley", "Chad Connell", "Alanna LeVierge", "Jodi Larratt", "Gary Brennan", "Mikaël Conde", "Nneka Elliott", "Bukola Walfall", "Lawrie Hopkinson"]
 cast_count = 10
 +++

@@ -19,6 +19,7 @@ countries = ["Finland"]
 original_language = "Finnish"
 spoken_languages = ["Finnish"]
 average_rating = 3.45
+rating_count = 260
 cast = ["Jorma Tommila", "Antti Reini", "Rauno Juvonen", "Oiva Lohtander", "Sari Havas", "Jari Halonen", "Maija-Liisa Peuhu", "Jukka Kärkkäinen", "Iris-Lilja Lassila", "Anna-Maria Klintrup"]
 cast_count = 26
 +++

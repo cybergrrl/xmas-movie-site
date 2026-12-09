@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.72
+rating_count = 7989
 cast = ["Jack Angel", "Jodi Benson", "Nancy Cartwright", "Grey DeLisle", "Eddie Driscoll", "Sarina C. Grant", "Mark Hamill", "Clint Howard", "J. R. Horsting", "Walter Jones"]
 cast_count = 16
 +++

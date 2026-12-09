@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.27
+rating_count = 44475
 cast = ["Robert Beltran", "Catherine Mary Stewart", "Kelli Maroney", "Sharon Farrell", "Mary Woronov", "Geoffrey Lewis", "Peter Fox", "John Achorn", "Michael Bowen", "Devon Ericson"]
 cast_count = 33
 +++

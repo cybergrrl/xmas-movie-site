@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Russian"]
 average_rating = 2.89
+rating_count = 255
 cast = ["Melissa Sagemiller", "Tom Arnold", "Brad Rowe", "Caitlyn Leone", "Michael Leone", "Christian Gehring", "Jim Poole", "Marliss Amiea", "Eddie Deezen", "Michael Gaglio"]
 cast_count = 27
 +++

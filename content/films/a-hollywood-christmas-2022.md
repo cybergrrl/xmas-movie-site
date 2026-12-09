@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 2.41
+rating_count = 3951
 cast = ["Jessika Van", "Josh Swickard", "Missi Pyle", "Anissa Borrego", "Riley Dandy", "Zak Steiner", "Tom Williamson", "Brooke Dillman", "Mark W. Gray", "Emelia Hartford"]
 cast_count = 11
 +++

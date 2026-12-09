@@ -19,6 +19,7 @@ countries = ["Australia"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 305
 cast = ["Merritt Patterson", "Christopher Russell", "Joey Vieira", "Vivienne Hooper", "Paul Cant", "Eden Rose Wegner", "Mia Grunwald", "Kate Jenkinson", "Jason Wilder", "Todd MacDonald"]
 cast_count = 12
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.13
+rating_count = 1621
 cast = ["Hunter King", "Benjamin Hollingsworth", "Amy Groening", "Stephanie Sy", "Dan De Jaeger", "Rodrigo Beilfuss", "Adam Hurtig", "Erik Athavale", "Niall Matter", "Eldon Wu"]
 cast_count = 21
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.35
+rating_count = 221966
 cast = ["John Cusack", "Kate Beckinsale", "Molly Shannon", "Jeremy Piven", "John Corbett", "Bridget Moynahan", "Eugene Levy", "Marcia Bennett", "Eve Crawford", "Leo Fitzpatrick"]
 cast_count = 51
 +++

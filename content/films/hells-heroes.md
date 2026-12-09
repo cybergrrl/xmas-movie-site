@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.5
+rating_count = 1252
 cast = ["Charles Bickford", "Raymond Hatton", "Fred Kohler", "Fritzi Ridgeway", "Joe De La Cruz", "Walter James", "Maria Alba", "Buck Connors", "Jim Corey", "Mary Gordon"]
 cast_count = 15
 +++

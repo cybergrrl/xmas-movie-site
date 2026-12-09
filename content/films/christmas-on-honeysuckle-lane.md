@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 625
 cast = ["Alicia Witt", "Colin Ferguson", "Gary Lindemann", "Laura Leighton", "Jordan Dean", "John Palladino", "Jill Larson", "José Ramón Rosario", "Jack Hallett", "Stephanie Berry"]
 cast_count = 26
 +++

@@ -19,6 +19,7 @@ countries = ["Czech Republic", "Switzerland", "United States"]
 original_language = "English"
 spoken_languages = ["Danish", "German", "English"]
 average_rating = 2.8
+rating_count = 74407
 cast = ["Julia Stiles", "Luke Mably", "Ben Miller", "Miranda Richardson", "James Fox", "Alberta Watson", "John Bourgeois", "Zachary Knighton", "Stephen O'Reilly", "Elisabeth Waterston"]
 cast_count = 55
 +++

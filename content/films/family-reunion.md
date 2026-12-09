@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 362
 cast = ["Mel Novak", "Pam Phillips", "John Andes", "A.J. Woods", "Kaylin Cool", "Brad Kelly", "Ken Corey", "Victoria Hirsch", "Summer Packer", "Jessie Watts"]
 cast_count = 18
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.28
+rating_count = 788
 cast = ["Mel Blanc", "June Foray"]
 cast_count = 2
 +++

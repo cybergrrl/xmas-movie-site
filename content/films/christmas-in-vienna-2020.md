@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 995
 cast = ["Sarah Drew", "Brennan Elliott", "Alina Fritsch", "Stefan Gorski", "Oskar Ricketts", "Allegra Tinnefeld", "Abigail Vollnhofer", "Tina von Carlowitz", "Jerry Kwarteng", "Gerda Jahn"]
 cast_count = 14
 +++

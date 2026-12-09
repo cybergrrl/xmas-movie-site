@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.54
+rating_count = 13717
 cast = ["Malcolm McDowell", "Jaime King", "Donal Logue", "Ellen Wong", "Lisa Marie", "Courtney-Jane White", "Cortney Palm", "John B. Lowe", "Rick Skene", "Brendan Fehr"]
 cast_count = 39
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.66
+rating_count = 79035
 cast = ["Kelsey Grammer", "Wayne Allwine", "Russi Taylor", "Tony Anselmo", "Diane Michelle", "Tress MacNeille", "Alan Young", "Bill Farmer", "Corey Burton", "Shaun Fleming"]
 cast_count = 20
 +++

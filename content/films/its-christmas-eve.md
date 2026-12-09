@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 589
 cast = ["LeAnn Rimes", "Tyler Hynes", "Gwynyth Walsh", "Christian Convery", "Giles Panton", "Lara Gilchrist", "Ellie Harvie", "Alison Araya", "Dolores Drake"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.6
+rating_count = 139535
 cast = ["Tom Hardy", "Jessie Mei Li", "Timothy Olyphant", "Forest Whitaker", "Justin Cornwell", "Quelin Sepulveda", "Luis Guzmán", "Sunny Pang", "Yeo Yann Yann", "Michelle Waterson-Gomez"]
 cast_count = 63
 +++

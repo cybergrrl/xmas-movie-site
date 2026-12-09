@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 1250
 cast = ["Caroline Rhea", "Beth Broderick", "Jon McLaren", "Maxine Denis", "Bruce Dinsmore", "Amanda Ip", "Rebecca Croll", "Kadeem A. Maxwell"]
 cast_count = 8
 +++

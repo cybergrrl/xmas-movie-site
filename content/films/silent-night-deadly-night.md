@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 61745
 cast = ["Robert Brian Wilson", "Lilyan Chauvin", "Gilmer McCormick", "Charles Dierkop", "Toni Nero", "Randy Stumpf", "Linnea Quigley", "Britt Leach", "Leo Geter", "Amy Styvesant"]
 cast_count = 46
 +++

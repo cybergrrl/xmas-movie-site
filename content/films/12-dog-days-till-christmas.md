@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.29
+rating_count = 825
 cast = ["Reginald VelJohnson", "Vincent Giovagnoli", "Lunden De'Leon", "Lilly Nelson", "Lexi Giovagnoli", "Deborah Rogers", "Robert Bacon"]
 cast_count = 7
 +++

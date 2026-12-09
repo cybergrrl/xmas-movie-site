@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.38
+rating_count = 492
 cast = ["Tom Smothers", "Arte Johnson", "Barbara Feldon", "Casey Kasem", "Bob Holt", "Michael Bell", "Kelly Lange", "Caryn Paperny"]
 cast_count = 8
 +++

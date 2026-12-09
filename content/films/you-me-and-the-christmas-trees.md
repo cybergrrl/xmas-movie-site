@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 860
 cast = ["Danica McKellar", "Benjamin Ayres", "Jason Hervey", "Linda Darlow", "Amanda Lisman", "Keith MacKechnie", "Karen Kruper", "Daniel Bacon", "Jill Morrison", "Billy Wickman"]
 cast_count = 14
 +++

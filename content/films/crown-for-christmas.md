@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.72
+rating_count = 4388
 cast = ["Danica McKellar", "Rupert Penry-Jones", "Ellie Botterill", "Pavel Douglas", "Colin McFarlane", "Amy Marston", "Alexandra Evans", "Emma Sutton", "Rollo Skinner"]
 cast_count = 9
 +++

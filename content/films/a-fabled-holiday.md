@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 1023
 cast = ["Brooke D'Orsay", "Ryan Paevey", "Jake Guy", "Daphne Hoskins", "Rochelle Greenwood", "John Prowse", "Benjamin Jacobson", "Carmel Amit", "David Attar", "John Murphy"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 7225
 cast = ["Patrick O'Neal", "James Patterson", "Mary Woronov", "Astrid Heeren", "John Carradine", "Walter Abel", "Fran Stevens", "Walter Klavun", "Philip Bruns", "Staats Cotsworth"]
 cast_count = 34
 +++

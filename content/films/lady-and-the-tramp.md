@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.64
+rating_count = 453949
 cast = ["Barbara Luddy", "Larry Roberts", "Peggy Lee", "Bill Thompson", "Bill Baucom", "Stan Freberg", "Verna Felton", "Alan Reed", "George Givot", "Dal McKennon"]
 cast_count = 13
 +++

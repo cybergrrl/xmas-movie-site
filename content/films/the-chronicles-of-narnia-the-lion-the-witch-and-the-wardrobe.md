@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 3.68
+rating_count = 1202372
 cast = ["Georgie Henley", "Skandar Keynes", "William Moseley", "Anna Popplewell", "Tilda Swinton", "Liam Neeson", "James McAvoy", "Jim Broadbent", "Ray Winstone", "Dawn French"]
 cast_count = 60
 +++

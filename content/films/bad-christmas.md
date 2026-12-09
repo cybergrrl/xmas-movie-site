@@ -19,6 +19,7 @@ countries = ["Argentina"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 3.21
+rating_count = 1949
 cast = ["Natalia Oreiro", "Diego Peretti", "Pablo Rago", "Esteban Bigliardi", "Isabela Palópoli", "Laura López Moyano", "Hernán Jiménez", "María Eugenia Rigón"]
 cast_count = 8
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.83
+rating_count = 238815
 cast = ["Olivia Hussey", "Keir Dullea", "Margot Kidder", "John Saxon", "Marian Waldman", "Andrea Martin", "James Edmond", "Doug McGrath", "Art Hindle", "Lynne Griffin"]
 cast_count = 30
 +++

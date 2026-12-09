@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.83
+rating_count = 5360
 cast = ["Denholm Elliott", "Bernard Lloyd", "Reginald Jessup", "Carina Wyeth"]
 cast_count = 4
 +++

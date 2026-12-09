@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["No Language"]
 average_rating = 3.13
+rating_count = 1526
 cast = ["Georges Méliès"]
 cast_count = 1
 +++

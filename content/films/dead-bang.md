@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.21
+rating_count = 4023
 cast = ["Don Johnson", "Penelope Ann Miller", "William Forsythe", "Bob Balaban", "Frank Military", "Tate Donovan", "Mickey Jones", "Stephen E. Miller", "Antoni Stutz", "Ron Campbell"]
 cast_count = 42
 +++

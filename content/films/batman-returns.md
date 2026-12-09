@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.6
+rating_count = 558749
 cast = ["Michael Keaton", "Danny DeVito", "Michelle Pfeiffer", "Christopher Walken", "Michael Gough", "Pat Hingle", "Michael Murphy", "Cristi Conaway", "Andrew Bryniarski", "Vincent Schiavelli"]
 cast_count = 49
 +++

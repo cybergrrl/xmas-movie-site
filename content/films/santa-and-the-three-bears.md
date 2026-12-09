@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.12
+rating_count = 480
 cast = ["Hal Smith", "Jean Vander Pyl", "Christina Ferra-Gilmore", "Bobby Riha"]
 cast_count = 4
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.94
+rating_count = 570
 cast = ["Italia Ricci", "Chad Michael Murray", "Jack Turner", "Aliyah O'Brien", "Teagan Vincze", "Wanda Cannon", "Michael Kopsa", "Brittney Wilson", "Trish Allen", "Lauren K. Robek"]
 cast_count = 13
 +++

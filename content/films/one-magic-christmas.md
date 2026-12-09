@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 4063
 cast = ["Mary Steenburgen", "Gary Basaraba", "Elisabeth Harnois", "Arthur Hill", "Wayne Robson", "Jan Rubeš", "Elias Koteas", "Robbie Magwood", "Michelle Meyrink", "Harry Dean Stanton"]
 cast_count = 31
 +++

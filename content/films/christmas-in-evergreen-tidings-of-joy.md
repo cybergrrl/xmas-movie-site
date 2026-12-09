@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 889
 cast = ["Paul Greene", "Maggie Lawson", "Barbara Niven", "Holly Robinson Peete", "Rukiya Bernard", "Colin Lawrence", "Ashley Williams", "Jill Wagner", "Chris Cope", "Michelle Martin"]
 cast_count = 12
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 853
 cast = ["Jill Wagner", "Matthew Davis", "Wyatt Hunt", "Donna Mills", "Rachel Hendrix", "Brandon Quinn", "Darby Hinton", "Marquita Goings", "Charles Green", "Bruce Taylor"]
 cast_count = 12
 +++

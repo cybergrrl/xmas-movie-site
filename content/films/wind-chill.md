@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.45
+rating_count = 26814
 cast = ["Emily Blunt", "Ashton Holmes", "Martin Donovan", "Ned Bellamy", "Ian A. Wallace", "Donny Lucas", "Chelan Simmons", "Darren Moore", "Linden Banks", "Caz Odin Darko"]
 cast_count = 12
 +++

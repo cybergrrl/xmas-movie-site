@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 461
 cast = ["Skye Coyne", "Colin Koth", "Kim Whalen", "Liz Fenning", "Adam Bucci", "Ali Zahiri", "Coel Mahal", "Benedikt Sebastian", "Christina DeRosa", "Shani Marq"]
 cast_count = 11
 +++

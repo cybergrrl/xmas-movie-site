@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.97
+rating_count = 4381
 cast = ["Julian Sands", "Dustin Milligan", "Angela Sarafyan", "Natalie Hall", "Kyle Howard", "Nico Greetham", "Molly Hagan", "Bob Bancroft", "Patrick Gorman", "Christopher Kriesa"]
 cast_count = 10
 +++

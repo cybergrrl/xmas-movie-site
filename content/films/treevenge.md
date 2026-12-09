@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.57
+rating_count = 9519
 cast = ["Jonathan Torrens", "Sarah Dunsworth", "Maris Morgan", "Jayden Taylor", "Lex Gigeroff", "Mike Cleven", "Jason Collins", "Timothy Dunn", "Shaun Clark", "Aria Publicover"]
 cast_count = 53
 +++

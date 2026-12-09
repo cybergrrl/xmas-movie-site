@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 545
 cast = ["Tamera Mowry-Housley", "Carlo Marks", "James Paladino", "Audrey Wise Alvarez", "Sarah Surh", "Layla Verreault", "Jaycie Dotin", "Jacqueline Ann Steuart", "Marci T. House"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 2.54
+rating_count = 20997
 cast = ["Madeleine Coghlan", "Savannah Kennick", "Rick Peters", "Kate Rachesky", "Marilyn Flores", "Emily Hagins", "Sierra Malo", "Aimee Sagara", "Britain Simons", "Ruth Bradley"]
 cast_count = 61
 +++

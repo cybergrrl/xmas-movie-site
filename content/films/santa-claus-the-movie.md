@@ -19,6 +19,7 @@ countries = ["United States", "United Kingdom", "Netherlands"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 13847
 cast = ["Dudley Moore", "John Lithgow", "David Huddleston", "Burgess Meredith", "Judy Cornwell", "Jeffrey Kramer", "Christian Fitzpatrick", "Carrie Kei Heim", "John Barrard", "Anthony O'Donnell"]
 cast_count = 35
 +++

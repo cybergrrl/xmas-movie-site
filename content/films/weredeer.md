@@ -18,6 +18,7 @@ runtime = 70
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 318
 cast = ["Blair Hoyle", "Anna Broadway", "Tyler Stafford", "Jordyn Tracy", "John Lineberry", "Katie King", "Kelsey Willard", "Matt Kiser", "Tierney Leigh Cody", "Ian F. Scott"]
 cast_count = 11
 +++

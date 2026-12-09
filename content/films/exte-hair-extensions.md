@@ -19,6 +19,7 @@ countries = ["Japan"]
 original_language = "Japanese"
 spoken_languages = ["Japanese"]
 average_rating = 3.29
+rating_count = 8350
 cast = ["Chiaki Kuriyama", "Ren Osugi", "Megumi Sato", "Tsugumi", "Eri Machimoto", "Miku Satô", "Yūna Natsuo", "Ken Mitsuishi", "Tetsushi Tanaka", "Ryosuke Nagata"]
 cast_count = 18
 +++

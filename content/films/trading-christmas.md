@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.21
+rating_count = 540
 cast = ["Tom Cavanagh", "Faith Ford", "Gil Bellows", "Gabrielle Miller", "Emma Lahana", "Andrew Francis", "Lucy Jeffrey", "Travis Turner", "Alvin Sanders", "Eric Keenleyside"]
 cast_count = 11
 +++

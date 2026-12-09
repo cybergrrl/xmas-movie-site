@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 1080
 cast = ["Autumn Reeser", "Niall Matter", "Kyana Teresa", "Lara Amersey", "David Pinard", "Nora Sheehan", "Tara Yelland", "Nola Augustson", "Zoë Fraser", "Valentina Capetola"]
 cast_count = 24
 +++

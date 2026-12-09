@@ -18,6 +18,7 @@ runtime = 83
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.64
+rating_count = 549
 cast = ["Michelle Randolph", "Carolyn Hennesy", "Liam McNeill", "Colt Prattes", "Rich Barnes", "Naheem Garcia", "Lisa Lynch", "Rose Weaver", "Andrea Lyman", "Celeste Oliva"]
 cast_count = 16
 +++

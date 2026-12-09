@@ -19,6 +19,7 @@ countries = ["Italy", "Switzerland", "Germany", "Luxembourg"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 3.53
+rating_count = 1510
 cast = ["Alida Milana", "Lella Costa", "Monica Bertolotti", "Dario Fo", "Roberto Stocchi", "Vittorio Amandola", "Pino Ammendola", "Vittorio Battarra", "Rodolfo Bianchi", "Fabio Boccanera"]
 cast_count = 37
 +++

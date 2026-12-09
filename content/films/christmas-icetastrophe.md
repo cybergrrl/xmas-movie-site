@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.32
+rating_count = 1037
 cast = ["Victor Webster", "Jennifer Spence", "Richard Harmon", "Tiera Skovbye", "Ben Cotton", "Mike Dopud", "Johannah Newmarch", "Boti Bliss", "Toby Levins", "Andrew Francis"]
 cast_count = 16
 +++

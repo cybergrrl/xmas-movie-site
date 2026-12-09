@@ -19,6 +19,7 @@ countries = ["Poland"]
 original_language = "Polish"
 spoken_languages = ["Polish"]
 average_rating = 3.12
+rating_count = 954
 cast = ["Piotr Witkowski", "Lena Góra", "Zbigniew Zamachowski", "Aleksandra Domańska", "Dobromir Dymecki", "Matylda Damięcka", "Maciej Nawrocki", "Sylwia Boroń", "Piotr Borowski", "Julia Wyszyńska"]
 cast_count = 36
 +++

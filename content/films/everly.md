@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Japanese", "Spanish"]
 average_rating = 2.73
+rating_count = 8364
 cast = ["Salma Hayek Pinault", "Hiroyuki Watanabe", "Laura Cepeda", "Togo Igawa", "Akie Kotabe", "Gabriella Wright", "Caroline Chikezie", "Jennifer Blanc-Biehn", "Jelena Gavrilović", "Aisha Ayamah"]
 cast_count = 24
 +++

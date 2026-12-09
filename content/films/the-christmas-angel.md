@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["No Language"]
 average_rating = 3.24
+rating_count = 557
 cast = ["Georges Méliès", "Rachel Gillet"]
 cast_count = 2
 +++

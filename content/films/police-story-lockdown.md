@@ -19,6 +19,7 @@ countries = ["China", "Hong Kong SAR China"]
 original_language = "Chinese"
 spoken_languages = ["Chinese", "Cantonese"]
 average_rating = 2.74
+rating_count = 6041
 cast = ["Jackie Chan", "Liu Ye", "Jing Tian", "Yu Rongguang", "Yin Tao", "Na Wei", "Liu Yiwei", "Liu Hailong", "Liu Peiqi", "Gulnezer Bextiyar"]
 cast_count = 67
 +++

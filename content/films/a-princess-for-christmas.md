@@ -19,6 +19,7 @@ countries = ["United States", "Italy"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.61
+rating_count = 6014
 cast = ["Katie McGrath", "Sam Heughan", "Miles Richardson", "Charlotte Salt", "Travis Turner", "Leilah de Meza", "Roger Moore", "Mãdãlina Anea", "Răzvan Oprea", "Oxana Moravec"]
 cast_count = 30
 +++

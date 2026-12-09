@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.55
+rating_count = 59353
 cast = ["Phillip Glasser", "Erica Yohn", "Nehemiah Persoff", "Amy Green", "Christopher Plummer", "John Finnegan", "Will Ryan", "Hal Smith", "Pat Musick", "Cathianne Blore"]
 cast_count = 16
 +++

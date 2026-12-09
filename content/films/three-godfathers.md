@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.49
+rating_count = 817
 cast = ["Chester Morris", "Lewis Stone", "Walter Brennan", "Irene Hervey", "Sidney Toler", "Dorothy Tree", "Roger Imhof", "Willard Robertson", "Robert Livingston", "John Sheehan"]
 cast_count = 33
 +++

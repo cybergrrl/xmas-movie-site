@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Russian"]
 average_rating = 1.81
+rating_count = 1922
 cast = ["Kevin Sorbo", "David DeLuise", "Kim Little", "Davis Cleveland", "Jeremy Mascia", "Jonathan Nation", "Justin Hoffmeister", "Norma Burgess", "Richard Lund", "Tim McDaniel"]
 cast_count = 35
 +++

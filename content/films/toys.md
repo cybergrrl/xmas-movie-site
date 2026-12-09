@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.82
+rating_count = 34927
 cast = ["Robin Williams", "Michael Gambon", "Joan Cusack", "Robin Wright", "LL Cool J", "Donald O'Connor", "Arthur Malet", "Jack Warden", "Debi Mazar", "Wendy Melvoin"]
 cast_count = 55
 +++

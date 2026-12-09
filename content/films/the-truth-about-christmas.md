@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Hungarian"]
 average_rating = 3.09
+rating_count = 281
 cast = ["Kali Hawk", "Damon Dayoub", "Sydney Van Delft", "Xavier Sotelo", "John Koensgen", "Matthew Stefiuk", "Ali Ghandour", "Michela Cannon", "Adaya Ariana", "Paul Dick"]
 cast_count = 19
 +++

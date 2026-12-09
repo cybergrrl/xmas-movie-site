@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 596
 cast = ["Hilarie Burton Morgan", "Tyler Hilton", "Randy Travis", "Markie Post", "Ed Asner", "Brody Rose", "Ariana Neal", "Cannon Bosarge", "Griff Furst", "Colin Bates"]
 cast_count = 23
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 2.97
+rating_count = 794
 cast = ["Amy Acker", "Sascha Radetsky", "Sophia Lucia", "Katherine Barrell", "Shauna MacDonald", "Catherine Mary Stewart", "Kenneth Welsh", "Sara Mitich", "Siobhan Murphy", "Tina Pereira"]
 cast_count = 13
 +++

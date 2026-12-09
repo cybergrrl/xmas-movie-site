@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 317
 cast = ["Hilary Duff", "Haylie Duff", "Kathleen Barr", "Scott McNeil", "Garry Chalk", "French Tickner", "Dale Wilson", "Nicole Bouma", "Tabitha St. Germain", "Lee Tockar"]
 cast_count = 13
 +++

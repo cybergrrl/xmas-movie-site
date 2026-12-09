@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 375
 cast = ["Jamie-Lynn Sigler", "Dylan Kingwell", "Leah Gibson", "Jessie Fraser", "William Vaughan", "Lynda Boyd", "Barclay Hope", "Nicola Cavendish", "Lochlyn Munro", "Zachary Gulka"]
 cast_count = 15
 +++

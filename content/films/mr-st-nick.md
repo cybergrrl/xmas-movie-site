@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 2.8
+rating_count = 446
 cast = ["Kelsey Grammer", "Elaine Hendrix", "Brian Bedford", "Ana Ortiz", "Wallace Shawn", "Lupe Ontiveros", "Colin Cunningham", "Brian Miranda", "Luis Garcia", "Katherine Helmond"]
 cast_count = 25
 +++

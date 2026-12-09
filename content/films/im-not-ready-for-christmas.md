@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 583
 cast = ["Alicia Witt", "George Stults", "Brigid Brannagh", "Dan Lauria", "Mia Bagley", "Maxwell Caulfield", "Eli Baldwin", "Derrick Dean", "Terance Goodman", "Chiao-ih Hui"]
 cast_count = 25
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "German", "Romanian"]
 average_rating = 3.75
+rating_count = 266564
 cast = ["Bruce Willis", "Jeremy Irons", "Samuel L. Jackson", "Larry Bryggman", "Graham Greene", "Anthony Peck", "Nicholas Wyman", "Kevin Chamberlin", "Colleen Camp", "Sam Phillips"]
 cast_count = 90
 +++

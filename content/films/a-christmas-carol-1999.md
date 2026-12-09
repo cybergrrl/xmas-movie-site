@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.4
+rating_count = 12951
 cast = ["Patrick Stewart", "Richard E. Grant", "Joel Grey", "Ian McNeice", "Saskia Reeves", "Desmond Barrit", "Bernard Lloyd", "Dominic West", "Trevor Peacock", "Liz Smith"]
 cast_count = 50
 +++

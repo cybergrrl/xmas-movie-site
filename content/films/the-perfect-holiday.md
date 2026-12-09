@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 1959
 cast = ["Morris Chestnut", "Gabrielle Union", "Faizon Love", "Terrence Howard", "Queen Latifah", "Charlie Murphy", "Katt Williams", "Jill Marie Jones", "Rachel True", "Malik Hammond"]
 cast_count = 34
 +++

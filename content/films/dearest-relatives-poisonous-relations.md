@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 3.9
+rating_count = 17232
 cast = ["Marina Confalone", "Tommaso Bianco", "Renato Cecchetto", "Alessandro Haber", "Cinzia Leone", "Eugenio Masciari", "Paolo Panelli", "Monica Scattini", "Pia Velsi", "Eleonora Alberti"]
 cast_count = 20
 +++

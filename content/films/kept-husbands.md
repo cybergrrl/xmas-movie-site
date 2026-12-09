@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 483
 cast = ["Dorothy Mackaill", "Joel McCrea", "Clara Kimball Young", "Ned Sparks", "Mary Carr", "Robert McWade", "Bryant Washburn", "Florence Roberts", "Freeman Wood", "Eddy Chandler"]
 cast_count = 12
 +++

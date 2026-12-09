@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 1009
 cast = ["Ed Asner", "René Auberjonois", "Jim Metzler", "Susan Tyrrell", "Alan North", "Fred Gwynne", "Frank C. Turner", "Karen Landry", "Philip Bruns", "Nicolas Van Burek"]
 cast_count = 26
 +++

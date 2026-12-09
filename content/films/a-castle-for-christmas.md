@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.22
+rating_count = 24739
 cast = ["Brooke Shields", "Cary Elwes", "Lee Ross", "Andi Osho", "Tina Gray", "Eilidh Loan", "Stephen Oswald", "Vanessa Grasse", "Desiree Burch", "Anthony Strachan"]
 cast_count = 16
 +++

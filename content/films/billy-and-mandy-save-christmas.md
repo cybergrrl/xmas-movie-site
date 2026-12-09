@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.67
+rating_count = 1670
 cast = ["Greg Eagles", "Richard Steven Horvitz", "Grey DeLisle", "Malcolm McDowell", "Gilbert Gottfried", "Carol Kane", "Armin Shimerman", "Dee Bradley Baker", "Amber Hood", "Richard McGonagle"]
 cast_count = 11
 +++

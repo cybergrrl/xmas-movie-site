@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 3.05
+rating_count = 728
 cast = ["Alvina August", "Eion Bailey", "Kesler Talbot", "Nadeen Lightbody", "Julie Lynn-Mortensen", "Jim Thorburn", "Nakai Takawira", "Fiona Vroom", "Frances Flanagan", "Dalias Blake"]
 cast_count = 12
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 382
 cast = ["Alicia Witt", "Brendan Hines", "Andrea del Campo", "Lori Hallier", "Brandi Alexander", "Ava Darrach-Gagnon", "Karen Kruper", "Stuart Hughes", "Anna Anderson-Epp", "Curtis Moore"]
 cast_count = 17
 +++

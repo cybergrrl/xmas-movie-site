@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 182867
 cast = ["Darby Camp", "Judah Lewis", "Kurt Russell", "Martin Roach", "Lamorne Morris", "Kimberly Williams-Paisley", "Oliver Hudson", "Tony Nappo", "Vella Lovell", "Lauren Collins"]
 cast_count = 39
 +++

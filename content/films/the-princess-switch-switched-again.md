@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.29
+rating_count = 66660
 cast = ["Vanessa Hudgens", "Sam Palladio", "Nick Sagar", "Suanne Braun", "Mark Fleischmann", "Lachlan Nieboer", "Rose McIver", "Ben Lamb", "Robin Soans", "Juliet Cadzow"]
 cast_count = 26
 +++

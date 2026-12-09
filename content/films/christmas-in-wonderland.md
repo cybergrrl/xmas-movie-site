@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.62
+rating_count = 1361
 cast = ["Patrick Swayze", "Matthew Knight", "Amy Schlagel", "Tim Curry", "Carmen Electra", "Chris Kattan", "Preston Lacy", "Cameron Bright", "Matthew Walker", "MacKenzie Porter"]
 cast_count = 11
 +++

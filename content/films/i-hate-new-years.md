@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.97
+rating_count = 392
 cast = ["Dia Frampton", "Ashley Argota", "Candis Cayne", "Andrew Brennen", "Kelly Lynn Reiter", "Tamiko Robinson Steele", "Kristen Merlin", "Gina Venier", "Rebecca Lines"]
 cast_count = 9
 +++

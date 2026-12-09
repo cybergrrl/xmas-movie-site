@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.22
+rating_count = 427
 cast = ["Robert Bloodworth", "William T. Hicks", "Katelyn Hunter", "Terry Laughlin", "Kathy O'Toole", "Neal Powell", "Leon Rippy", "Dandy Stevenson", "Francine Taylor", "Kevin Campbell"]
 cast_count = 21
 +++

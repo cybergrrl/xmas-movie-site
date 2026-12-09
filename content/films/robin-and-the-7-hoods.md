@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.2
+rating_count = 4030
 cast = ["Frank Sinatra", "Dean Martin", "Sammy Davis Jr.", "Bing Crosby", "Peter Falk", "Barbara Rush", "Victor Buono", "Hank Henry", "Robert Foulk", "Allen Jenkins"]
 cast_count = 119
 +++

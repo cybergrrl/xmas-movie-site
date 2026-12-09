@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.28
+rating_count = 1109
 cast = ["Macdonald Carey", "Teresa Wright", "Thomas Mitchell", "Sandy Descher", "Hans Conried", "Ray Collins", "Dick Foran", "John Abbott", "Don Beddoe", "Whit Bissell"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.42
+rating_count = 28233
 cast = ["Alan Ritchson", "Arnold Schwarzenegger", "Awkwafina", "Michael Cyril Creighton", "Liza Koshy", "Kyle Mooney", "Berkeley James", "Jesmille Darbouze", "Jane Krakowski", "Ken Jeong"]
 cast_count = 64
 +++

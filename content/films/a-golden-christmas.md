@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 375
 cast = ["Andrea Roth", "Nicholas Brendon", "Elisa Donovan", "Bruce Davison", "Alley Mills", "Jason London", "Daniel Zykov", "Melody Hollis", "Robert Seay", "Kali Majors"]
 cast_count = 13
 +++

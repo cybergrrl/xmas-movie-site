@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.63
+rating_count = 4587
 cast = ["Tara Buckman", "Peter Hooten", "Richard Foster", "Mel Davis", "Lee Lively", "Tova Sardot", "Gaby Ford", "Claudio Fragasso", "Bruno Mattei"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.37
+rating_count = 885
 cast = ["Shein Mompremier", "Travis Burns", "Galyn Görg", "Erin Gray", "Andrew Lauer", "Stuart O'Keeffe", "Cameron Jebo", "Emma Lane", "Kathryn Schneider", "Robert Pierce"]
 cast_count = 12
 +++

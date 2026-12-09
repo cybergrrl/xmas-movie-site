@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 3.03
+rating_count = 1256
 cast = ["Bethany Joy Lenz", "John Reardon", "Jaeda Lily Miller", "William Ainscough", "Nicola Cavendish", "Tasya Teles", "Michael Hogan", "Susan Hogan", "Greyston Holt", "Venus Terzo"]
 cast_count = 21
 +++

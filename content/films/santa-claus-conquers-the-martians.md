@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.03
+rating_count = 11894
 cast = ["John Call", "Leonard Hicks", "Vincent Beck", "Bill McCutcheon", "Victor Stiles", "Donna Conforti", "Chris Month", "Pia Zadora", "Lelia Martin", "Charles Renn"]
 cast_count = 26
 +++

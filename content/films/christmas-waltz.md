@@ -19,6 +19,7 @@ countries = ["Canada", "Ireland", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 1424
 cast = ["Lacey Chabert", "Will Kemp", "Marco Soriano", "Julia Harnett", "Lane Edwards", "Beatrice King", "Chris Cope", "John Talan Church", "Katrina Reynolds", "Jacqueline Breakwell"]
 cast_count = 25
 +++

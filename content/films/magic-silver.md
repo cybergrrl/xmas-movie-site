@@ -19,6 +19,7 @@ countries = ["Norway"]
 original_language = "Norwegian"
 spoken_languages = ["Norwegian"]
 average_rating = 3.18
+rating_count = 766
 cast = ["Ane Viola Semb", "Johan Tinus Lindgren", "Simen Bakken", "Nikoline Ursin Erichsen", "Sigve Bøe", "Finn Schau", "Jan Gunnar Røise", "Kyrre Hellum", "Martin Slaatto", "Knut Walle"]
 cast_count = 21
 +++

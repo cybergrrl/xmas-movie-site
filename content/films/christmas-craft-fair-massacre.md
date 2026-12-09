@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.55
+rating_count = 246
 cast = ["Victoria Chaney", "Glen Coburn", "Bando Glutz", "Bret McCormick"]
 cast_count = 4
 +++

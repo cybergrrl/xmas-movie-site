@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.34
+rating_count = 24147
 cast = ["John Travolta", "Kirstie Alley", "Olympia Dukakis", "Lysette Anthony", "David Gallagher", "Tabitha Lupien", "Danny DeVito", "Diane Keaton", "George Segal", "Charles Barkley"]
 cast_count = 48
 +++

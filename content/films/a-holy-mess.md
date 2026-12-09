@@ -19,6 +19,7 @@ countries = ["Sweden"]
 original_language = "Swedish"
 spoken_languages = ["Swedish"]
 average_rating = 3.1
+rating_count = 2753
 cast = ["Maria Lundqvist", "Robert Gustafsson", "Anastasios Soulis", "Anton Lundqvist", "Rakel Wärmländer", "Michalis Koutsogiannakis", "Inga Landgré", "Helena Bergström", "Kajsa Ernst", "Peshang Rad"]
 cast_count = 16
 +++

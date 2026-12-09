@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 2627
 cast = ["Lacey Chabert", "Stephen Hagan", "Jane Seymour", "Katherine Flynn", "Ionut Grama", "Mitchell Mullen", "Diana Dumitrescu", "Simon Dutton", "Katrina Nare", "Vlad Ianus"]
 cast_count = 18
 +++

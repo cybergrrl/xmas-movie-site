@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.52
+rating_count = 2659
 cast = ["Kim Poirier", "Stefanie von Pfetten", "Corey Sevier", "Elias Toufexis", "Meghan Ory", "Ennis Esmer", "Krista Morin", "Marc Trottier", "Carrie Colak", "Richard Burgi"]
 cast_count = 32
 +++

@@ -19,6 +19,7 @@ countries = ["United States", "Ireland", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.62
+rating_count = 1323
 cast = ["Lacey Chabert", "Stuart Townsend", "Ali Hardiman", "Aoife Spratt", "Ali White", "Kate O'Toole", "Natalie Radmall-Quirke", "Kevin McGahern", "John Olohan", "Sean McGinley"]
 cast_count = 15
 +++

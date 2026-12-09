@@ -19,6 +19,7 @@ countries = ["United States", "Switzerland"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 3.37
+rating_count = 1664309
 cast = ["Angelina Jolie", "Brad Pitt", "Vince Vaughn", "Adam Brody", "Kerry Washington", "Keith David", "Chris Weitz", "Rachael Huntley", "Michelle Monaghan", "Stephanie March"]
 cast_count = 101
 +++

@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English", "Spanish", "French", "Slovak"]
 average_rating = 3.5
+rating_count = 1960
 cast = ["Tyler Hynes", "Laci J. Mailey", "Marlee Walchuk", "Rick Dobran", "Oscar Chark", "Deborah Finkel", "Michael Ryan", "Jessie Liang", "Chris Shields", "Amitai Marmorstein"]
 cast_count = 19
 +++

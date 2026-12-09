@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.12
+rating_count = 2035
 cast = ["Tyra Banks", "Francia Raísa", "Gavin Stenhouse", "Hank Chen", "Alison Fernández", "Shanica Knowles", "Elisa Lau", "Nina Leon", "David Shae", "Michael Shenefelt"]
 cast_count = 24
 +++

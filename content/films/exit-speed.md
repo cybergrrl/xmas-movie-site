@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 684
 cast = ["Desmond Harrington", "Lea Thompson", "Julie Mond", "Alice Greczyn", "Fred Ward", "Gregory Jbara", "David Rees Snell", "Kelli Dawn Hancock", "Asante Jones", "Denise Lee"]
 cast_count = 15
 +++

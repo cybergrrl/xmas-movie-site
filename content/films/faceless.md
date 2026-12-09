@@ -19,6 +19,7 @@ countries = ["Spain", "France"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.21
+rating_count = 4037
 cast = ["Helmut Berger", "Brigitte Lahaie", "Telly Savalas", "Christopher Mitchum", "Stéphane Audran", "Caroline Munro", "Christiane Jean", "Anton Diffring", "Tilda Thamar", "Howard Vernon"]
 cast_count = 30
 +++

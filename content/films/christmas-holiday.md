@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.18
+rating_count = 2103
 cast = ["Deanna Durbin", "Gene Kelly", "Richard Whorf", "Dean Harens", "Gladys George", "Gale Sondergaard", "David Bruce", "Eddie Acuff", "Fred Aldrich", "Frank Austin"]
 cast_count = 52
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.22
+rating_count = 909
 cast = ["Bradley Hamilton", "Kevin McGarry", "Sarah Troyer", "Samantha Gracie", "Mishael Morgan", "Jennifer Mote", "Stephen Huszar", "Sugenja Sri", "Joseph Cannata", "Gabrielle Graham"]
 cast_count = 17
 +++

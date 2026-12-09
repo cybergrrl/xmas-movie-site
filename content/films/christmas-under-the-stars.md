@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 1067
 cast = ["Autumn Reeser", "Jesse Metcalfe", "Clarke Peters", "Anthony Bolognese", "Yoshie Bancroft", "Zoriah Wong", "Michael Kopsa", "Ken Camroux-Taylor", "Chad Riley", "Brandy Le"]
 cast_count = 12
 +++

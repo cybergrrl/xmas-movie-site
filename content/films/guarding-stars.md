@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Urdu"]
 average_rating = 2.45
+rating_count = 105037
 cast = ["Leighton Meester", "Jared Padalecki", "Andie MacDowell", "Noah LaLonde", "Shaun Johnston", "Toby Sandeman", "Rachael Ancheril", "Phil Brooks", "Siobhan Williams", "Greg Lawson"]
 cast_count = 24
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 12959
 cast = ["Roz Kelly", "Kip Niven", "Chris Wallace", "Grant Cramer", "Louisa Moritz", "Jed Mills", "Taaffe O'Connell", "Jon Greene", "Teri Copley", "Anita Crane"]
 cast_count = 51
 +++

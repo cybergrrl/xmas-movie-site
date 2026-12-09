@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 1087
 cast = ["Stacey Farber", "Daren Kagasoff", "Marc Summers", "Marina Stephenson Kerr", "Lauren Cochrane", "Sharon Bajer", "Dan De Jaeger", "Cora Matheson", "Verity Marks", "Braden Blair"]
 cast_count = 13
 +++

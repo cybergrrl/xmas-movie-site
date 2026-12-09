@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.5
+rating_count = 2777
 cast = ["Ving Rhames", "Alfre Woodard", "Jesika Reynolds", "Mykelti Williamson", "Jonathan Wesley Wallace", "Philip Maurice Hayes", "Blu Mankuma", "Ron Selmour", "Lorena Gale", "James Kidnie"]
 cast_count = 25
 +++

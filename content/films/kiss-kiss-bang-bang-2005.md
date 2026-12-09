@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.73
+rating_count = 212989
 cast = ["Robert Downey Jr.", "Val Kilmer", "Michelle Monaghan", "Corbin Bernsen", "Dash Mihok", "Larry Miller", "Rockmond Dunbar", "Shannyn Sossamon", "Angela Lindvall", "Indio Falconer Downey"]
 cast_count = 41
 +++

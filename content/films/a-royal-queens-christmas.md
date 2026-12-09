@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.77
+rating_count = 1095
 cast = ["Megan Park", "Julian Morris", "Michael Hanrahan", "Nicola Correia Damude", "Tony Nappo", "Ramona Milano", "Dan Lett", "Jane Wheeler", "Jonelle Gunderson", "Tony Ofori"]
 cast_count = 16
 +++

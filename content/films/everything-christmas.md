@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 2.66
+rating_count = 697
 cast = ["Cindy Busby", "Corey Sevier", "Katherine Barrell", "Matt Wells", "George Masswohl", "Ruth Lawrence", "Chuck Herriott", "Ava Kane", "Jana Gillis", "Andrew Halliday"]
 cast_count = 13
 +++

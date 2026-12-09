@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.55
+rating_count = 74900
 cast = ["Michael Keaton", "Kelly Preston", "Joseph Cross", "Mark Addy", "Andrew Lawrence", "Eli Marienthal", "Will Rothhaar", "Mika Boorem", "Benjamin Brock", "Taylor Handley"]
 cast_count = 38
 +++

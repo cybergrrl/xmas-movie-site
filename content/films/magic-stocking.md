@@ -18,6 +18,7 @@ runtime = 90
 original_language = "English"
 spoken_languages = ["German", "French", "English"]
 average_rating = 2.93
+rating_count = 572
 cast = ["Bridget Regan", "Victor Webster", "Imogen Tear", "Fred Henderson", "Jilena Cori", "Iris Quinn", "Pearce Visser", "Nhi Do", "Dolores Drake", "Danny Wattley"]
 cast_count = 18
 +++

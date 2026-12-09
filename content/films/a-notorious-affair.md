@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 269
 cast = ["Billie Dove", "Basil Rathbone", "Kay Francis", "Kenneth Thomson", "Montagu Love", "Philip Strange", "Malcolm Waite", "Wilson Benge", "Gino Corrado", "Blanche Friderici"]
 cast_count = 13
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.85
+rating_count = 844
 cast = ["Kimberly Williams-Paisley", "Mark Deklin", "Susan Yeagley", "Kevin Nealon", "Keith D. Robinson", "Ashley Williams", "Jacob Buster", "Anna Holbrook", "Jim Byrnes", "Lila Clark"]
 cast_count = 26
 +++

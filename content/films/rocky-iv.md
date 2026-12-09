@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Russian"]
 average_rating = 3.79
+rating_count = 401957
 cast = ["Sylvester Stallone", "Dolph Lundgren", "Carl Weathers", "Talia Shire", "Burt Young", "Brigitte Nielsen", "Tony Burton", "Michael Pataki", "Stu Nahan", "R.J. Adams"]
 cast_count = 50
 +++

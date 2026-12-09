@@ -19,6 +19,7 @@ countries = ["United States", "United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 21519
 cast = ["Kurt Russell", "Jason Scott Lee", "Jason Isaacs", "Connie Nielsen", "Sean Pertwee", "Gary Busey", "Michael Chiklis", "Sara Paxton", "K.K. Dodds", "James Black"]
 cast_count = 38
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 600
 cast = ["Brendan Penny", "Stacey Farber", "Benjamin Jacobson", "Azriel Dalman", "Jessica Sipos", "Edward Ruttle", "Cameron Bancroft", "Laura Soltis", "Cardi Wong", "Dean Marshall"]
 cast_count = 12
 +++

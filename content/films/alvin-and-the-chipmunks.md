@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish", "French", "Japanese"]
 average_rating = 2.91
+rating_count = 642458
 cast = ["Jason Lee", "David Cross", "Cameron Richardson", "Jane Lynch", "Justin Long", "Matthew Gray Gubler", "Jesse McCartney", "Allison Karman", "Tiara Parker", "Kira Verrastro"]
 cast_count = 47
 +++

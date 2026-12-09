@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.19
+rating_count = 475
 cast = ["Ross Kemp", "Ray Fearon", "Warren Mitchell", "Michael Maloney", "Claudie Blakley", "Liz Smith", "Mina Anwar", "Angeline Ball", "Lorraine Ashbourne", "Joanne Mcintosh"]
 cast_count = 13
 +++

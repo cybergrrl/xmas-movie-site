@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Italian", "French", "Thai", "English"]
 average_rating = 2.3
+rating_count = 32056
 cast = ["Rose McIver", "Ben Lamb", "Alice Krige", "Honor Kneafsey", "Theo Devaney", "Sarah Douglas", "John Guerrasio", "Andy Lucas", "Simon Dutton", "Katarina Čas"]
 cast_count = 19
 +++

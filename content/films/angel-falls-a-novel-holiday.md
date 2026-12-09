@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 331
 cast = ["Jen Lilley", "Carlo Marks", "Eric Close", "Rachael Crawford", "Rob Stewart", "Laura Miyata", "Maria Syrgiannis", "Zach Smadu", "Chris Sandiford", "Allison Hossack"]
 cast_count = 21
 +++

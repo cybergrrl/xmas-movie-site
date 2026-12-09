@@ -18,6 +18,7 @@ runtime = 120
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.18
+rating_count = 214
 cast = ["John Denver", "Jane Kaczmarek", "Edward Winter", "Gennie James", "Pat Corley", "Mary Wickes", "James T. Callahan", "Kurtwood Smith", "Anne Haney", "Harvey Vernon"]
 cast_count = 39
 +++

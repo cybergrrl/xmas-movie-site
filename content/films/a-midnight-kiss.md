@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 475
 cast = ["Carlos PenaVega", "Adelaide Kane", "Jason Cermak", "Sarah Troyer", "Ava Grace Cooper", "Pauline Egan", "Adrian Petriw", "Kehli O'Byrne", "Jessica Steen", "Cameron Bancroft"]
 cast_count = 21
 +++

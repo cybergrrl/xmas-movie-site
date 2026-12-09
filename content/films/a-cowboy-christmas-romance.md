@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 2.13
+rating_count = 3872
 cast = ["Jana Kramer", "Adam Senn", "Mary-Margaret Humes", "Bruce Thomas", "Max Ehrich", "Dominique Toney", "Reagan Marum", "Sterling Jones"]
 cast_count = 8
 +++

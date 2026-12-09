@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.71
+rating_count = 8772
 cast = ["Scott Poythress", "AJ Bowen", "Susan Burke", "Jocelin Donahue", "Chris Sullivan", "Rowan Russell", "John Marrott", "Aaron Larsen", "Jack Vernon", "Victoria Smith"]
 cast_count = 10
 +++

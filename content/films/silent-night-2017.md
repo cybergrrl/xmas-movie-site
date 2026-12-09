@@ -19,6 +19,7 @@ countries = ["Poland"]
 original_language = "Polish"
 spoken_languages = ["Polish"]
 average_rating = 3.61
+rating_count = 2888
 cast = ["Dawid Ogrodnik", "Tomasz Ziętek", "Arkadiusz Jakubik", "Agnieszka Suchora", "Tomasz Schuchardt", "Paweł Nowisz", "Magdalena Żak", "Amelia Tyszkiewicz", "Elżbieta Kępińska", "Adam Cywka"]
 cast_count = 22
 +++

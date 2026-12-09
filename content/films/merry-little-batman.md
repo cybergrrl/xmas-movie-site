@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 3.29
+rating_count = 21256
 cast = ["Yonas Kibreab", "Luke Wilson", "James Cromwell", "David Hornsby", "Dolph Adomian", "Michael Fielding", "Brian George", "Therese McLaughlin", "Cynthia Kaye McWilliams", "Natalie Palamides"]
 cast_count = 19
 +++

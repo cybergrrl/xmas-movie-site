@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.56
+rating_count = 3613
 cast = ["Bryan Cranston", "Josh Zuckerman", "Jefferson Mappin", "Brenda Grate", "Barclay Hope", "Torri Higginson", "Rhys Williams", "Sandy Robson", "Jeff Geddis", "Jung-Yul Kim"]
 cast_count = 18
 +++

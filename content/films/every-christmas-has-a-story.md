@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.61
+rating_count = 923
 cast = ["Lori Loughlin", "Colin Ferguson", "Willie Aames", "Catherine Lough Haggquist", "Bruce Harwood", "Isabella Giannulli", "Kevin O'Grady", "Omari Newton", "Eileen Barrett", "Kate Isaac"]
 cast_count = 22
 +++

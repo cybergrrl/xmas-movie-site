@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.55
+rating_count = 2055026
 cast = ["Kristen Bell", "Idina Menzel", "Jonathan Groff", "Josh Gad", "Santino Fontana", "Alan Tudyk", "Ciarán Hinds", "Chris Williams", "Stephen J. Anderson", "Maia Wilson"]
 cast_count = 60
 +++

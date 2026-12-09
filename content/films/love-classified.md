@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 5344
 cast = ["Melora Hardin", "Katherine McNamara", "Max Lloyd-Jones", "Arienne Mandi", "Matthew Kevin Anderson", "Baraka Rahmani", "Rohain Arora", "Matina Birtch", "Jamall Johnson", "John Gillich"]
 cast_count = 20
 +++

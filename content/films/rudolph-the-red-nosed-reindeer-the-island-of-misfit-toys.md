@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 7672
 cast = ["Rick Moranis", "Kathleen Barr", "Jamie Lee Curtis", "Richard Dreyfuss", "Scott McNeil", "Garry Chalk", "Elizabeth Carol Savenkoff", "Colin Murdock", "Peter Kelamis", "Brent Miller"]
 cast_count = 16
 +++

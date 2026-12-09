@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 385
 cast = ["Erin Cahill", "Justin Bruening", "Catherine Corcoran", "Ashlyn Alessi", "Rob Figueroa", "Samarah Conley", "Ann Osmond", "Chantal Maurice", "Kinsey Bowen", "Rachel Rhodes-Devey"]
 cast_count = 14
 +++

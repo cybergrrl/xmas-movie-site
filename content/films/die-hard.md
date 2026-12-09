@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "German", "Italian"]
 average_rating = 4.06
+rating_count = 1320990
 cast = ["Bruce Willis", "Alan Rickman", "Alexander Godunov", "Bonnie Bedelia", "Reginald VelJohnson", "Paul Gleason", "De'voreaux White", "William Atherton", "Hart Bochner", "James Shigeta"]
 cast_count = 65
 +++

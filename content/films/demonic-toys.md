@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.64
+rating_count = 8930
 cast = ["Tracy Scoggins", "Bentley Mitchum", "Daniel Cerny", "Michael Russo", "Barry Lynch", "Ellen Dunning", "Pete Schrum", "Jeff Celentano", "Richard Speight Jr.", "Larry Cedar"]
 cast_count = 18
 +++

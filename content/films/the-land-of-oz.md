@@ -19,6 +19,7 @@ countries = ["Russia"]
 original_language = "Russian"
 spoken_languages = ["Russian"]
 average_rating = 3.69
+rating_count = 2550
 cast = ["Yana Troyanova", "Gosha Kutsenko", "West Highland Bonya", "Andrey Ilenkov", "Aleksandr Bashirov", "Evgeny Tsyganov", "Vladimir Simonov", "Svetlana Kamynina", "Inna Churikova", "Oleg Topolyansky"]
 cast_count = 42
 +++

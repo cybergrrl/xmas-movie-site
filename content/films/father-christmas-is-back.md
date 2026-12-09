@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 1.81
+rating_count = 6948
 cast = ["Nathalie Cox", "Talulah Riley", "Elizabeth Hurley", "Kelsey Grammer", "John Cleese", "Caroline Quentin", "April Bowlby", "Kris Marshall", "Ray Fearon", "Katy Brand"]
 cast_count = 15
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 716
 cast = ["Alexa PenaVega", "Carlos PenaVega", "Randy Wayne", "Chelsie Hightower", "Rene Rivera", "Jaynee-Lynne Kinchen", "Steve Bond", "Melanie Nelson", "K. Danor Gerald", "Madison Hall"]
 cast_count = 15
 +++

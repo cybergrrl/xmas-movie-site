@@ -19,6 +19,7 @@ countries = ["United States", "Germany"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.19
+rating_count = 3456
 cast = ["Corey Feldman", "Vanessa Angel", "Danielle Keaton", "Silvia Šuvadová", "Nikolai Sotirov", "Dessislava Maicheva", "Velizar Binev", "Angelina Hadjimitova", "Christopher Bergschneider"]
 cast_count = 9
 +++

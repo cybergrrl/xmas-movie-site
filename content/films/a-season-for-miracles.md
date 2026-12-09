@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.37
+rating_count = 498
 cast = ["Carla Gugino", "Kathy Baker", "David Conrad", "Laura Dern", "Patty Duke", "Lynn Redgrave", "Mary Fogarty", "Faith Prince", "Eve Solaris", "Mae Whitman"]
 cast_count = 22
 +++

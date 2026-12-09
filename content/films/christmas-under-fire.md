@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.37
+rating_count = 243
 cast = ["Quentin Reynolds"]
 cast_count = 1
 +++

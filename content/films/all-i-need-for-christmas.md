@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.43
+rating_count = 2670
 cast = ["Mallory Jansen", "Dan Jeannotte", "Emily Tennant", "Mike Dopud", "Azriel Dalman", "Jaime M. Callica", "Veronica Long", "Iris Quinn", "Kate Whiddington", "Hudson Williams"]
 cast_count = 13
 +++

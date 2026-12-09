@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.39
+rating_count = 9326
 cast = ["Wayne Allwine", "Tony Anselmo", "Bill Farmer", "Russi Taylor", "Tress MacNeille", "Corey Burton", "Carlos Alazraqui", "Jeff Bennett", "Jodi Benson", "Robby Benson"]
 cast_count = 35
 +++

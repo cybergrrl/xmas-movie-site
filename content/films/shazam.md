@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 917411
 cast = ["Zachary Levi", "Mark Strong", "Asher Angel", "Jack Dylan Grazer", "Adam Brody", "Djimon Hounsou", "Faithe Herman", "Meagan Good", "Grace Caroline Currey", "Michelle Borth"]
 cast_count = 95
 +++

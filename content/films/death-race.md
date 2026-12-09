@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States", "Germany"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 89256
 cast = ["Jason Statham", "Joan Allen", "Ian McShane", "Tyrese Gibson", "Natalie Martinez", "Max Ryan", "Jason Clarke", "Frederick Koehler", "Jacob Vargas", "Justin Mader"]
 cast_count = 42
 +++

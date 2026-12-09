@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.14
+rating_count = 621
 cast = ["Olivia Newton-John", "Juliet Sorci", "Doug Sheehan", "Carmen Argenziano", "Aubrey Morris", "Jim Piddock", "Doris Roberts", "Elliot Moss Greenbaum", "Erica Mitchell", "Jesse Vincent"]
 cast_count = 26
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.69
+rating_count = 3626
 cast = ["Laurie Lapinski", "Stephen Sachs", "David Snow", "Pamela Holland", "Dennis Ely", "Woody Roll", "Daphne Zuniga", "Jake Jones", "Robert Fredrickson", "Chris Morrill"]
 cast_count = 14
 +++

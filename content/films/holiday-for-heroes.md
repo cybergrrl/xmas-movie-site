@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 386
 cast = ["Melissa Claire Egan", "Marc Blucas", "Latarsha Rose", "Patti Murin", "William Rubio", "Steven Michael Quezada", "Cheikh M'Baye", "Cassie Ray", "Bart Johnson", "Jeorge Bennett Watson"]
 cast_count = 37
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 323
 cast = ["John Brotherton", "Erin Cahill", "Brooke D'Orsay", "Chelsea Hobbs", "Benjamin Hollingsworth", "Sam Page", "Matt Dusk", "Garrett Black", "Rryla McIntosh", "Eva Tavares"]
 cast_count = 23
 +++

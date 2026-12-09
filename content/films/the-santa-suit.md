@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 311
 cast = ["Kevin Sorbo", "Jodie Dowdall", "Derry Robinson", "Rosemary Dunsmore", "Jason Blicker", "Darrell Far", "Jennifer Gibson", "Brianna D'Aguanno", "Paul Haywood", "Ted Atherton"]
 cast_count = 26
 +++

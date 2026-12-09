@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.33
+rating_count = 1499
 cast = ["Angela Lansbury", "Michael Jeter", "Terrence Mann", "Lynsey Bartilson", "Bryan Murray", "David Norona", "Debra Wiseman", "Charles Durning", "Rosalind Harris", "Grace Keagy"]
 cast_count = 23
 +++

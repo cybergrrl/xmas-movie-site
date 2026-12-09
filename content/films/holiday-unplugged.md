@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 514
 cast = ["Nikki DeLoach", "Juan Pablo Di Pace", "Brandon Ironside", "Remy Marthaller", "Brock Morgan"]
 cast_count = 5
 +++

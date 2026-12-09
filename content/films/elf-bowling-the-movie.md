@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.73
+rating_count = 2353
 cast = ["Tom Kenny", "Joe Alaskey", "Sean Hart", "Jill Talley", "Rex Piano"]
 cast_count = 5
 +++

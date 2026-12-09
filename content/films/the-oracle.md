@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 2420
 cast = ["Caroline Capers Powers", "Roger Neill", "Pam La Testa", "Victoria Dryden", "Chris Maria De Koron", "Dan Lutsky", "Stacey Graves", "G. Gordon Cronce", "Ethel Mark", "Alexandria Blade"]
 cast_count = 31
 +++

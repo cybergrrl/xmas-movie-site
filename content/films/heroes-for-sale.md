@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["German", "Italian", "English"]
 average_rating = 3.76
+rating_count = 1699
 cast = ["Richard Barthelmess", "Aline MacMahon", "Loretta Young", "Gordon Westcott", "Robert Barrat", "Berton Churchill", "Grant Mitchell", "Charley Grapewin", "Robert McWade", "G. Pat Collins"]
 cast_count = 20
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 271
 cast = ["Tricia Helfer", "Mark Lutz", "J.T. Hodges", "Cristina Rosato", "Christian Distefano", "Jessica Phillips", "Dani Kind"]
 cast_count = 7
 +++

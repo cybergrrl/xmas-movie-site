@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.62
+rating_count = 403
 cast = ["Erin Cahill", "Steve Lund", "Charlie Weber", "Victoria Dunsmore", "Tegan Moss", "Ecstasia Sanders", "Sarah Kelley", "Jerry Trimble", "Jamall Johnson", "Michael Meneer"]
 cast_count = 26
 +++

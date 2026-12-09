@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.54
+rating_count = 1554
 cast = ["Catherine Deneuve", "Daniel Auteuil", "Marthe Villalonga", "Jean-Pierre Bouvier", "Chiara Mastroianni", "Carmen Chaplin", "Anthony Prada", "Michèle Moretti", "Jacques Nolot", "Bruno Todeschini"]
 cast_count = 13
 +++

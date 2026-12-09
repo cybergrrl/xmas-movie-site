@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 2.89
+rating_count = 3329
 cast = ["Éric Judor", "Lison Daniel", "Ragnar Le Breton", "Alex Lutz", "Laura Felpin", "Paul Deby", "Kim Higelin", "Catherine Hosmalin", "Bruno Sanches", "François Vincentelli"]
 cast_count = 27
 +++

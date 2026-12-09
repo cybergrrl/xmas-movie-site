@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.66
+rating_count = 225
 cast = ["H. Jon Benjamin", "Dan Mintz", "Eugene Mirman", "Larry Murphy", "John Roberts", "Kristen Schaal", "David Herman"]
 cast_count = 7
 +++

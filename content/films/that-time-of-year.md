@@ -19,6 +19,7 @@ countries = ["Denmark"]
 original_language = "Danish"
 spoken_languages = ["Danish"]
 average_rating = 3.25
+rating_count = 2022
 cast = ["Paprika Steen", "Sofie Gråbøl", "Lars Brygmann", "Jacob Lohmann", "Jakob Randrup", "Patricia Schumann", "Fanny Leander Bornedal", "Karen-Lise Mynster", "Lars Knutzon", "Mikas Maximus Dalhoff Christiansen"]
 cast_count = 15
 +++

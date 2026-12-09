@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.53
+rating_count = 83904
 cast = ["Kelly Sheridan", "Morwenna Banks", "Melissa Lyons", "Prudence Edwards", "Leanne Araya", "Kandyse McClure", "Shauntia Fleming", "Kathleen Barr", "Pam Hyatt", "Tabitha St. Germain"]
 cast_count = 23
 +++

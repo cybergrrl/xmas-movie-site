@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 3.61
+rating_count = 25328
 cast = ["Barbara Stanwyck", "Dennis Morgan", "Sydney Greenstreet", "Reginald Gardiner", "S.Z. Sakall", "Robert Shayne", "Una O'Connor", "Frank Jenks", "Joyce Compton", "Dick Elliott"]
 cast_count = 39
 +++

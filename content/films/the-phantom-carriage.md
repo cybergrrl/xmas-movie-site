@@ -19,6 +19,7 @@ countries = ["Sweden"]
 original_language = "Swedish"
 spoken_languages = ["No Language"]
 average_rating = 4.07
+rating_count = 39055
 cast = ["Victor Sjöström", "Hilda Borgström", "Tore Svennberg", "Astrid Holm", "Concordia Selander", "Lisa Lundholm", "Tor Weijden", "Einar Axelsson", "Olof Ås", "Nils Aréhn"]
 cast_count = 27
 +++

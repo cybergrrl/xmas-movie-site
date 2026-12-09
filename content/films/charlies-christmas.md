@@ -19,6 +19,7 @@ countries = ["France", "Germany"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.68
+rating_count = 396
 cast = ["Marie-Hélène Leschiera", "Françoise Monneret", "Pierre-Henri Dutron", "Jean-Paul Racodon", "Pierre Saphores"]
 cast_count = 5
 +++

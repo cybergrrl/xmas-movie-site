@@ -18,6 +18,7 @@ runtime = 72
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.44
+rating_count = 309
 cast = ["Eric Spudic", "Krystal Stevenson", "Kimberly L. Cole", "Jason Barnes", "Jeff Samford", "Michelle Samford", "Sequoia Rose Fuller", "Rachel Michelle Gnapp", "Lucien Eisenach", "Steve Sessions"]
 cast_count = 10
 +++

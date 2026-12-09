@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 3.07
+rating_count = 642
 cast = ["Rusty Goffe", "Lisi Tribble", "Philip Pritchard", "Rosie Thewlis", "Rufus Graham", "Steve Mullins", "Paul O'Shea", "Ken Russell"]
 cast_count = 8
 +++

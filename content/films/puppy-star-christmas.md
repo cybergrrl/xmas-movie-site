@@ -18,6 +18,7 @@ runtime = 90
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.68
+rating_count = 593
 cast = ["Jed Rees", "Richard Riehle", "Makenzie Moss", "Denisse Ojeda", "Reggie De Leon", "Danny Woodburn", "Patrika Darbo", "David DeLuise", "Kaitlyn Maher", "Mackenzie Sol"]
 cast_count = 34
 +++

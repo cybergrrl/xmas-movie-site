@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.37
+rating_count = 44450
 cast = ["Maddie Ziegler", "Graham Phillips", "Rob Lowe", "Elias Kacavas", "Patton Oswalt", "Jackie Sandler", "Gil Bellows", "Andrea Anders", "Christopher Shyer", "Samer Salem"]
 cast_count = 41
 +++

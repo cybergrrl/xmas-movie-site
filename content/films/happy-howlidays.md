@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.34
+rating_count = 1127
 cast = ["Jessica Lowndes", "Ezra Moreland", "Cassandra Sawtell", "Sarah Formosa", "Ella Cannon", "Christopher Shyer", "Lynda Boyd", "Alison Araya", "Ryan Cook", "Lisa Shields"]
 cast_count = 11
 +++

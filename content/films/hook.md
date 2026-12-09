@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.48
+rating_count = 443056
 cast = ["Dustin Hoffman", "Robin Williams", "Julia Roberts", "Bob Hoskins", "Maggie Smith", "Caroline Goodall", "Charlie Korsmo", "Amber Scott", "Laurel Cronin", "Phil Collins"]
 cast_count = 76
 +++

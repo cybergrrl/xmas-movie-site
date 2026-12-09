@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 478
 cast = ["Elliott Gould", "David DeLuise", "Elijah Nelson", "Justin Thomas Howell", "Cynthia Geary", "Shaye Hodgins", "Julianne Christie", "Jenna Levin", "Meg Savlov", "Tony Doupe"]
 cast_count = 42
 +++

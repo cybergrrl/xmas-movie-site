@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Catalan; Valencian"
 spoken_languages = ["Catalan; Valencian", "Spanish"]
 average_rating = 3.15
+rating_count = 2756
 cast = ["Roser Tapias", "Jorge Motos", "Pilar Almería", "Álvaro Báguena", "Alfred Picó", "Anna Kurikka", "Pilar Martínez", "Yapoena Silva"]
 cast_count = 8
 +++

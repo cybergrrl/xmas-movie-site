@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.43
+rating_count = 62508
 cast = ["Geena Davis", "Samuel L. Jackson", "Patrick Malahide", "Craig Bierko", "Brian Cox", "Sharon Washington", "David Morse", "G.D. Spradlin", "Tom Amandes", "Yvonne Zima"]
 cast_count = 45
 +++

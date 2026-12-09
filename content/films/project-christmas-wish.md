@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 787
 cast = ["Travis Van Winkle", "Amanda Schull", "Amy Groening", "Averie Peters", "Sharon Bajer", "Jan Skene", "Stephanie Sy", "Gino Anania", "Rachael McLaren", "Adam Hurtig"]
 cast_count = 18
 +++

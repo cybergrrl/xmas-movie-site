@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.77
+rating_count = 728
 cast = ["Holly Deveaux", "Kyana Teresa", "Natalie Lisinska", "Tina Jung", "Evelyn Chen", "Julie Nolke", "Troy Blundell", "Rob Stewart"]
 cast_count = 8
 +++

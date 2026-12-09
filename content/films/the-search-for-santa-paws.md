@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.94
+rating_count = 17579
 cast = ["Kaitlyn Maher", "Madison Pettis", "Zachary Gordon", "Wendi McLendon-Covey", "Richard Riehle", "John Ducey", "Bonnie Somerville", "Richard Kind", "Danny Woodburn", "Chris Coppola"]
 cast_count = 32
 +++

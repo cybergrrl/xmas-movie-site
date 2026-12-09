@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.31
+rating_count = 7597
 cast = ["Charlie Hunnam", "Nathan Lane", "Jim Broadbent", "Christopher Plummer", "Jamie Bell", "Anne Hathaway", "Alan Cumming", "Timothy Spall", "Romola Garai", "Andrew Havill"]
 cast_count = 32
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.75
+rating_count = 822
 cast = ["Aimee Teegarden", "Tanner Novlan", "Dejan Loyola", "Maya Ford", "Stephanie Bennett", "Marshall Williams", "Dylan Archambault", "Yasmeen Kelders", "Andy Thompson", "Peter Graham-Gaudreau"]
 cast_count = 14
 +++

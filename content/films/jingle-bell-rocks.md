@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.47
+rating_count = 496
 cast = ["Bill Adler", "Clarence Carter", "Wayne Coyne", "Miles Davis", "Joseph Simmons", "Mitchell Kezin", "John Waters"]
 cast_count = 7
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "French"
 spoken_languages = ["French", "English"]
 average_rating = 3.68
+rating_count = 4349
 cast = ["Jacques Gagnon", "Lyne Champagne", "Jean Duceppe", "Olivette Thibault", "Claude Jutra", "Lionel Villeneuve", "Hélène Loiselle", "Mario Dubuc", "Lise Brunelle", "Alain Legendre"]
 cast_count = 23
 +++

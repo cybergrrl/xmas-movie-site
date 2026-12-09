@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.6
+rating_count = 1633
 cast = ["Leslie Nielsen", "Steven Eckholdt", "Robyn Lively", "Max Morrow", "Tommy Davidson", "Darren Frost", "Karen LeBlanc", "R.D. Reid", "Ted Atherton", "Stewart Arnott"]
 cast_count = 42
 +++

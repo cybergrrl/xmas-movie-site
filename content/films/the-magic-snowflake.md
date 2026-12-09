@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.31
+rating_count = 684
 cast = ["Nathan Simony", "Benoît Allemane", "Évelyne Grandjean", "Alexis Tomassian", "Jean-Claude Donda", "Vincent Grass", "Mary Pat Gleason"]
 cast_count = 7
 +++

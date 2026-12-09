@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 520
 cast = ["Tori Anderson", "Corbin Bleu", "Jeffrey Bowyer-Chapman", "Caitlin Stryker", "Matt Hamilton", "Alec Santos", "Iris Quinn", "Fred Henderson", "Enid-Raye Adams", "Sandra Shapiro"]
 cast_count = 17
 +++

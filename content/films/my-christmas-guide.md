@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 743
 cast = ["Amber Marshall", "Ben Mehl", "Ava Weiss", "Justin Nurse", "Pete Soucy", "Bridget Wareham", "Vox Smith", "Jonathan Valvano", "Leslie Takeda", "Rory Lambert"]
 cast_count = 14
 +++

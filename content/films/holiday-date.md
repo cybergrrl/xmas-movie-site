@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.62
+rating_count = 1313
 cast = ["Brittany Bristow", "Matt Cohen", "Ava Grace Cooper", "Peter Benson", "Kristina Lao", "Teryl Rothery", "Bruce Boxleitner", "Anna Van Hooft", "Edward Ruttle", "Shannon Chan-Kent"]
 cast_count = 19
 +++

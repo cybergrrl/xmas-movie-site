@@ -19,6 +19,7 @@ countries = ["Italy", "Spain"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 2.66
+rating_count = 2465
 cast = ["Paola Cortellesi", "Stefano Fresi", "Fausto Maria Sciarappa", "Giovanni Calcagno", "Clòe Romagnoli", "Diego Delpiano", "Giuseppe Lo Piccolo", "Luca Avagliano", "Francesco Mura", "Odette Adado"]
 cast_count = 12
 +++

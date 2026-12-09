@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 894
 cast = ["Marisol Nichols", "Kristoffer Polaha", "Pascale Hutton", "Claude Knowlton", "Brian Sills", "Amy Groening", "René Escobar Jr.", "Marina Stephenson Kerr", "Lauren Cochrane", "Carolina Campos"]
 cast_count = 16
 +++

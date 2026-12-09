@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.17
+rating_count = 23625
 cast = ["Alice Eve", "Josh Peck", "Brian Geraghty", "Mike O'Brien", "Robert Huculak", "Ernesto Griffith", "Bryan Terrell Clark", "Dan De Jaeger", "Omar Alex Khan", "Aaron Hughes"]
 cast_count = 15
 +++

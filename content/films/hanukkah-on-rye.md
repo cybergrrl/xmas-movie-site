@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 1922
 cast = ["Jeremy Jordan", "Yael Grobglas", "Linda Darlow", "David Eisner", "Lisa Horner", "Harry Nelken", "Paula Shaw", "Tim Nhlazane", "Sam Rosenthal", "Lisa Loeb"]
 cast_count = 27
 +++

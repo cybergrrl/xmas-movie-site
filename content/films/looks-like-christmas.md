@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 290
 cast = ["Anne Heche", "Dylan Neal", "Julia Benson", "Sean Michael Kyer", "Michael Teigen", "Farryn VanHumbeck", "Samantha Ferris", "Darien Provost", "Marci T. House", "Jennifer Cheon Garcia"]
 cast_count = 23
 +++

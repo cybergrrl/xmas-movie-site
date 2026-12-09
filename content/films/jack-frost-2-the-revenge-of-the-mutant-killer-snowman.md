@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.07
+rating_count = 6489
 cast = ["Christopher Allport", "Scott MacDonald", "David Allen Brooks", "Sean Patrick Murphy", "Melanie Good", "Tai Bennett", "Jennifer Lyons", "Shonda Farr", "Doug Jones", "Ian Abercrombie"]
 cast_count = 15
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "Ireland", "Norway"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.82
+rating_count = 2707
 cast = ["Rhiannon Fish", "David Elsendoorn", "Conor Mullen", "Deirdre Monaghan", "Karen Connell", "Paul Tylak", "Ian Lloyd Anderson", "Peter Vollebregt", "Francesca Europa", "Hannah Brady"]
 cast_count = 11
 +++

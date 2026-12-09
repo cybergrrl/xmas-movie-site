@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.68
+rating_count = 2371
 cast = ["Zachary Gordon", "Molly Parker", "Bailee Madison", "Bruce Dern", "Racine Bebamikawe", "Lynne Deragon", "Vince Groulx", "Jacob Kraemer", "Rick Roberts", "Marshall Williams"]
 cast_count = 13
 +++

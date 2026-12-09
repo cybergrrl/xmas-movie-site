@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.81
+rating_count = 48472
 cast = ["Edward Clements", "Chris Eigeman", "Taylor Nichols", "Carolyn Farina", "Isabel Gillies", "Dylan Hundley", "Allison Parisi", "Bryan Leder", "Will Kempe", "Ellia Thompson"]
 cast_count = 22
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 2065
 cast = ["Italia Ricci", "Luke Macfarlane", "Michael Barbuto", "Katerina Maria", "Samantha Brown", "Delia Lisette Chambers", "Suzanne Cyr", "Jennifer de Lucia", "Samantha Nicole Dunn", "Kim Roberts"]
 cast_count = 26
 +++

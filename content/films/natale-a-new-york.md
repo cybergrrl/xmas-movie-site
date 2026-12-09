@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 2.79
+rating_count = 4581
 cast = ["Christian De Sica", "Claudio Bisio", "Sabrina Ferilli", "Massimo Ghini", "Fabio De Luigi", "Elisabetta Canalis", "Alessandro Siani", "Paolo Ruffini", "Francesco Mandelli", "Fiorenza Marchegiani"]
 cast_count = 18
 +++

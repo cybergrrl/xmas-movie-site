@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Hebrew", "Russian"]
 average_rating = 3.09
+rating_count = 3554
 cast = ["Adam Goldberg", "Judy Greer", "Andy Dick", "Mario Van Peebles", "Peter Coyote", "Nora Dunn", "Sean Whalen", "Tony Cox", "Richard Riehle", "Melvin Van Peebles"]
 cast_count = 40
 +++

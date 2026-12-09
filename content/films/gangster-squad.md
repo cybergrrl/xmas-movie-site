@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.85
+rating_count = 119765
 cast = ["Josh Brolin", "Ryan Gosling", "Sean Penn", "Nick Nolte", "Emma Stone", "Anthony Mackie", "Giovanni Ribisi", "Robert Patrick", "Michael Peña", "Mireille Enos"]
 cast_count = 192
 +++

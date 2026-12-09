@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.9
+rating_count = 10426
 cast = ["John Patrick Jordan", "Robin Sydney", "Michelle Mais", "Robert Ramos", "Sonny Carl Davis", "Peter Donald Badalamenti II", "Michael Shepperd", "Amy Paffrath", "Chance A. Rearden", "Ryan Curry"]
 cast_count = 21
 +++

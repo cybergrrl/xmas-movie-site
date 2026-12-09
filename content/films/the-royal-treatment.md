@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Italian"]
 average_rating = 1.99
+rating_count = 42442
 cast = ["Laura Marano", "Mena Massoud", "Chelsie Preston Crayford", "Grace Bentley-Tsibuah", "Cameron Rhodes", "Sonia Gray", "Amanda Billing", "Elizabeth Hawthorne", "Paul Norell", "Teuila Blakely"]
 cast_count = 32
 +++

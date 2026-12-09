@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 370
 cast = ["Benjamin Ayres", "Catherine Bell", "James Denton", "Erica Durance", "Julie Gonzalo", "Ryan Rottman", "Dani Alvarado", "Erin Boyes", "Noah Bromley", "Tim Carlson"]
 cast_count = 14
 +++

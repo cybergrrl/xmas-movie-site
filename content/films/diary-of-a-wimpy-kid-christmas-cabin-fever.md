@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.69
+rating_count = 15189
 cast = ["Wesley Kimmel", "Erica Cerra", "Christian Convery", "Chris Diamantopoulos", "Hunter Dillon", "Spencer Howell", "Gracen Newton", "Gabriel Iglesias", "Ego Nwodim", "Lisa Ann Walter"]
 cast_count = 27
 +++

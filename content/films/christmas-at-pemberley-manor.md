@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.49
+rating_count = 1791
 cast = ["Jessica Lowndes", "Michael Rady", "Cole Gleason", "Maddie McCormick", "Steve Larkin", "Ben Estus", "Elaine Hendrix"]
 cast_count = 7
 +++

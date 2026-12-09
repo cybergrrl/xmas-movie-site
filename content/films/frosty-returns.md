@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.6
+rating_count = 8527
 cast = ["Jonathan Winters", "John Goodman", "Elisabeth Moss", "Brian Doyle-Murray", "Jan Hooks", "Andrea Martin", "Michael Patrick Carter", "Steve Stoliar", "Phillip Glasser", "Gail Lynch"]
 cast_count = 11
 +++

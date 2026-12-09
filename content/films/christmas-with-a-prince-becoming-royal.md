@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 381
 cast = ["Kaitlyn Leeb", "Nick Hounslow", "Josh Dean", "Melinda Shankar", "Charles Shaughnessy", "Liliana Komorowska", "Carina Battrick", "Jordan Andonov", "Kiana Edwards", "Anastasia Marinina"]
 cast_count = 14
 +++

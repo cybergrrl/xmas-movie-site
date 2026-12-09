@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.14
+rating_count = 477
 cast = ["Brooke D'Orsay", "Ali Liebert", "James Denton", "Edward Ruttle", "Jill Morrison", "Barclay Hope", "Kate Dion", "Graeme McComb", "Catherine Lough Haggquist", "Laura Soltis"]
 cast_count = 22
 +++

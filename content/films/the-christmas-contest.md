@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.72
+rating_count = 746
 cast = ["Candace Cameron Bure", "John Brotherton", "Barbara Niven", "BJ Harrison", "Jennifer Higgin", "Doron Bell", "Keenan Tracey", "Matteus Lunot", "Daxton Gujral", "Kingston Gomes"]
 cast_count = 16
 +++

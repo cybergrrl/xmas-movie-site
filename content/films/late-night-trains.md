@@ -19,6 +19,7 @@ countries = ["Germany", "Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 3.1
+rating_count = 5545
 cast = ["Flavio Bucci", "Macha Méril", "Gianfranco De Grassi", "Enrico Maria Salerno", "Marina Berti", "Irene Miracle", "Laura D'Angelo", "Franco Fabrizi", "Dalila Di Lazzaro", "Rita Moscatelli"]
 cast_count = 15
 +++

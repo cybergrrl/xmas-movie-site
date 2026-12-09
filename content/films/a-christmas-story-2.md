@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.75
+rating_count = 3929
 cast = ["Braeden Lemasters", "Daniel Stern", "Stacey Travis", "Valin Shinyei", "Gerard Plunkett", "David Michael Paul", "David Thompson", "Tiera Skovbye", "Shawn Macdonald", "Garry Chalk"]
 cast_count = 18
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.07
+rating_count = 886
 cast = ["Chyler Leigh", "Paul Campbell", "Naomi Judd", "Terence Kelly", "Matty Finochio", "Cameron Mathison", "Eric Keenleyside", "Christie Laing", "Tobias Slezak", "Daniella Martucci"]
 cast_count = 10
 +++

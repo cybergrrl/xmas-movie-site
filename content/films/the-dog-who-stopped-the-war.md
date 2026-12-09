@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.67
+rating_count = 5130
 cast = ["Cédric Jourde", "Maripierre A. D'Amour", "Julien Elie", "Minh Vu Duc", "Maryse Cartwright", "Luc Boucher", "Natalie Gagnon", "Olivier Monette", "Mario Monette", "Gilbert Monette"]
 cast_count = 28
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.38
+rating_count = 30399
 cast = ["Christopher Allport", "Shannon Elizabeth", "Stephen Mendel", "F. William Parker", "Brian Leckner", "Scott MacDonald", "Kelly Jean Peters", "Rob LaBelle", "Eileen Seeley", "Zack Eginton"]
 cast_count = 22
 +++

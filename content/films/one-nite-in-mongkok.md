@@ -19,6 +19,7 @@ countries = ["Hong Kong SAR China"]
 original_language = "Cantonese"
 spoken_languages = ["Cantonese", "Chinese"]
 average_rating = 3.59
+rating_count = 1639
 cast = ["Cecilia Cheung", "Daniel Wu", "Alex Fong Chung-sun", "Chin Ka-Lok", "Anson Leung Chun-yat", "Lam Suet", "Paul Che Biu-Law", "Ken Wong", "Henry Fong Ping", "Sam Lee"]
 cast_count = 32
 +++

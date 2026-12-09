@@ -19,6 +19,7 @@ countries = ["Germany", "Norway", "Sweden"]
 original_language = "Norwegian"
 spoken_languages = ["English", "French", "Norwegian", "Serbian"]
 average_rating = 3.3
+rating_count = 843
 cast = ["Nina Andresen-Borud", "Trond Fausa Aurvåg", "Arianit Berisha", "Joachim Calmeyer", "Levi Henriksen", "Cecilie A. Mosli", "Igor Necemer", "Tomas Norström", "Ingunn Beate Øyen", "Kai Remlov"]
 cast_count = 21
 +++

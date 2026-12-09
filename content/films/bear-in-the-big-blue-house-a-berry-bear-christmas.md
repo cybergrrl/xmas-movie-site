@@ -18,6 +18,7 @@ runtime = 50
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.66
+rating_count = 212
 cast = ["Noel MacNeal", "Peter Linz", "Vicki Kenderes-Eibner", "Tyler Bunch", "Tara Mooney", "Lynne Thigpen", "Dave Goelz"]
 cast_count = 7
 +++

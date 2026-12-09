@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 991
 cast = ["Nikki DeLoach", "Andrew W. Walker", "Lisa Durupt", "Cindy Williams", "Zoe Fish"]
 cast_count = 5
 +++

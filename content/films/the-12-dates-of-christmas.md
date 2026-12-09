@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.96
+rating_count = 20196
 cast = ["Lucy Hale", "Ian Harding", "Greer Grammer", "Paul Ben-Victor", "Kahyun Kim", "Penelope Ann Miller", "David Lipper", "Carter Jenkins", "Zack Pearlman", "Joanne Wilson"]
 cast_count = 27
 +++

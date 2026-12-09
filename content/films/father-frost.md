@@ -19,6 +19,7 @@ countries = ["Soviet Union"]
 original_language = "Russian"
 spoken_languages = ["Russian"]
 average_rating = 3.3
+rating_count = 6709
 cast = ["Aleksandr Khvylia", "Natalya Sedykh", "Eduard Izotov", "Inna Churikova", "Pavel Pavlenko", "Vera Altayskaya", "Georgi Millyar", "Galina Borisova", "Anatoliy Kubatskiy", "Valentin Bryleev"]
 cast_count = 33
 +++

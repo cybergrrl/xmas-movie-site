@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 925
 cast = ["Ali Liebert", "Peter Porte", "Tina Lifford", "Brandi Alexander", "Jennifer Koenig", "Ricky He", "Mark Milburn", "Emma Flemington", "Vincent Dangerfield", "Jackie Blackmore"]
 cast_count = 19
 +++

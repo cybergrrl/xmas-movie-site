@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 2.81
+rating_count = 12683
 cast = ["David Harbour", "Jared Harris", "Daniela Melchior", "Kristen Bell", "Joe Pantoliano", "Maxwell Jacob Friedman", "Andrew Bachelor", "Maggie Robertson", "Ashton Cressman", "Sarah Luby"]
 cast_count = 87
 +++

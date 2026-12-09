@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 285
 cast = ["Tamera Mowry-Housley", "Brooks Darnell", "Barry Bostwick", "Kendall Cross", "Tara Wilson", "Nathan Witte", "Anna Van Hooft", "Rebecca Staab", "Peter Shinkoda", "Stefania Indelicato"]
 cast_count = 21
 +++

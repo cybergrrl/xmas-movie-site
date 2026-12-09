@@ -19,6 +19,7 @@ countries = ["United States", "United Kingdom"]
 original_language = "English"
 spoken_languages = ["English", "Hungarian"]
 average_rating = 2.62
+rating_count = 229
 cast = ["Jennie Garth", "Brad Rowe", "Tom Arnold", "Nikki Cox", "Jay Mohr", "Catherine Hicks", "David O'Donnell", "Miles Elliot", "Ellee Jo Trowbridge", "Conrad Bluth"]
 cast_count = 18
 +++

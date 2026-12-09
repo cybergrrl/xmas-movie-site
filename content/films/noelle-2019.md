@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 2.8
+rating_count = 82388
 cast = ["Anna Kendrick", "Shirley MacLaine", "Bill Hader", "Kingsley Ben-Adir", "Julie Hagerty", "Billy Eichner", "Maceo Smedley", "Diana Maria Riva", "Anthony Konechny", "Michael Gross"]
 cast_count = 72
 +++

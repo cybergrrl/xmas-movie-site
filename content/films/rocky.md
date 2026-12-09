@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Italian", "Spanish"]
 average_rating = 4.12
+rating_count = 1192978
 cast = ["Sylvester Stallone", "Talia Shire", "Burt Young", "Carl Weathers", "Burgess Meredith", "Thayer David", "Joe Spinell", "Jimmy Gambina", "Bill Baldwin", "Al Silvani"]
 cast_count = 47
 +++

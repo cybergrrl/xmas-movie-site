@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.34
+rating_count = 1299
 cast = ["Glenn Ford", "Evelyn Keyes", "John Ireland", "Beulah Bondi", "Percy Kilbride", "Clara Blandick", "Ted de Corsia", "Stanley Clements", "Roman Bohnen", "Harry Shannon"]
 cast_count = 44
 +++

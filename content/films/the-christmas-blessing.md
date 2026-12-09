@@ -18,6 +18,7 @@ runtime = 120
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 240
 cast = ["Neil Patrick Harris", "Rebecca Gayheart", "Angus T. Jones", "Hugh Thompson", "Shaun Johnston", "Rob Lowe", "Robert Clinton", "Wanda Cannon", "Patricia Casey", "Jesse Lipscombe"]
 cast_count = 18
 +++

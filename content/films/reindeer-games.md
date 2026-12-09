@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.73
+rating_count = 24108
 cast = ["Ben Affleck", "Charlize Theron", "Gary Sinise", "Dennis Farina", "Clarence Williams III", "Danny Trejo", "Donal Logue", "James Frain", "Isaac Hayes", "Ashton Kutcher"]
 cast_count = 34
 +++

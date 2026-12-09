@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.44
+rating_count = 2772
 cast = ["David Kaye", "Brendon Ryan Barrett", "Kathleen Barr", "Ian James Corlett", "Graeme Kingston", "Terry Klassen", "Scott McNeil", "Tegan Moss", "Colin Murdock", "Tabitha St. Germain"]
 cast_count = 12
 +++

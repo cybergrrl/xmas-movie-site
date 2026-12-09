@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 1349
 cast = ["Maggie Lawson", "Janel Parrish", "Brendon Zub", "Kyra Leroux", "Avan Stewart", "Shiraine Haas", "Charles Jarman", "Jessica Garcie", "Fiona Gubelmann", "Victor Webster"]
 cast_count = 12
 +++

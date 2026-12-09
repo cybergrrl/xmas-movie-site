@@ -19,6 +19,7 @@ countries = ["United Kingdom", "Germany", "Belgium", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.4
+rating_count = 1986
 cast = ["Simon Callow", "Kate Winslet", "Nicolas Cage", "Jane Horrocks", "Michael Gambon", "Rhys Ifans", "Juliet Stevenson", "Robert Llewellyn", "Iain Jones", "Colin McFarlane"]
 cast_count = 16
 +++

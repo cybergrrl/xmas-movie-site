@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.41
+rating_count = 3949
 cast = ["Jim Backus", "Morey Amsterdam", "Jack Cassidy", "Royal Dano", "Paul Frees", "Joan Gardner", "Jane Kean", "Marie Matthews", "Laura Olsher", "Les Tremayne"]
 cast_count = 11
 +++

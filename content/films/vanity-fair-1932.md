@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 293
 cast = ["Myrna Loy", "Conway Tearle", "Barbara Kent", "Walter Byron", "Anthony Bushell", "Billy Bevan", "Montagu Love", "Herbert Bunston", "Mary Forbes", "Lionel Belmore"]
 cast_count = 14
 +++

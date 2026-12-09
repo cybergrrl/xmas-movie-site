@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.32
+rating_count = 1316
 cast = ["Bridget Fonda", "Jeremy Guilbaut", "Chelsea Hobbs", "Robert Wisden", "Wanda Cannon", "Meghan Black", "Jennifer Clement", "Kira Clavell", "Suzy Joachim", "Duncan Fraser"]
 cast_count = 31
 +++

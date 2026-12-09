@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.24
+rating_count = 7075
 cast = ["Kirk Cameron", "Darren Doane", "Bridgette Cameron", "Raphi Henly", "Ben Kientz", "David Shannon", "Michael Pina"]
 cast_count = 7
 +++

@@ -19,6 +19,7 @@ countries = ["New Zealand", "United States", "Germany"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.44
+rating_count = 527921
 cast = ["Naomi Watts", "Adrien Brody", "Jack Black", "Andy Serkis", "Colin Hanks", "Thomas Kretschmann", "Jamie Bell", "Kyle Chandler", "Evan Parke", "Lobo Chan"]
 cast_count = 51
 +++

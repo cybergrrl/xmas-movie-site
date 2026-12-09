@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 632
 cast = ["Rebecca Dalton", "Marcus Rosner", "Ava Weiss", "Madeline Leon", "Julia Dyan-Porter", "Michael Gordin Shore", "Jayd Deroché"]
 cast_count = 7
 +++

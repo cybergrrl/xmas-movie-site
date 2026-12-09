@@ -19,6 +19,7 @@ countries = ["Sweden"]
 original_language = "Swedish"
 spoken_languages = ["Swedish"]
 average_rating = 3.72
+rating_count = 3445
 cast = ["Tage Danielsson", "Per Andrén", "Toivo Pawlo", "Marianne Stjernqvist", "Åke Fridell", "Catrin Westerlund"]
 cast_count = 6
 +++

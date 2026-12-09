@@ -19,6 +19,7 @@ countries = ["Japan", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 1162
 cast = ["Walter Matthau", "Tom Bosley", "Theodore Bikel", "Robert Morse", "Dennis Day", "Paul Frees", "Sonny Melendrez", "Debra Clinger", "Bobby Rolofson", "Steffi Calli"]
 cast_count = 16
 +++

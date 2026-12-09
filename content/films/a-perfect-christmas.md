@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 530
 cast = ["Susie Abromeit", "Dillon Casey", "Erin Gray", "Neil Crone", "Randal Edwards", "Rebecca Dalton", "Peter DaCunha", "Rachel Wilson", "Patrice Goodman", "Romaine Waite"]
 cast_count = 12
 +++

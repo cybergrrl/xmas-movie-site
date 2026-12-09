@@ -19,6 +19,7 @@ countries = ["Finland"]
 original_language = "Finnish"
 spoken_languages = ["Finnish"]
 average_rating = 3.55
+rating_count = 9831
 cast = ["Mirjami Kuosmanen", "Kalervo Nissilä", "Åke Lindman", "Jouni Tapiola", "Arvo Lehesmaa", "Tyyne Haarla", "Kauko Laurikainen", "Pentti Irjala", "Evald Terho", "Heimo Lepistö"]
 cast_count = 20
 +++

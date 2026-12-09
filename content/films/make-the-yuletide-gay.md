@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 1440
 cast = ["Keith Jordan", "Wyatt Fenner", "Hallee Hirsh", "Kelly Keaton", "Derek Long", "Alison Arngrim", "Adamo Ruggiero", "Ian Buchanan", "Gates McFadden", "Massimo Quagliano"]
 cast_count = 10
 +++

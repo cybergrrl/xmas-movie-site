@@ -19,6 +19,7 @@ countries = ["Poland"]
 original_language = "Polish"
 spoken_languages = ["English", "Polish"]
 average_rating = 3.26
+rating_count = 305
 cast = ["Bogusław Linda", "Zbigniew Zamachowski", "Janusz Gajos", "Cezary Pazura", "Katarzyna Figura", "Rafał Olbrychski", "Eugeniusz Priwieziencew", "Danuta Stenka", "Liliana Okowity-Brosset", "Katarzyna Szydłowska"]
 cast_count = 18
 +++

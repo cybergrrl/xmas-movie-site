@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.85
+rating_count = 351
 cast = ["Lindy Booth", "Justin Bruening", "Jillian Harris", "Jessica Abruzzese", "Tristan D. Lalla", "Vlasta Vrana", "Jane Wheeler", "Frank Schorpion", "Bruce Dinsmore", "Holly Gauthier-Frankel"]
 cast_count = 13
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.58
+rating_count = 467
 cast = ["Tara Reid", "Ingo Rademacher", "Haley Pullos", "Mira Furlan", "Christian Olivo", "Miles Burris", "Faune Chambers Watkins", "Mykel Shannon Jenkins", "Kennedy Lea Slocum", "Marc Anthony Samuel"]
 cast_count = 23
 +++

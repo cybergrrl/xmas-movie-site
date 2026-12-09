@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 848
 cast = ["Jay Mohr", "Daphne Zuniga", "David Millbern", "Adrienne Barbeau", "Tim Thomerson", "Logan Grove", "Ruta Lee", "Steve Hart", "Sonia Izzolena"]
 cast_count = 9
 +++

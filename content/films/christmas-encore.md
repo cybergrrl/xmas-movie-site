@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.85
+rating_count = 439
 cast = ["Maggie Lawson", "Brennan Elliott", "Art Hindle", "Tracey Hoyt", "Mercedes de la Zerda", "Mika Amonsen", "Sherry Miller", "Sabryn Rock", "David Tompa", "Erin Agostino"]
 cast_count = 19
 +++

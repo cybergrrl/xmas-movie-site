@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 904
 cast = ["Jessy Schram", "Dominic Sherwood", "Reena Jolly", "Al Sapienza", "Lauren Cochrane", "Adam Hurtig", "Gino Anania", "Bailey Chin", "Megan Best", "Donna Fletcher"]
 cast_count = 15
 +++

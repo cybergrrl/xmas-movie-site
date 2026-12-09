@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 10015
 cast = ["Olivia Buckle", "Alexandra Swarens", "Michelle Hakala Wolf", "Sophie Arrick", "Robert Artz", "Adrienne Ogle", "Cecily Breaux", "Elizabeth Manning", "Allie Spetalnick", "Jamie Taylor Ballesta"]
 cast_count = 12
 +++

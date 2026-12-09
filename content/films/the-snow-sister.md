@@ -19,6 +19,7 @@ countries = ["Norway"]
 original_language = "Norwegian"
 spoken_languages = ["Norwegian"]
 average_rating = 3.4
+rating_count = 6185
 cast = ["Mudit Gupta", "Celina Meyer Hovland", "Jan Sælid", "Sampda Sharma", "Gunnar Eiriksson", "Advika Bal", "Ole Steinkjer Øyen", "Nemi Wiklund", "Heidi Goldmann", "Jane Kelly"]
 cast_count = 28
 +++

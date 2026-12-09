@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 692
 cast = ["Tiffani Thiessen", "Josh Hopkins", "Max Charles", "Bailee Madison", "Candice Glover", "Robert Wagner", "Jill St. John", "Joanna Noyes", "Frank Fontaine", "Michael Dozier"]
 cast_count = 11
 +++

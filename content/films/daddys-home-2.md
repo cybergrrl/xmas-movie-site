@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 194829
 cast = ["Will Ferrell", "Mark Wahlberg", "Mel Gibson", "John Lithgow", "Linda Cardellini", "Alessandra Ambrosio", "Owen Vaccaro", "Scarlett Estevez", "Didi Costine", "Connor Wise"]
 cast_count = 55
 +++

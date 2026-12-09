@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.11
+rating_count = 2536
 cast = ["Paul Wing"]
 cast_count = 1
 +++

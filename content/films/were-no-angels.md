@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English", "Italian"]
 average_rating = 3.54
+rating_count = 7947
 cast = ["Humphrey Bogart", "Aldo Ray", "Peter Ustinov", "Joan Bennett", "Basil Rathbone", "Leo G. Carroll", "John Baer", "Gloria Talbott", "Lea Penman", "John Smith"]
 cast_count = 17
 +++

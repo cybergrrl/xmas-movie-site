@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.86
+rating_count = 969
 cast = ["Shawn C. Phillips", "Melantha Blackthorne", "R.A. Mihailoff", "Tiffani Fest", "Jason Hull", "A.J. Leslie", "Darren Barcomb", "Michael Mili", "Richard Goteri", "Robbie Barnes"]
 cast_count = 24
 +++

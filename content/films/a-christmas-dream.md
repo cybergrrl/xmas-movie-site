@@ -19,6 +19,7 @@ countries = ["Czechoslovakia"]
 original_language = "Czech"
 spoken_languages = ["No Language"]
 average_rating = 3.46
+rating_count = 2902
 cast = ["Jana Hrdličková", "Eduard Dubský"]
 cast_count = 2
 +++

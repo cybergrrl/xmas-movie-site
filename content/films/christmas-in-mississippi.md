@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 2.71
+rating_count = 795
 cast = ["Jana Kramer", "Wes Brown", "Faith Ford", "Trace Masters", "Charles Adams", "Barry Bostwick", "Gary Grubbs", "Victoria Hardway", "Richard Karn", "Avery Lynn Lewis"]
 cast_count = 17
 +++

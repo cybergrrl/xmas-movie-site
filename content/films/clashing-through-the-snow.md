@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.39
+rating_count = 128119
 cast = ["Christopher Briney", "Michelle Randolph", "Lukas Gage", "Julia Fox", "Paris Hilton", "Zarna Garg", "Tan France", "P.J. Byrne", "Andrew Schulz", "Roy Shuler"]
 cast_count = 49
 +++

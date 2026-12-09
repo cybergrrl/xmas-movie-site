@@ -18,6 +18,7 @@ runtime = 77
 countries = ["United States"]
 original_language = "English"
 average_rating = 2.68
+rating_count = 236
 cast = ["Rebecca Rinehart", "Marie DeLorenzo", "Danielle Donahue", "Tim Hatch", "Jeff Kirkendall", "Michael Korotitsch", "Jamie Morgan", "Yolie Canales"]
 cast_count = 8
 +++

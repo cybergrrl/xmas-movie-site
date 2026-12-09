@@ -19,6 +19,7 @@ countries = ["Sweden", "France", "Germany"]
 original_language = "Swedish"
 spoken_languages = ["English", "German", "Swedish", "Yiddish"]
 average_rating = 4.4
+rating_count = 81786
 cast = ["Pernilla Allwin", "Bertil Guve", "Jan Malmsjö", "Ewa Fröling", "Gunn Wållgren", "Börje Ahlstedt", "Anna Bergman", "Kristina Adolphson", "Erland Josephson", "Mats Bergman"]
 cast_count = 52
 +++

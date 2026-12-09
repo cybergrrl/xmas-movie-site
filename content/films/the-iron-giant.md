@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.29
+rating_count = 755776
 cast = ["Jennifer Aniston", "Harry Connick Jr.", "Vin Diesel", "James Gammon", "Cloris Leachman", "Christopher McDonald", "John Mahoney", "Eli Marienthal", "M. Emmet Walsh", "Jack Angel"]
 cast_count = 30
 +++

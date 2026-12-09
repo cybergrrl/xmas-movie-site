@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.33
+rating_count = 289
 cast = ["Jason Gulisano", "Santa Claws"]
 cast_count = 2
 +++

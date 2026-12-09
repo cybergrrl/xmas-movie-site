@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.5
+rating_count = 1212
 cast = ["Fiona Gubelmann", "Warren Christie", "David A. Kaye", "Gwynyth Walsh", "Eric Keenleyside", "Lynda Boyd", "Julia Benson", "Remy Marthaller", "Dani Alvarado", "Michael Buie"]
 cast_count = 17
 +++

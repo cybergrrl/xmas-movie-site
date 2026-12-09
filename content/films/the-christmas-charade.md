@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 1456
 cast = ["Rachel Skarsten", "Corey Sevier", "Kristin Booth", "Rob Stewart", "Cynthia Dale", "Matt Wells", "Tamara Almeida", "Jefferson Brown", "Josette Jorge", "James Kall"]
 cast_count = 16
 +++

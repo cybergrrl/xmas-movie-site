@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.19
+rating_count = 9558
 cast = ["Jack Black", "Dustin Hoffman", "Angelina Jolie", "Seth Rogen", "Lucy Liu", "David Cross", "James Hong", "Jack McBrayer", "Dan Fogler", "Jackie Chan"]
 cast_count = 17
 +++

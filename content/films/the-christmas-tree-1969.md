@@ -19,6 +19,7 @@ countries = ["France", "Italy"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.41
+rating_count = 767
 cast = ["William Holden", "Virna Lisi", "Bourvil", "Brook Fuller", "Madeleine Damien", "Mario Feliciani", "Friedrich von Ledebur", "Georges Douking", "Michel Thomass", "Jean-Pierre Castaldi"]
 cast_count = 19
 +++

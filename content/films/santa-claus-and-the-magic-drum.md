@@ -19,6 +19,7 @@ countries = ["Finland", "Hungary"]
 original_language = "Finnish"
 spoken_languages = ["Finnish"]
 average_rating = 3.62
+rating_count = 2622
 cast = ["Esa Saario", "Ulla Tapaninen", "Henna Haverinen", "Olli Parviainen", "Aarre Karén", "Veikko Honkanen", "Vesa Vierikko", "Eija Ahvo", "Markku Riikonen", "Rinna Paatso"]
 cast_count = 16
 +++

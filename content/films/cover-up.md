@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.2
+rating_count = 1655
 cast = ["William Bendix", "Dennis O'Keefe", "Barbara Britton", "Art Baker", "Helen Spring", "Ann E. Todd", "Doro Merande", "Virginia Christine", "Russell Arms", "Dan White"]
 cast_count = 23
 +++

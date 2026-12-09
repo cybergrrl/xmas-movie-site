@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "German", "French"]
 average_rating = 3.9
+rating_count = 225071
 cast = ["Winona Ryder", "Trini Alvarado", "Samantha Mathis", "Kirsten Dunst", "Claire Danes", "Christian Bale", "Susan Sarandon", "Gabriel Byrne", "Eric Stoltz", "John Neville"]
 cast_count = 60
 +++

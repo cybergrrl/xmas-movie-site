@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 2.86
+rating_count = 640
 cast = ["Danica McKellar", "David Haydn-Jones", "Deidre Hall", "Bruce Dawson", "Christine Lee", "Christian Convery", "Colleen Winton", "Eric Pollins", "Dee Jay Jackson", "Owen Kwong"]
 cast_count = 15
 +++

@@ -19,6 +19,7 @@ countries = ["France", "Spain"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 3.2
+rating_count = 993
 cast = ["Juan Echanove", "Jose Coronado", "Imanol Arias", "Ricardo Gómez", "José Sancho", "David Robles", "Javier Gurruchaga", "Iñaki Gabilondo", "Mar Bordallo", "José Luis Angulo"]
 cast_count = 14
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 743
 cast = ["Mia Kirshner", "Ben Savage", "Marilu Henner", "Madeline Hirvonen", "Brandi Alexander", "Bradley Stryker", "Michael Teigen", "Advah Soudack", "David A. Kaye", "Anthony Timpano"]
 cast_count = 19
 +++

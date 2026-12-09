@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.47
+rating_count = 100876
 cast = ["Anthony Rapp", "Adam Pascal", "Rosario Dawson", "Jesse L. Martin", "Wilson Jermaine Heredia", "Idina Menzel", "Tracie Thoms", "Taye Diggs", "Julia Roth", "Porscha Radcliffe"]
 cast_count = 88
 +++

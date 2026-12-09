@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.67
+rating_count = 325
 cast = ["Anna Marie Dobbins", "Jonathan Stoddard", "William Baldwin", "Charlene Amoia", "Mary-Kate O'Connell", "Peter Johnson", "Robbie Jarvis", "Christopher Collins", "Jessica Mosher", "Philip Schaeffer"]
 cast_count = 15
 +++

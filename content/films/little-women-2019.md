@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 4.2
+rating_count = 3165357
 cast = ["Saoirse Ronan", "Emma Watson", "Florence Pugh", "Eliza Scanlen", "Laura Dern", "Timothée Chalamet", "Tracy Letts", "Bob Odenkirk", "James Norton", "Louis Garrel"]
 cast_count = 75
 +++

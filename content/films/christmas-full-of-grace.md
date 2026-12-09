@@ -19,6 +19,7 @@ countries = ["Brazil"]
 original_language = "Portuguese"
 spoken_languages = ["Portuguese"]
 average_rating = 1.88
+rating_count = 4337
 cast = ["Gessica Kayane", "Sergio Malheiros", "Vera Fischer", "Monique Alfradique", "Heitor Martinez", "Letícia Isnard", "Flávia Reis", "Marianna Armellini", "Nando Cunha", "Valéria Vitoriano"]
 cast_count = 28
 +++

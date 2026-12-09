@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.76
+rating_count = 7584
 cast = ["Anna Gunn", "Linus Roache", "Janeane Garofalo", "Mary Leeholland", "Esme McSherry", "Zena Leigh Logan"]
 cast_count = 6
 +++

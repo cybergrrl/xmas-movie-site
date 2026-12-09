@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.91
+rating_count = 3907
 cast = ["Hulk Hogan", "Ed Begley Jr.", "Don Stark", "Robin Curtis", "Clint Howard", "Mila Kunis", "Adam Wylie", "Aria Noelle Curzon", "William Newman", "Jennifer Paz"]
 cast_count = 27
 +++

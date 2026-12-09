@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.46
+rating_count = 1330
 cast = ["Viva Bianca", "Kirk Barker", "Aaron O'Connell", "Brittany Beery", "Kelly LeBrock", "Maxwell Caulfield", "Mark Lindsay Chapman", "Peter Johnson", "Rich Lounello", "Mary-Kate O'Connell"]
 cast_count = 15
 +++

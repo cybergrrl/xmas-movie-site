@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 937
 cast = ["Lacey Chabert", "Stephen Huszar", "Lini Evans", "Leon", "Doron Bell", "Vienna Leacock", "Emma Johnson", "Maddy Hillis", "Peter Kelamis", "Jennifer Higgin"]
 cast_count = 15
 +++

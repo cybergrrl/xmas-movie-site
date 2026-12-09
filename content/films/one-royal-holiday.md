@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 2768
 cast = ["Laura Osnes", "Aaron Tveit", "Krystal Joy Brown", "Tom McGowan", "Victoria Clark", "Bradley Rose", "Geraldine Leer", "Josiah Harvey", "Chengusoyane Kargbo", "Frances McGarry"]
 cast_count = 18
 +++

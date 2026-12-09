@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 429
 cast = ["Italia Ricci", "Michael Xavier", "Paul Popowich", "Taylor Love", "Christopher Seivright", "Connie Manfredi", "Sarah Cleveland", "Meredith Forlenza"]
 cast_count = 8
 +++

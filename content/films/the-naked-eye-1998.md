@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 3.03
+rating_count = 232
 cast = ["Laura Morante", "Jose Coronado", "Miguel Ángel García", "Juanjo Puigcorbé", "Sancho Gracia", "Ana Obregón", "Miguel Bosé"]
 cast_count = 7
 +++

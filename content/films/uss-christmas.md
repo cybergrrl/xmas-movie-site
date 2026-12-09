@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 694
 cast = ["Jen Lilley", "Trevor Donovan", "Barbara Niven", "Stefanie Butler", "Brett Rice", "Valerie Sue Love", "Amy LoCicero", "Nick Basta", "Keith Flippen", "Sylvia Jefferies"]
 cast_count = 48
 +++

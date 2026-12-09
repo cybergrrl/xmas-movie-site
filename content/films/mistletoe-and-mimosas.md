@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 627
 cast = ["Tamera Mowry-Housley", "Jennifer Robertson", "Kristoffer Polaha", "Peter Bryant", "Everick Golding", "Ryan Mah", "Denalda Williams", "Marilyn Norry"]
 cast_count = 8
 +++

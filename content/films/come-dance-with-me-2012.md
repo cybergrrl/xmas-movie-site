@@ -18,6 +18,7 @@ runtime = 86
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.04
+rating_count = 200
 cast = ["Andrew McCarthy", "Michelle Nolden", "Stephanie Mills", "Kyle Mac", "Mary Long", "Zachary Bennett", "Chris Gillett", "Jane Moffat", "Danny Wells"]
 cast_count = 9
 +++

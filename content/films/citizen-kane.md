@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.19
+rating_count = 711869
 cast = ["Orson Welles", "Joseph Cotten", "Dorothy Comingore", "Ray Collins", "George Coulouris", "Agnes Moorehead", "Paul Stewart", "Ruth Warrick", "Erskine Sanford", "William Alland"]
 cast_count = 154
 +++

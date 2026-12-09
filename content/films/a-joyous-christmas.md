@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 478
 cast = ["Natalie Knepp", "Michael Rady", "Bonnie Bedelia", "Steve Bacic", "Marc Senior", "Chiara Guzzo", "David James Lewis", "Jillian Walchuck", "Jordan Ninko", "Bobby Stewart"]
 cast_count = 15
 +++

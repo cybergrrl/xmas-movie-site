@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.07
+rating_count = 65569
 cast = ["Jane Wyman", "Rock Hudson", "Agnes Moorehead", "Conrad Nagel", "Virginia Grey", "Gloria Talbott", "William Reynolds", "Charles Drake", "Hayden Rorke", "Jacqueline deWit"]
 cast_count = 39
 +++

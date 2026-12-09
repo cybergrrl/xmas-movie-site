@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 3.06
+rating_count = 537
 cast = ["Sophie Bolen", "Madeline Vail ", "Colby French", "Florence Henderson", "Charles Beale ", "Andrew Twifford ", "Michael J. Blashill ", "Kimberly Harsch", "Michele Messmer ", "Derek Brandon"]
 cast_count = 25
 +++

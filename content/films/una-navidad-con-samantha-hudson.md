@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 3.65
+rating_count = 602
 cast = ["Samantha Hudson", "Arturo Valls", "Supremme de Luxe", "Anabel Alonso", "Victoria Martín", "Pepe Viyuela", "Paco Clavel", "Jordi Cruz", "Arantxa Castilla-La Mancha", "Kika Lorace"]
 cast_count = 16
 +++

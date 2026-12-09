@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.48
+rating_count = 18828
 cast = ["Colin Farrell", "Jessica Brown Findlay", "Russell Crowe", "William Hurt", "Jennifer Connelly", "Will Smith", "Eva Marie Saint", "Graham Greene", "Matt Bomer", "Kevin Durand"]
 cast_count = 36
 +++

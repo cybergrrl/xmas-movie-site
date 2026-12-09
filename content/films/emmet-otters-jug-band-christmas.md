@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.97
+rating_count = 20849
 cast = ["Jerry Nelson", "Frank Oz", "Marilyn Sokol", "Richard Hunt", "Eren Ozker", "Jim Henson", "Dave Goelz"]
 cast_count = 7
 +++

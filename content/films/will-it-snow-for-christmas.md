@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.6
+rating_count = 781
 cast = ["Dominique Reymond", "Daniel Duval", "Jessica Martinez", "Alexandre Roger", "Xavier Colonna", "Fanny Rochetin", "Flavie Chimènes", "Jérémy Chaix", "Guillaume Mathonnet", "Eric Huyard"]
 cast_count = 11
 +++

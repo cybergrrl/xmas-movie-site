@@ -19,6 +19,7 @@ countries = ["Poland"]
 original_language = "Polish"
 spoken_languages = ["Polish"]
 average_rating = 2.61
+rating_count = 1054
 cast = ["Jakub Zając", "Cyprian Grabowski", "Anna Smołowik", "Michał Czernecki", "Monika Krzywkowska", "Cezary Żak", "Piotr Rogucki", "Elżbieta Jarosik", "Witold Dębicki", "Maja Wolska"]
 cast_count = 25
 +++

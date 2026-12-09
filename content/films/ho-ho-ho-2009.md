@@ -19,6 +19,7 @@ countries = ["Romania"]
 original_language = "English"
 spoken_languages = ["Romanian"]
 average_rating = 3.32
+rating_count = 236
 cast = ["Ștefan Bănică Jr.", "Bogdan Iancu", "Alina Chivulescu", "Pavel Bartoș", "Valentin Teodosiu", "Gabriel Costin", "Iulia Lazăr", "Raisa Mihai", "Raluca Aprodu", "Ion Sapdaru"]
 cast_count = 17
 +++

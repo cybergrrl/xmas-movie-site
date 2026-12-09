@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.06
+rating_count = 461
 cast = ["Rhiannon Fish", "Jake Foy", "Mila Morgan", "Tammy Gillis", "Trezzo Mahoro", "Tom Pickett", "Hannah Pederson", "Raine Mateo", "Jason Fernandes", "Lynda Boyd"]
 cast_count = 13
 +++

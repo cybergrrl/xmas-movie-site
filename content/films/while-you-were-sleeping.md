@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.66
+rating_count = 348167
 cast = ["Sandra Bullock", "Bill Pullman", "Peter Gallagher", "Peter Boyle", "Jack Warden", "Glynis Johns", "Micole Mercurio", "Jason Bernard", "Michael Rispoli", "Ally Walker"]
 cast_count = 32
 +++

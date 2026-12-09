@@ -18,6 +18,7 @@ runtime = 25
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.16
+rating_count = 227
 cast = ["Russell Thorndike", "Nina Vanna", "Forbes Dawson", "Jack Denton"]
 cast_count = 4
 +++

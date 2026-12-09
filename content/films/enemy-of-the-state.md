@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.51
+rating_count = 126223
 cast = ["Will Smith", "Gene Hackman", "Jon Voight", "Regina King", "Loren Dean", "Jake Busey", "Barry Pepper", "Jason Lee", "Gabriel Byrne", "Lisa Bonet"]
 cast_count = 100
 +++

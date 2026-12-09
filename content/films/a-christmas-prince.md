@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.47
+rating_count = 58015
 cast = ["Rose McIver", "Ben Lamb", "Alice Krige", "Honor Kneafsey", "Theo Devaney", "Sarah Douglas", "Emma Louise Saunders", "Tom Knight", "Daniel Fathers", "Richard Ashton"]
 cast_count = 21
 +++

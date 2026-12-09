@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 221
 cast = ["Natasha Henstridge", "Gabriel Hogan", "Amanda Thomson", "Brittany Adams", "Jack Ettlinger", "Kent Nolan", "Brigitte Robinson", "Ramona Milano", "Joel S. Keller", "Pam Hyatt"]
 cast_count = 14
 +++

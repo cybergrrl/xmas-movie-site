@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 1071
 cast = ["Hans Matheson", "Samantha Barks", "Lesley Manville", "Sylvester McCoy", "James Cosmo", "Susan Boyle", "Barbara Flynn", "John Hannah", "Jude Wright", "Emily Shewell"]
 cast_count = 28
 +++

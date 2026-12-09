@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.11
+rating_count = 574
 cast = ["Kimberley Sustad", "Mark Ghanimé", "Luisa d'Oliveira", "Karen Kruper", "Ayla Rose Evans", "Trevor Leyenhorst", "Craig March", "Remy Marthaller", "Bronwen Smith"]
 cast_count = 9
 +++

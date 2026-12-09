@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.97
+rating_count = 419
 cast = ["Ashley Benson", "Jake Lacy", "Justin Long", "Chandler Duke", "Ron Perlman", "Elle King", "David Arquette", "Brian Posehn", "JP Sarro", "Maxwell Jacob Friedman"]
 cast_count = 27
 +++

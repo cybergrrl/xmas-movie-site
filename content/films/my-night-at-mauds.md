@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 4.14
+rating_count = 52134
 cast = ["Jean-Louis Trintignant", "Françoise Fabian", "Marie-Christine Barrault", "Antoine Vitez", "Leonid Kogan", "Guy Léger", "Anne Dubot", "Marie Becker", "Marie-Claude Rauzier"]
 cast_count = 9
 +++

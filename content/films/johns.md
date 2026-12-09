@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.27
+rating_count = 641
 cast = ["David Arquette", "Lukas Haas", "John C. McGinley", "Keith David", "Wilson Cruz", "Tony Epper", "Richard T. Jones", "Alanna Ubach", "N'Bushe Wright", "Elliott Gould"]
 cast_count = 15
 +++

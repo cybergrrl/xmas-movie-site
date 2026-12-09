@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.6
+rating_count = 14103
 cast = ["Tom Kenny", "Bill Fagerbakke", "Rodger Bumpass", "Clancy Brown", "Carolyn Lawrence", "Mr. Lawrence", "Jill Talley", "Lori Alan", "Paul Tibbitt", "John Goodman"]
 cast_count = 10
 +++

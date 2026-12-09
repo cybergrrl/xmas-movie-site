@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.64
+rating_count = 17186
 cast = ["Steve Martin", "Madeline Kahn", "Rita Wilson", "Juliette Lewis", "Anthony LaPaglia", "Adam Sandler", "Liev Schreiber", "Parker Posey", "Jon Stewart", "Garry Shandling"]
 cast_count = 31
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 5504
 cast = ["Demi Moore", "Glenne Headly", "Bruce Willis", "John Pankow", "Harvey Keitel", "Billie Neal", "Frank Vincent", "Karen Shallo", "Crystal Field", "Marianne Leone Cooper"]
 cast_count = 35
 +++

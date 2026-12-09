@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.22
+rating_count = 220
 cast = ["Jason Alexander", "James Eckhouse", "Don Knotts", "Shelley Long", "Mae Whitman", "Jess Harnell", "Richard Steven Horvitz", "Aaron Spann"]
 cast_count = 8
 +++

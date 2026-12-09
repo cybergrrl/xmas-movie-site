@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 1572
 cast = ["Will Kemp", "Reshma Shetty", "Callum Blue", "Suzi McLaughlin", "James Faulkner", "Sophie Hopkins", "Amerjit Deu", "Montana Manning", "Jules Knight", "Martin Miller"]
 cast_count = 15
 +++

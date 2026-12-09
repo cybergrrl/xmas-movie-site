@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.63
+rating_count = 8603
 cast = ["James Mason", "Joan Bennett", "Geraldine Brooks", "Henry O'Neill", "Shepperd Strudwick", "David Bair", "Roy Roberts", "Jessie Arnold", "Al Bain", "Jack Baker"]
 cast_count = 57
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States", "France"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 36375
 cast = ["Rohan Campbell", "Ruby Modine", "Mark Acheson", "David Lawrence Brown", "David Tomlinson", "Logan Sawyer", "Erik Athavale", "Rick Skene", "James Durham", "Sharon Bajer"]
 cast_count = 43
 +++

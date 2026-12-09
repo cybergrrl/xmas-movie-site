@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.54
+rating_count = 2565
 cast = ["Jay Ripley", "Shay Garner", "Pat Morrell", "Ruth McMahon", "Heather Hughes"]
 cast_count = 5
 +++

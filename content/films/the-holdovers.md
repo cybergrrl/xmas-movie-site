@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.27
+rating_count = 1692428
 cast = ["Paul Giamatti", "Dominic Sessa", "Da'Vine Joy Randolph", "Carrie Preston", "Brady Hepner", "Ian Dolley", "Jim Kaplan", "Michael Provost", "Andrew Garman", "Naheem Garcia"]
 cast_count = 46
 +++

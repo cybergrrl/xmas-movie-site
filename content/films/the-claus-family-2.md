@@ -19,6 +19,7 @@ countries = ["Belgium", "Netherlands"]
 original_language = "Dutch; Flemish"
 spoken_languages = ["Dutch; Flemish"]
 average_rating = 2.69
+rating_count = 1719
 cast = ["Jan Decleir", "Mo Bakker", "Bracha van Doesburgh", "Stefaan Degand", "Eva van der Gucht", "Josje Huisman", "Janne Desmet", "Emma Moortgat", "Renée Soutendijk", "Sien Eggers"]
 cast_count = 22
 +++

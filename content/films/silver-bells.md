@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 299
 cast = ["Anne Heche", "Tate Donovan", "Courtney Jines", "Michael Mitchell", "Victoria Justice", "Max Martini", "John Cunningham", "John Benjamin Hickey", "Lourdes Benedicto", "Margo Martindale"]
 cast_count = 19
 +++

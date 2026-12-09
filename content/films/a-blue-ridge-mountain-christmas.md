@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.75
+rating_count = 716
 cast = ["Rachael Leigh Cook", "Benjamin Ayres", "Christie Burke", "Chilton Crane", "Jesse Moss", "Lina Renna", "Linden Banks", "Billy Wickman", "Jill Teed", "Kwesi Ameyaw"]
 cast_count = 13
 +++

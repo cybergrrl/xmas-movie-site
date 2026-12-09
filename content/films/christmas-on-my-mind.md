@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 872
 cast = ["Ashley Greene", "Andrew W. Walker", "Jackée Harry", "Debs Howard", "Donna Benedicto", "Preston Vanderslice", "Desiree Zurowski", "Sebastian Billingsley-Rodriguez", "Milah Thompson", "Clayton James"]
 cast_count = 10
 +++

@@ -19,6 +19,7 @@ countries = ["Netherlands", "Switzerland"]
 original_language = "Dutch; Flemish"
 spoken_languages = ["Dutch; Flemish"]
 average_rating = 3.1
+rating_count = 297
 cast = ["Bobbie Mulder", "Elise Schaap", "Jeroen Spitzenberger", "Otto Naessens", "Maxim Pojmetjev", "Rogier Komproe", "Sam Louwyck", "Mona Wybaillie", "Jashayra Oehlers", "Isacco Limper"]
 cast_count = 15
 +++

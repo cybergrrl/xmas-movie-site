@@ -19,6 +19,7 @@ countries = ["Australia"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.12
+rating_count = 3518
 cast = ["Dee Wallace", "Geoff Morrell", "Sam Campbell", "David Collins", "Sarah Bishop", "Janis McGavin", "Bjorn Stewart", "Gerard O'Dwyer", "Deelia Meriel", "Atlas Adams"]
 cast_count = 11
 +++

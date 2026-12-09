@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 32223
 cast = ["Ice Cube", "Mike Epps", "John Witherspoon", "Don Curry", "Anna Maria Horsford", "Clifton Powell", "Bebe Drake", "K.D. Aubert", "Sommore", "Rickey Smiley"]
 cast_count = 43
 +++

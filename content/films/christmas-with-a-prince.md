@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.9
+rating_count = 2285
 cast = ["Kaitlyn Leeb", "Nick Hounslow", "Josh Dean", "Melinda Shankar", "Charles Shaughnessy", "Liam MacDonald", "Ilamaria Ebrahim", "Julia Baldwin", "Lanette Ware", "Anastasia Marinina"]
 cast_count = 17
 +++

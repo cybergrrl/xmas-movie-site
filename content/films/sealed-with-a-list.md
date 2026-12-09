@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.17
+rating_count = 967
 cast = ["Katie Findlay", "Evan Roderick", "Kelcey Mawema", "Martin Donovan", "Daylin Willis", "Madonna Gonzalez", "Jai Braithwaite", "Sofia Hodsoni", "Ben Brown", "Jason Asuncion"]
 cast_count = 16
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.76
+rating_count = 8222
 cast = ["Chad Michael Murray", "Jessica Lowndes", "David Reale", "Samora Smallwood", "Jane Luk", "Deborah Tennant", "Carlie Mantilla-Jordan", "Mia Schierau", "Joy Castro", "Bill Turnbull"]
 cast_count = 13
 +++

@@ -19,6 +19,7 @@ countries = ["Germany"]
 original_language = "German"
 spoken_languages = ["German"]
 average_rating = 3.52
+rating_count = 5886
 cast = ["Heinz Rühmann", "Karin Himboldt", "Hilde Sessak", "Erich Ponto", "Paul Henckels", "Hans Leibelt", "Lutz Götz", "Hans Richter", "Clemens Hasse", "Rudi Schippel"]
 cast_count = 21
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.21
+rating_count = 6605
 cast = ["Reid Miller", "Courtney Lauren Cummings", "Jim Klock", "Carrie Lazar", "Arthur Marroquin", "Miles Doleac", "Haviland Stillwell", "Hawn Tran", "Scott Allen Perry", "Ritchie Montgomery"]
 cast_count = 15
 +++

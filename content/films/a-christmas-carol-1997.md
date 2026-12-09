@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 1960
 cast = ["Tim Curry", "Whoopi Goldberg", "Michael York", "Ed Asner", "Frank Welker", "Kath Soucie", "Jodi Benson", "John Garry", "Amick Byram", "Ian Whitcomb"]
 cast_count = 22
 +++

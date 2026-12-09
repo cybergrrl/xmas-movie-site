@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.67
+rating_count = 1845
 cast = ["Violet McGraw", "Eddie Cibrian", "Christoph Sanders", "Drew Powell", "Lauren Lindsey Donzis", "Santino Barnard", "Leonardo Cecchi", "Beau Bridges", "Oscar Nuñez", "Alkaio Thiele"]
 cast_count = 29
 +++

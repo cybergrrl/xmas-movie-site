@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.27
+rating_count = 17883
 cast = ["Kat Graham", "Alexander Ludwig", "Virginia Madsen", "Janet Kidder", "Jeffrey Joseph", "Bethany Brown", "Trezzo Mahoro", "Rohan Campbell", "Aliza Vellani", "Aaron Douglas"]
 cast_count = 22
 +++

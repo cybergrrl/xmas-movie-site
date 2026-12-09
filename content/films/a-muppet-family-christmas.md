@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.99
+rating_count = 16460
 cast = ["Jim Henson", "Frank Oz", "Dave Goelz", "Jerry Nelson", "Richard Hunt", "Kathryn Mullen", "Steve Whitmire", "Caroll Spinney", "Karen Prell", "David Rudman"]
 cast_count = 15
 +++

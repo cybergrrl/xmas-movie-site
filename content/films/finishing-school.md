@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.41
+rating_count = 1200
 cast = ["Frances Dee", "Billie Burke", "Ginger Rogers", "Bruce Cabot", "John Halliday", "Beulah Bondi", "Sara Haden", "Helen Freeman", "Marjorie Lytell", "Adalyn Doyle"]
 cast_count = 29
 +++

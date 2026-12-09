@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.45
+rating_count = 761
 cast = ["John Goodman", "Delta Burke", "Dylan Minnette", "Chris Kattan", "Eddie Griffin", "Ethan Suplee", "Michael McKean", "Harvey Fierstein", "Carol Kane", "Robert C. Treveiler"]
 cast_count = 77
 +++

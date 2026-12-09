@@ -19,6 +19,7 @@ countries = ["Germany"]
 original_language = "German"
 spoken_languages = ["German"]
 average_rating = 3.17
+rating_count = 246
 cast = ["Martina Gedeck", "Heino Ferch", "Jasmin Tabatabai", "Meret Becker", "Rainer Sellien", "Roeland Wiesnekker", "Rosa Enskat", "Andreas Windhuis", "Matthias Matschke", "Ursula Doll"]
 cast_count = 14
 +++

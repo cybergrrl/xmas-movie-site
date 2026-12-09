@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 784
 cast = ["Brooke D'Orsay", "John Brotherton", "Isla Verot", "Amanda Austin", "Melissa Murray-Mutch", "Jacob Blair", "Lois Brothers", "Krish Kapoor", "Naomi Rubel Lifshits", "Logan Sawyer"]
 cast_count = 15
 +++

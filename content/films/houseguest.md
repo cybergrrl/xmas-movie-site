@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Russian", "English"]
 average_rating = 2.91
+rating_count = 4544
 cast = ["Sinbad", "Phil Hartman", "Jeffrey Jones", "Kim Greist", "Stan Shaw", "Tony Longo", "Paul Ben-Victor", "Mason Adams", "Chauncey Leopardi", "Talia Seider"]
 cast_count = 22
 +++

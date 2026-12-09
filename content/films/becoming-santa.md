@@ -17,6 +17,7 @@ director = "Jeff Myers"
 runtime = 97
 original_language = "English"
 average_rating = 3.41
+rating_count = 240
 cast = ["Jack Sanderson"]
 cast_count = 1
 +++

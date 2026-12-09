@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.06
+rating_count = 1769
 cast = ["John Erwin", "Alan Oppenheimer", "Linda Gary", "Lana Beeson", "Melendy Britt", "George DiCenzo", "Erika Scheimer", "R.D. Robb"]
 cast_count = 8
 +++

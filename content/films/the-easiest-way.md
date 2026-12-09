@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.26
+rating_count = 347
 cast = ["Constance Bennett", "Adolphe Menjou", "Robert Montgomery", "Anita Page", "Marjorie Rambeau", "J. Farrell MacDonald", "Clara Blandick", "Clark Gable", "John Harron", "Hedda Hopper"]
 cast_count = 12
 +++

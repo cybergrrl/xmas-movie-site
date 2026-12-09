@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 958
 cast = ["Jaclyn Smith", "Art Carney", "Paul Le Mat", "Mason Adams", "June Lockhart", "Paul Williams", "Scott Grimes", "Laura Jacoby", "R.J. Williams", "James Staley"]
 cast_count = 17
 +++

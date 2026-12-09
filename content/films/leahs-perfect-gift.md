@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 710
 cast = ["Emily Arlook", "Evan Roderick", "Barbara Niven", "Jade Pattenden", "Sidney Quesnelle", "Barry W. Levy", "Robyn Ross"]
 cast_count = 7
 +++

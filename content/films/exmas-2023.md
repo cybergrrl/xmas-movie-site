@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.48
+rating_count = 36376
 cast = ["Leighton Meester", "Robbie Amell", "Michael Hitchcock", "Kathryn Greenwood", "Veronika Slowikowska", "Steven Huy", "Thomas Cadrot", "Donna Benedicto", "Daniel Bacon", "Lucas Chadwick"]
 cast_count = 18
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Polish"]
 average_rating = 2.01
+rating_count = 1576
 cast = ["Gary Valentine", "Elisa Donovan", "Dean Cain", "Mario López", "Adrienne Barbeau", "Charlie Stewart", "Sierra McCormick", "Caia Coley", "Mindy Sterling", "Joey Diaz"]
 cast_count = 10
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 465
 cast = ["Kathryn Davis", "Nathan Witte", "Natalie Hall", "Ashley Newbrough", "Cindy Busby", "Lanette Ware", "Brian Young", "Julia Borsellino", "Marlo Aquilina", "Darrin Baker"]
 cast_count = 10
 +++

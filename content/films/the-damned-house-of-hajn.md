@@ -19,6 +19,7 @@ countries = ["Czechoslovakia"]
 original_language = "Czech"
 spoken_languages = ["Czech"]
 average_rating = 3.49
+rating_count = 728
 cast = ["Emil Horváth", "Petra Vančíková", "Radoslav Brzobohatý", "Petr Čepek", "Valerie Kaplanová", "Evelyna Steimarová", "František Řehák", "František Husák", "František Švihlík", "Ota Sklenčka"]
 cast_count = 52
 +++

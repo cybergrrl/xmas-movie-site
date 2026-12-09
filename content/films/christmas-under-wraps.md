@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.38
+rating_count = 4069
 cast = ["Candace Cameron Bure", "David O'Donnell", "Brian Doyle-Murray", "Robert Pine", "Joyce Cohen", "Kendra Mylnechuk", "Page Petrucka", "James Gaisford", "Jacque Gray", "Anita Rice"]
 cast_count = 11
 +++

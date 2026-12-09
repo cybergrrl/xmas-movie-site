@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 444
 cast = ["AnnaLynne McCord", "Jefferson Brown", "Drew Scott", "Jennifer Gibson", "Christian Martyn", "Katherine Forrester", "Jack Fulton", "Devon Soltendieck"]
 cast_count = 8
 +++

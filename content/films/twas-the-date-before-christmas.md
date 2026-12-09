@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 1353
 cast = ["Robert Buckley", "Amy Groening", "Patrice Goodman", "Mimi Kuzyk", "Fabio Ricci", "Darryl Hinds", "Karen Waddell", "Seán Cullen", "Christopher Jacot", "Ava Arrindell"]
 cast_count = 18
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 757
 cast = ["Kristin Davis", "Eric McCormack", "Shirley MacLaine", "Jaeda Lily Miller", "Robert Moloney", "Karen Kruper", "Gerard Plunkett", "Vincent Gale", "Daniel Bacon", "Lucia Walters"]
 cast_count = 25
 +++

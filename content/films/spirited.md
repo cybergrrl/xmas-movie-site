@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.85
+rating_count = 121323
 cast = ["Will Ferrell", "Ryan Reynolds", "Octavia Spencer", "Patrick Page", "Sunita Mani", "Loren G. Woods", "Tracy Morgan", "Joe Tippett", "Marlow Barkley", "Aimee Carrero"]
 cast_count = 93
 +++

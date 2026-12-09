@@ -19,6 +19,7 @@ countries = ["Japan"]
 original_language = "Japanese"
 spoken_languages = ["Japanese"]
 average_rating = 3.93
+rating_count = 28813
 cast = ["Kaito Ishikawa", "Asami Seto", "Inori Minase", "Nao Toyama", "Atsumi Tanezaki", "Maaya Uchida", "Yurika Kubo", "Yuma Uchida", "Satomi Sato", "Natsuki Aikawa"]
 cast_count = 19
 +++

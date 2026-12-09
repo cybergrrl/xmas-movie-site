@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 461
 cast = ["Kayla Wallace", "Jeremy Guilbaut", "Brendan J. Rowland", "Meghan K. Lees", "Juliette Habicht", "Cassidy Slingsby", "Dave Kenneth MacKinnon", "Laura Yenga", "Kate Twa", "Wesla Wong"]
 cast_count = 10
 +++

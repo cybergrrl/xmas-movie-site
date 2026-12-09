@@ -18,6 +18,7 @@ runtime = 92
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 3.49
+rating_count = 786
 cast = ["Martin Landau", "Ellen Burstyn", "Adam Scott", "Elizabeth Banks", "Har Mar Superstar", "Kali Cook", "Chris Wiig", "M. Michele Phillips", "Tina Dixon", "Mary Husar"]
 cast_count = 26
 +++

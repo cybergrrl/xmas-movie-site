@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.65
+rating_count = 1611
 cast = ["Burt Reynolds", "Liza Minnelli", "James Remar", "Richard Masur", "Dionne Warwick", "Bernie Casey", "Robby Benson", "John Stanton", "John P. Ryan", "Larry Dolgin"]
 cast_count = 41
 +++

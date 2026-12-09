@@ -19,6 +19,7 @@ countries = ["France", "Italy"]
 original_language = "French"
 spoken_languages = ["English", "French"]
 average_rating = 3.76
+rating_count = 59517
 cast = ["Catherine Deneuve", "Isabelle Huppert", "Fanny Ardant", "Firmine Richard", "Emmanuelle Béart", "Virginie Ledoyen", "Ludivine Sagnier", "Danielle Darrieux", "Dominique Lamure"]
 cast_count = 9
 +++

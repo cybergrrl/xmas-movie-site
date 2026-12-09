@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.71
+rating_count = 25578
 cast = ["Jim Parsons", "Ben Aldridge", "Josh Pais", "Allegra Heart", "Jeffery Self", "Braxton Fannin", "Brody Caines", "Tara Summers", "Corey Saucier", "Megan Irminger"]
 cast_count = 37
 +++

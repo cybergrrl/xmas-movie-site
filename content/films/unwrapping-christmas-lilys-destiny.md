@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.97
+rating_count = 480
 cast = ["Ashley Newbrough", "Torrance Coombs", "Martina Ortiz Luis", "Jennifer Baker", "Brian Froud", "Franco Lo Presti", "Cindy Busby", "Kathryn Davis", "Jake Epstein", "Nathan Witte"]
 cast_count = 12
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.16
+rating_count = 942
 cast = ["Helen Twelvetrees", "Lilyan Tashman", "Robert Ames", "James Hall", "John Halliday", "Joan Blondell", "Anita Louise", "Edmund Breese", "Frank McHugh", "Charlotte Walker"]
 cast_count = 33
 +++

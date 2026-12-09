@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.25
+rating_count = 1313
 cast = ["Patrick Stewart", "Cheryl Hines", "Gary Cole", "Jon Heder", "James Roday Rodriguez", "Max Casella", "Julianna Guill", "Christina Chong", "David Bamber", "Juliet Aubrey"]
 cast_count = 31
 +++

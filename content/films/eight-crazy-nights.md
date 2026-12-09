@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.41
+rating_count = 63125
 cast = ["Adam Sandler", "Jackie Sandler", "Kevin Nealon", "Austin Stout", "Rob Schneider", "Norm Crosby", "Jon Lovitz", "Tyra Banks", "Jared Sandler", "Blake Clark"]
 cast_count = 39
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.94
+rating_count = 532
 cast = ["Tamera Mowry-Housley", "Michael Xavier", "Brendon Zub", "Sheryl Lee Ralph", "Zarrin Darnell-Martin", "Benjamin Wilkinson", "Lanie McAuley", "P. Lynn Johnson", "Bobby Stewart", "Deborah Finkel"]
 cast_count = 17
 +++

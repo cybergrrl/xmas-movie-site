@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.24
+rating_count = 231
 cast = ["Jessee Foundray", "Milly Sanders"]
 cast_count = 2
 +++

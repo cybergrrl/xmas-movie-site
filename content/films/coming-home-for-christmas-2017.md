@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 759
 cast = ["Danica McKellar", "Neal Bledsoe", "Andrew Francis", "Rebecca Staab", "Chelan Simmons", "Lindsay Maxwell", "Paula Shaw", "Brenda Crichlow", "Beckham Skodje", "Christian Convery"]
 cast_count = 13
 +++

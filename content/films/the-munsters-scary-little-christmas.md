@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 1044
 cast = ["Ann Magnuson", "Bug Hall", "Mary Woronov", "Sam McMurray", "Ed Gale", "Elaine Hendrix", "Noel Ferrier", "Sandy Baron", "Arturo Gil", "Mark Mitchell"]
 cast_count = 16
 +++

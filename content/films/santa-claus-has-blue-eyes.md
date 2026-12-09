@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.52
+rating_count = 3260
 cast = ["Jean-Pierre Léaud", "Gérard Zimmermann", "Henri Martinez", "René Gilson", "Michèle Maynard", "Carmen Ripoll", "Maurice Domingo", "Jeanne Delos", "Noëlle Baleste", "Alain Derboy"]
 cast_count = 14
 +++

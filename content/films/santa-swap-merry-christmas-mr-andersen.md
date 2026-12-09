@@ -19,6 +19,7 @@ countries = ["Norway"]
 original_language = "Norwegian"
 spoken_languages = ["Norwegian"]
 average_rating = 3.15
+rating_count = 1151
 cast = ["Trond Espen Seim", "Anders Baasmo Christiansen", "Ingeborg Raustøl", "Johanna Mørck", "Thias Salberg", "Anders Pedersen", "Ella Lockert", "Jan Oscar Juvkam Wiedom", "Rebecca Skogly", "Filip Lubbock-Myrseth"]
 cast_count = 14
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.48
+rating_count = 721
 cast = ["Abigail Hawk", "Chevy Chase", "Howard Hesseman", "Zack Ward", "David O'Donnell", "Joe Fishel", "Morgan Fairchild", "Gerald Webb", "Michael Gaglio", "Sheri Fairchild"]
 cast_count = 10
 +++

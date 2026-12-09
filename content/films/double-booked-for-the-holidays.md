@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.82
+rating_count = 763
 cast = ["Rachael Leigh Cook", "Stephen Hagan", "Owain Yeoman", "Hedydd Dylan", "Pablo Raybould", "Kerry Joy Stewart", "Kristy Philipps", "Johnny Tudor", "Phil Howe", "Kate Sheridan"]
 cast_count = 10
 +++

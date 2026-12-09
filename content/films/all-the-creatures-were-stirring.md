@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.36
+rating_count = 4518
 cast = ["Katie Parker", "Amanda Fuller", "Constance Wu", "Jocelin Donahue", "Ashley Clements", "Brea Grant", "Jonathan Kite", "Chase Williamson", "Stephanie Drake", "Archie Hahn"]
 cast_count = 38
 +++

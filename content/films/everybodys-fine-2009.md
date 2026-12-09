@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.33
+rating_count = 27134
 cast = ["Robert De Niro", "Drew Barrymore", "Kate Beckinsale", "Sam Rockwell", "Melissa Leo", "Damian Young", "James Frain", "Kate Moennig", "Brendan Sexton III", "James Murtaugh"]
 cast_count = 46
 +++

@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 567
 cast = ["Sarah Lancaster", "Brendan Penny", "Gwynyth Walsh", "Andrew Francis", "Jessica Harmon", "Garry Chalk", "Anna Van Hooft", "Jason Schombing"]
 cast_count = 8
 +++

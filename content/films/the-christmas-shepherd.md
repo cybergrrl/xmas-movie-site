@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 3.05
+rating_count = 316
 cast = ["Teri Polo", "Martin Cummins", "Jordyn Ashley Olson", "Jody Thompson", "Jeffrey Ballard", "Glynis Davies", "Quinn Dubois", "Tim Perez", "Jill Teed", "June B. Wilde"]
 cast_count = 11
 +++

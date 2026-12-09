@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.51
+rating_count = 3150
 cast = ["Matthew Morrison", "Denis O'Hare", "Booboo Stewart", "Amelia Minto", "Claire Machin", "Amy Ellen Richardson", "Ako Mitchell", "Gary Wilmot", "Joe Allen", "Francesca Mills"]
 cast_count = 28
 +++

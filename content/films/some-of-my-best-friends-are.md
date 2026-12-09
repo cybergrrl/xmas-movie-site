@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.34
+rating_count = 780
 cast = ["Tom Bade", "David Baker", "Paul Blake", "Gary Campbell", "Carleton Carpenter", "Robert Christian", "Candy Darling", "Jeff David", "Alan Dellay", "Nick De Noia"]
 cast_count = 47
 +++

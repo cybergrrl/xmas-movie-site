@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.29
+rating_count = 1262
 cast = ["Dolly Parton", "Lee Majors", "Bo Hopkins", "Dan Hedaya", "Anita Morris", "Danny Cooksey", "Gennie James", "Chad Sheets", "Marc D. Robinson", "Daryl Bartley"]
 cast_count = 29
 +++

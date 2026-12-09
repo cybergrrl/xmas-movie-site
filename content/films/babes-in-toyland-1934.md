@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.39
+rating_count = 6724
 cast = ["Stan Laurel", "Oliver Hardy", "Charlotte Henry", "Henry Brandon", "Felix Knight", "Virginia Karns", "Florence Roberts", "Richard Alexander", "Scotty Beckett", "Billy Bletcher"]
 cast_count = 34
 +++

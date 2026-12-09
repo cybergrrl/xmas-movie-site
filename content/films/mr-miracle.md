@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.82
+rating_count = 265
 cast = ["Rob Morrow", "Michelle Harrison", "Britt Irvin", "Kendra Anderson", "Andrew Francis", "Rami Kahlon", "Ingrid Kavelaars", "Kehli O'Byrne", "Scott Patey", "Sarah-Jane Redmond"]
 cast_count = 14
 +++

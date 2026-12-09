@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.02
+rating_count = 124709
 cast = ["Lacey Chabert", "Dustin Milligan", "Katy Mixon", "Lauren Holly", "Chrishell Stause", "Sherry Miller", "Dan Lett", "Matthew Stefiuk", "Helene Lohan Cameron", "Allan Royal"]
 cast_count = 21
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 681
 cast = ["Kelli Williams", "Charles Durning", "Patrick Muldoon", "Bruce Thomas", "Shannon Wilcox", "Martin Mull", "Bridget White", "David Starzyk", "Jordan Orr", "Shane Baumel"]
 cast_count = 15
 +++

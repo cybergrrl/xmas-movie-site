@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.72
+rating_count = 159991
 cast = ["Vince Vaughn", "Reese Witherspoon", "Robert Duvall", "Sissy Spacek", "Mary Steenburgen", "Jon Voight", "Kristin Chenoweth", "Jon Favreau", "Tim McGraw", "Katy Mixon"]
 cast_count = 67
 +++

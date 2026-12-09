@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 238
 cast = ["Violet McGraw", "Madeleine McGraw", "Brynne Kurland", "Andrew Koji", "Azizi Donnelly", "Jack Griffo", "Struggle Jennings", "Shin Lim", "Chase Garland", "Preston Oliver"]
 cast_count = 31
 +++

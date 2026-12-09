@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 749
 cast = ["Lacey Chabert", "Adam Mayfield", "Nikki Hahn", "Elizabeth Ann Bennett", "Florence Henderson", "Robert Pine", "John Ratzenberger", "Lin Shaye", "Donovan Scott", "Thad Luckinbill"]
 cast_count = 18
 +++

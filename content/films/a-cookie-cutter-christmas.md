@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 795
 cast = ["Erin Krakow", "Alan Thicke", "David Haydn-Jones", "Miranda Frigon", "Laura Soltis", "Genea Charpentier", "Alexandra Staseson", "Jill Morrison", "Gracyn Shinyei", "Jaeda Lily Miller"]
 cast_count = 11
 +++

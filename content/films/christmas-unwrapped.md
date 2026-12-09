@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Finnish"]
 average_rating = 2.9
+rating_count = 513
 cast = ["Amber Stevens West", "Marco Grazzini", "Cherion Drakes", "Anthony Sherwood", "Cheryl Ladd", "Morgan Kelly", "Izzy Perry", "Jodi Larratt", "Roger Dunn", "Stacey Coke"]
 cast_count = 15
 +++

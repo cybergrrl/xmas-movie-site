@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.5
+rating_count = 7199
 cast = ["Lil Rel Howery", "Ludacris", "Madison Skye Validum", "Teyonah Parris", "Oscar Nuñez", "Ravi Patel", "Gina Brillon", "Marcus Lewis", "Mary Lynn Rajskub", "Michael H. Cole"]
 cast_count = 35
 +++

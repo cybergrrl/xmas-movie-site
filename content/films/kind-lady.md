@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.38
+rating_count = 379
 cast = ["Aline MacMahon", "Basil Rathbone", "Mary Carlisle", "Frank Albertson", "Dudley Digges", "Doris Lloyd", "Nola Luxford", "Murray Kinnell", "Eily Malyon", "Justine Chase"]
 cast_count = 26
 +++

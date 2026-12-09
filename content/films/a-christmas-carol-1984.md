@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.65
+rating_count = 26572
 cast = ["George C. Scott", "Roger Rees", "David Warner", "Susannah York", "Edward Woodward", "Angela Pleasence", "Michael Carter", "Anthony Walters", "Caroline Langrishe", "Lucy Gutteridge"]
 cast_count = 40
 +++

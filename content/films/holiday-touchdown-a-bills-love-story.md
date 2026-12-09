@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.39
+rating_count = 3831
 cast = ["Holland Roden", "Matthew Daddario", "Joe Pantoliano", "Tracy Pollan", "Caroline Aaron", "Steve Schirripa", "Patti Murin", "Patrick Mulvey", "Abraham Benrubi", "Ugo Chukwu"]
 cast_count = 62
 +++

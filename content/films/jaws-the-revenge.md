@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.57
+rating_count = 61697
 cast = ["Lorraine Gary", "Lance Guest", "Mario Van Peebles", "Michael Caine", "Karen Young", "Judith Barsi", "Lynn Whitfield", "Mitchell Anderson", "Jay Mello", "Cedric Scott"]
 cast_count = 30
 +++

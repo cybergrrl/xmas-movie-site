@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Portuguese", "French"]
 average_rating = 2.83
+rating_count = 284
 cast = ["Scottie Thompson", "David Selby", "Kathy Najimy", "Eric Johnson", "Larry Miller", "Luciana Carro", "Jane Alexander", "Hiro Kanagawa", "Robert Moloney", "Marco Grazzini"]
 cast_count = 16
 +++

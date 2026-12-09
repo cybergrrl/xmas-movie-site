@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 208
 cast = ["Gail O'Grady", "Greg Germann", "Amanda Foreman", "Jimmy 'Jax' Pinchak", "Robert Mailhouse", "Robert Pine", "Gloria Gifford", "Gia Mantegna", "Chuck Hittinger", "Saige Ryan"]
 cast_count = 10
 +++

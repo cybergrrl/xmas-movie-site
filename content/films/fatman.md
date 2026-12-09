@@ -19,6 +19,7 @@ countries = ["United States", "United Kingdom", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.67
+rating_count = 34319
 cast = ["Mel Gibson", "Walton Goggins", "Marianne Jean-Baptiste", "Chance Hurstfield", "Susanne Sutchy", "Robert Bockstael", "Michael Dyson", "Deborah Grover", "Ellison Grier Butler", "Eric Woolfe"]
 cast_count = 43
 +++

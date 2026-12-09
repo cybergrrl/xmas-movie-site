@@ -19,6 +19,7 @@ countries = ["United States", "Japan"]
 original_language = "English"
 spoken_languages = ["Spanish", "English"]
 average_rating = 3.27
+rating_count = 2406
 cast = ["Earl Hammond", "Earle Hyman", "Larry Kenney", "Lynne Lipton", "Bob McFadden", "Lesley Miller", "Peter Newman", "Joey Grasso", "J.D. Roth", "Alfred Drake"]
 cast_count = 21
 +++

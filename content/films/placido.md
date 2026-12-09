@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 3.79
+rating_count = 7929
 cast = ["Cassen", "José Luis López Vázquez", "Elvira Quintillá", "Manuel Alexandre", "Mario Bustos", "María Francés", "Carmen Yepes", "Jesús Puche", "Roberto Llamas", "Amelia de la Torre"]
 cast_count = 42
 +++

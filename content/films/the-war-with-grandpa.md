@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.32
+rating_count = 37853
 cast = ["Robert De Niro", "Uma Thurman", "Rob Riggle", "Oakes Fegley", "Laura Marano", "Cheech Marin", "Jane Seymour", "Christopher Walken", "Juliocesar Chavez", "Isaac Kragten"]
 cast_count = 31
 +++

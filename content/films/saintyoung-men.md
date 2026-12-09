@@ -19,6 +19,7 @@ countries = ["Japan"]
 original_language = "Japanese"
 spoken_languages = ["Japanese"]
 average_rating = 3.76
+rating_count = 6393
 cast = ["Gen Hoshino", "Mirai Moriyama", "Aiko Hibi", "Fumihiko Tachiki", "Motoko Kumai", "Nao Nagasawa", "Reiko Suzuki", "Bin Shimada", "Eiji Takemoto", "Kanehira Yamamoto"]
 cast_count = 18
 +++

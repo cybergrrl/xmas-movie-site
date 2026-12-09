@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.61
+rating_count = 2038
 cast = ["Lacey Chabert", "Andrew W. Walker", "Cadence Compton", "Steve Bacic", "Louriza Tronco", "BJ Harrison", "Alessandro Miro", "Dax Belanger", "Francisco Trujillo Avalos-Davidson", "Kurt Long"]
 cast_count = 26
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 1240
 cast = ["Thomas Jane", "Keanu Reeves", "Adrien Brody", "John Doe", "Claire Forlani", "Jim Haynie", "Marg Helgenberger", "Lucinda Jenney", "Gretchen Mol", "Pat McNamara"]
 cast_count = 20
 +++

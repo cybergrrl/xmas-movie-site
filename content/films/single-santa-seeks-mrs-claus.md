@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 345
 cast = ["Steve Guttenberg", "Crystal Bernard", "Dominic Scott Kay", "Thomas Calabro", "Armin Shimerman", "Sebastian Tillinger", "Wendy Braun", "Kelley Hazen", "Mackenzie Fitzgerald", "Cody Arens"]
 cast_count = 33
 +++

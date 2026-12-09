@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.35
+rating_count = 521
 cast = ["Glynis Johns", "Cameron Mitchell", "Rex Thompson", "Patty McCormack", "Ernest Truex", "Hope Emerson", "Alan Hale Jr.", "Sylvia Field", "Royal Dano", "Reta Shaw"]
 cast_count = 19
 +++

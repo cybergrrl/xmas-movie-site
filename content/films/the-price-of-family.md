@@ -19,6 +19,7 @@ countries = ["Italy", "United States"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 2.62
+rating_count = 4257
 cast = ["Christian De Sica", "Angela Finocchiaro", "Dharma Mangia Woods", "Claudio Colica", "Iaia Forte", "Fioretta Mari", "Francesco Marioni", "Alessandro Betti"]
 cast_count = 8
 +++

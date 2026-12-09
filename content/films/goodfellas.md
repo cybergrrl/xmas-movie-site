@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Italian", "English"]
 average_rating = 4.46
+rating_count = 2463746
 cast = ["Robert De Niro", "Ray Liotta", "Joe Pesci", "Lorraine Bracco", "Paul Sorvino", "Frank Sivero", "Tony Darrow", "Mike Starr", "Frank Vincent", "Chuck Low"]
 cast_count = 142
 +++

@@ -19,6 +19,7 @@ countries = ["United States", "Australia"]
 original_language = "English"
 spoken_languages = ["Spanish", "English"]
 average_rating = 3.05
+rating_count = 460
 cast = ["Nathan Kress", "Nolan North", "Grey DeLisle", "Kari Wahlgren", "Fred Tatasciore", "Michael Gough", "Trevor Devall", "Max Mittelman"]
 cast_count = 8
 +++

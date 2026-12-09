@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 274
 cast = ["Nikki DeLoach", "Brennan Elliott", "Princess Davis", "Cardi Wong", "Beverley Elliott", "Victor Zinck Jr.", "Katharine Isabelle", "Jill Teed", "Natalie von Rotsburg", "Brittany Mitchell"]
 cast_count = 19
 +++

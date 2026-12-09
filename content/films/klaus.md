@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "English"
 spoken_languages = ["English", "Northern Sami"]
 average_rating = 4.2
+rating_count = 744272
 cast = ["Jason Schwartzman", "J.K. Simmons", "Rashida Jones", "Joan Cusack", "Norm Macdonald", "Will Sasso", "Sergio Pablos", "Mila Brener", "Neda Margrethe Labba", "Sydney Brower"]
 cast_count = 30
 +++

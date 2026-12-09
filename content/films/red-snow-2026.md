@@ -19,6 +19,7 @@ countries = ["Finland", "Sweden", "Estonia"]
 original_language = "Finnish"
 spoken_languages = ["Finnish"]
 average_rating = 3.07
+rating_count = 720
 cast = ["Hannu-Pekka Björkman", "Anni Iikkanen", "Tommi Korpela", "Kari Hietalahti", "Krista Kosonen", "Marja-Liisa Nguyen", "Otava Rossi", "Jussi Vatanen", "Eeva Litmanen", "Mari Rantasila"]
 cast_count = 10
 +++

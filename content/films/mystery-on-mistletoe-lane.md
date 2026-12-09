@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 957
 cast = ["Erica Cerra", "Victor Webster", "Fred Henderson", "Jeanie Cloutier", "Juliette Hawk", "Benjamin Jacobson", "Logan Pierce"]
 cast_count = 7
 +++

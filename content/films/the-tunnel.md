@@ -19,6 +19,7 @@ countries = ["Norway"]
 original_language = "Norwegian"
 spoken_languages = ["Norwegian", "Swedish"]
 average_rating = 2.85
+rating_count = 5223
 cast = ["Thorbjørn Harr", "Ylva Fuglerud", "Mikkel Bratt Silset", "Lisa Carlehed", "Ingvild Holthe Bygdnes", "Per Egil Aske", "Peter Førde", "Daniel Alexander Skadal", "Silje Breivik", "Jan Gunnar Røise"]
 cast_count = 22
 +++

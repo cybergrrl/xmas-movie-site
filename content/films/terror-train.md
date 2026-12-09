@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 28104
 cast = ["Ben Johnson", "Jamie Lee Curtis", "Hart Bochner", "Sandee Currie", "Timothy Webber", "Derek MacKinnon", "Anthony Sherwood", "Joy Boushel", "Vanity", "Greg Swanson"]
 cast_count = 30
 +++

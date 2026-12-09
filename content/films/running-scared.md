@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.24
+rating_count = 16475
 cast = ["Gregory Hines", "Billy Crystal", "Steven Bauer", "Darlanne Fluegel", "Joe Pantoliano", "Dan Hedaya", "Jon Gries", "Tracy Reed", "Jimmy Smits", "John DiSanti"]
 cast_count = 51
 +++

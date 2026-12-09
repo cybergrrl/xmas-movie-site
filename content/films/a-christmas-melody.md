@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 2.54
+rating_count = 1541
 cast = ["Lacey Chabert", "Brennan Elliott", "Kathy Najimy", "Mariah Carey", "Kevin Chamberlin", "Fina Strazza", "Lea Lachey", "Katie Eichler"]
 cast_count = 8
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.85
+rating_count = 539
 cast = ["Alex Paxton-Beesley", "Dan Jeannotte", "Sarah Booth", "Tristan D. Lalla", "Benjamin Ayres", "Kathleen Laskey", "Neil Crone", "Viggo Hanvelt"]
 cast_count = 8
 +++

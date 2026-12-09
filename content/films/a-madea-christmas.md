@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.71
+rating_count = 14271
 cast = ["Tyler Perry", "Anna Maria Horsford", "Tika Sumpter", "Eric Lively", "Kathy Najimy", "Larry the Cable Guy", "Chad Michael Murray", "Alicia Witt", "Noah Urrea", "Lisa Whelchel"]
 cast_count = 27
 +++

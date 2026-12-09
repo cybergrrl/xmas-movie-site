@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 684
 cast = ["Megan Park", "Josh Henderson", "Lindsay Maxwell", "Eric Keenleyside", "Susan Hogan", "Paul McGillion", "Lucie Guest", "Jett Klyne", "Tom McBeath", "Enid-Raye Adams"]
 cast_count = 15
 +++

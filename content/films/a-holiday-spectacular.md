@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.15
+rating_count = 1119
 cast = ["Ginna Claire Mason", "Derek Klena", "Torsten Johnson", "Tiffany Denise Hobbs", "Ann-Margret", "Elle Graper", "Carolyn McCormick", "Eve Plumb", "Byron Jennings", "Stephen DeRosa"]
 cast_count = 20
 +++

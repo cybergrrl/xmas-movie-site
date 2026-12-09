@@ -17,6 +17,7 @@ director = "Jamaal Burden"
 runtime = 80
 original_language = "English"
 average_rating = 2.31
+rating_count = 397
 cast = ["Deanna Grace Congo", "Lisa May", "Amy Jo Guthrie", "Lily Martinez", "Stephanie Marie Baggett"]
 cast_count = 5
 +++

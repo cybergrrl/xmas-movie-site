@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.71
+rating_count = 22958
 cast = ["Skyler Gisondo", "Josh Flitter", "Liliana Mumy", "Henry Hodges", "Jimmy Bennett", "Dylan Sprouse", "Cainan Wiebe", "Lise Simms", "Kris Kristofferson", "Tom Everett Scott"]
 cast_count = 42
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.44
+rating_count = 991
 cast = ["Sarah Lancaster", "Barry Corbin", "Alan Powell", "Jill Wagner", "Gregory Alan Williams", "Rebecca Koon", "Danny Vinson", "Dave Blamy", "Karen Boles", "Brett Rice"]
 cast_count = 10
 +++

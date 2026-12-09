@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.77
+rating_count = 6449
 cast = ["Richard Harris", "Rachel Roberts", "Alan Badel", "William Hartnell", "Colin Blakely", "Vanda Godsell", "Anne Cunningham", "Jack Watson", "Arthur Lowe", "Harry Markham"]
 cast_count = 29
 +++

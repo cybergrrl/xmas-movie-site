@@ -19,6 +19,7 @@ countries = ["Poland"]
 original_language = "Polish"
 spoken_languages = ["Polish"]
 average_rating = 2.74
+rating_count = 1322
 cast = ["Monika Frajczyk", "Piotr Pacek", "Franciszek Krupowicz", "Dorota Kolak", "Mirosław Baka", "Barbara Jonak", "Łukasz Simlat", "Łukasz Gawroński", "Zdzisław Wardejn", "Zuzanna Puławska"]
 cast_count = 37
 +++

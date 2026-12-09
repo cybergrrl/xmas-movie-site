@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.59
+rating_count = 12161
 cast = ["Drew Barrymore", "Ed Asner", "Dan Castellaneta", "Joe Pantoliano", "Peter MacNicol", "Matt Groening", "Jay Mohr", "Billy West", "Tim Meadows", "Michael Stipe"]
 cast_count = 15
 +++

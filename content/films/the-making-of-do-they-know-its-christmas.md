@@ -18,6 +18,7 @@ runtime = 74
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.61
+rating_count = 493
 cast = ["Bob Geldof", "Midge Ure", "Bono", "Adam Clayton", "Phil Collins", "Steve Norman", "Chris Cross", "John Taylor", "George Michael", "Boy George"]
 cast_count = 40
 +++

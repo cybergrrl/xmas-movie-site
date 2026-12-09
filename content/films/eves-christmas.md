@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.06
+rating_count = 250
 cast = ["Elisa Donovan", "Cheryl Ladd", "Erin Karpluk", "James Kirk", "Sebastian Spence", "Winston Rekert", "Kazan Smith", "Peter Williams", "Jocelyne Loewen", "Tabitha St. Germain"]
 cast_count = 17
 +++

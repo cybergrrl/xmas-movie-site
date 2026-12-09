@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.71
+rating_count = 14712
 cast = ["Bill Goldberg", "Douglas Smith", "Emilie de Ravin", "Robert Culp", "Dave Thomas", "Saul Rubinek", "Rebecca Gayheart", "Chris Kattan", "Fran Drescher", "James Caan"]
 cast_count = 34
 +++

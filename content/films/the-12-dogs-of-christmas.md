@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 912
 cast = ["Jordan-Claire Green", "Tom Kemp", "Susan Wood", "Adam Hicks", "Cathy Worthington", "Jim Jackman", "Richard Riehle", "Roland Pelletier", "John Billingsley", "Bonita Friedericy"]
 cast_count = 30
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States", "Spain"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.73
+rating_count = 16143
 cast = ["Amy Smart", "Mark-Paul Gosselaar", "Benjamin Ayres", "Peter MacNeill", "Mary Long", "Jayne Eastwood", "Laura Miyata", "Cherisse Woonsam", "Joe MacLeod", "Richard Fitzpatrick"]
 cast_count = 24
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.26
+rating_count = 6117
 cast = ["Mak Shealy", "Alexandra Swarens", "Danielle Meyer", "Maddie Small", "Catherine Bagent", "Joseph Moreland", "Johanna McGinley", "Alan Tyson", "Philip R. Garrett", "Jim Azelvandre"]
 cast_count = 21
 +++

@@ -19,6 +19,7 @@ countries = ["Norway"]
 original_language = "Norwegian"
 spoken_languages = ["Norwegian"]
 average_rating = 2.97
+rating_count = 48417
 cast = ["Vegar Hoel", "Charlotte Frogner", "Stig Frode Henriksen", "Lasse Valdal", "Evy Kasseth Røsten", "Jeppe Beck Laursen", "Jenny Skavlan", "Ane Dahl Torp", "Bjørn Sundquist", "Ørjan Gamst"]
 cast_count = 12
 +++

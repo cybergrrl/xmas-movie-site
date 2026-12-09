@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.41
+rating_count = 1638
 cast = ["Tom Bongiorno", "Stephanie Leigh Steel", "Thomas Cue", "Elisa R. Malinovitz", "Janeen Lowe", "Ramona Andrada", "Diane Taylor", "Susan Bennett", "L. Scott Castillo Jr.", "Mary Seamen"]
 cast_count = 10
 +++

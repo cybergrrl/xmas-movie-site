@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 34406
 cast = ["Peter Billingsley", "Erinn Hayes", "Julie Hagerty", "Ian Petrella", "Scott Schwartz", "R.D. Robb", "Zack Ward", "River Drosche", "Julianna Layne", "Cailean Galloway"]
 cast_count = 30
 +++

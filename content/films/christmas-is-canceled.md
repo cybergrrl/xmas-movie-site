@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.94
+rating_count = 3186
 cast = ["Hayley Orrantia", "Dermot Mulroney", "Janel Parrish", "Michael Naizu", "Mirelly Taylor", "Emilie Modaff", "Caito Aase"]
 cast_count = 7
 +++

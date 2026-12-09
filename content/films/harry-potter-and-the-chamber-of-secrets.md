@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States", "Germany"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.66
+rating_count = 2857400
 cast = ["Daniel Radcliffe", "Rupert Grint", "Emma Watson", "Kenneth Branagh", "Toby Jones", "Robbie Coltrane", "Richard Harris", "Alan Rickman", "Tom Felton", "Jason Isaacs"]
 cast_count = 77
 +++

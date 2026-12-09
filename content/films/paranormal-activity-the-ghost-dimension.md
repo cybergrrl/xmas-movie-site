@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.95
+rating_count = 62473
 cast = ["Chris J. Murray", "Brit Shaw", "Ivy George", "Dan Gill", "Olivia Taylor Dudley", "Chloe Csengery", "Jessica Tyler Brown", "Don McManus", "Michael Krawic", "Hallie Foote"]
 cast_count = 13
 +++

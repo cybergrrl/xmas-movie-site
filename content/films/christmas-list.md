@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 618
 cast = ["Alicia Witt", "Gabriel Hogan", "Peter Benson", "Chance Hurstfield", "Wanda Cannon", "Christine Chatelain", "Susan Hogan", "Doug Abrahams", "Kathryn Kirkpatrick", "Lina Renna"]
 cast_count = 17
 +++

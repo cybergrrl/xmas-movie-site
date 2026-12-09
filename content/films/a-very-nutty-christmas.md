@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.2
+rating_count = 1938
 cast = ["Melissa Joan Hart", "Barry Watson", "Marissa Jaret Winokur", "Rizwan Manji", "Conchata Ferrell", "Ryan Caltagirone", "Joanna Howard", "Katie McCarty", "John Mondin", "Mike Sharits"]
 cast_count = 19
 +++

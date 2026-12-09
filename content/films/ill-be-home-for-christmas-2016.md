@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.67
+rating_count = 1113
 cast = ["James Brolin", "Mena Suvari", "Giselle Eisenberg", "John Reardon", "Jacob Blair", "Melissa Bolona", "Laura Miyata", "Dale Whibley", "Angela Asher", "Angelica Lisk-Hann"]
 cast_count = 11
 +++

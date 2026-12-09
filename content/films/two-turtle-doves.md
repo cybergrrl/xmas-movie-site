@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.12
+rating_count = 457
 cast = ["Nikki DeLoach", "Michael Rady", "Zach Tinker", "Zach Smadu", "BJ Harrison", "Michaela Russell", "Lanette Ware", "Alicia Johnston", "John B. Lowe", "Heidi Fielek"]
 cast_count = 10
 +++

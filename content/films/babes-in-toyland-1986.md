@@ -19,6 +19,7 @@ countries = ["Germany", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.55
+rating_count = 6914
 cast = ["Drew Barrymore", "Richard Mulligan", "Eileen Brennan", "Keanu Reeves", "Pat Morita", "Jill Schoelen", "Googy Gress", "Walter Buschhoff", "Shari Weiser", "Rolf Knie"]
 cast_count = 15
 +++

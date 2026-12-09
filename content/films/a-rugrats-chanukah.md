@@ -18,6 +18,7 @@ runtime = 24
 countries = ["United States"]
 original_language = "English"
 average_rating = 3.64
+rating_count = 1030
 cast = ["E. G. Daily", "Christine Cavanaugh", "Kath Soucie", "Cheryl Chase", "Michael Bell", "Melanie Chartoff", "Jack Riley", "David Doyle", "Fyvush Finkel", "Tress MacNeille"]
 cast_count = 14
 +++

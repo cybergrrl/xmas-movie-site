@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.59
+rating_count = 141173
 cast = ["Vanessa Hudgens", "Sam Palladio", "Nick Sagar", "Alexa Adeosun", "Suanne Braun", "Mark Fleischmann", "Sara Stewart", "Pavel Douglas", "Amy Griffiths", "Robin Soans"]
 cast_count = 31
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.46
+rating_count = 489
 cast = ["Kaya Coleman", "Scarlett Sperduto", "Trey Anderson", "Cissy Ly", "Dana Millican", "David Mitchum Brown", "Michelle Damis", "William Earl Ray"]
 cast_count = 8
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 282
 cast = ["Genelle Williams", "Corey Sevier", "Brandon Ludwig", "Jane Moffat", "Maher El Hares", "Farah Foster-Manning", "Mabrouka Ghanmi", "Carl Hines", "Hillary Kerr", "Adnan Perwez"]
 cast_count = 14
 +++

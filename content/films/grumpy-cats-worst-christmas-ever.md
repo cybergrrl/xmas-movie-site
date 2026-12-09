@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.51
+rating_count = 4762
 cast = ["Aubrey Plaza", "Megan Charpentier", "Daniel Roebuck", "David James Lewis", "Russell Peters", "Isaac Haig", "Evan Todd", "Shauna Johannesen", "Casey Manderson", "Stephen Stanton"]
 cast_count = 23
 +++

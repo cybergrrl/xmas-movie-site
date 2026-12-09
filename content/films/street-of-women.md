@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.25
+rating_count = 212
 cast = ["Kay Francis", "Roland Young", "Alan Dinehart", "Gloria Stuart", "Marjorie Gateson", "Allen Vincent", "Adrienne Dore", "Louise Beavers", "Gino Corrado", "Ellinor Vanderveer"]
 cast_count = 10
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 360
 cast = ["Charles Michael Davis", "Taylor Cole", "Paul McGillion"]
 cast_count = 3
 +++

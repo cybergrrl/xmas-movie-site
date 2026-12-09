@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.69
+rating_count = 16003
 cast = ["David Howard Thornton", "Krystle Martin", "Chase Mullins", "John Bigham", "Erik Baker", "Amy Schumacher", "Flip Kobler", "Christopher Sanders", "Stephanie Bates", "Robert DiTillio"]
 cast_count = 28
 +++

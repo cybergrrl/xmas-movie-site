@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 602
 cast = ["Brennan Elliott", "Bonnie Somerville", "Madison Brydges", "Precious Chong", "Richard Waugh", "Graham Scott Fleming", "Sadie LeBlanc", "Andre Richards", "Miku Graham", "Derek Scott"]
 cast_count = 23
 +++

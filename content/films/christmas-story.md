@@ -19,6 +19,7 @@ countries = ["Finland"]
 original_language = "Finnish"
 spoken_languages = ["Finnish"]
 average_rating = 3.34
+rating_count = 3371
 cast = ["Hannu-Pekka Björkman", "Otto Gustavsson", "Jonas Rinne", "Kari Väänänen", "Minna Haapkylä", "Mikko Leppilampi", "Mikko Kouki", "Laura Birn", "Matti Ristinen", "Antti Tuisku"]
 cast_count = 23
 +++

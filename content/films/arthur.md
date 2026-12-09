@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.36
+rating_count = 25405
 cast = ["Dudley Moore", "Liza Minnelli", "John Gielgud", "Geraldine Fitzgerald", "Jill Eikenberry", "Stephen Elliott", "Ted Ross", "Barney Martin", "Thomas Barbour", "Anne DeSalvo"]
 cast_count = 46
 +++

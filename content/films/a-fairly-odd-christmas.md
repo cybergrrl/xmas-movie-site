@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.89
+rating_count = 4860
 cast = ["Drake Bell", "Daniella Monet", "David James Lewis", "Daran Norris", "Devyn Dalton", "Travis Turner", "Mark Gibbon", "Teryl Rothery", "Donavon Stinson", "Tony Cox"]
 cast_count = 31
 +++

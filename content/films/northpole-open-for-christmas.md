@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 736
 cast = ["Lori Loughlin", "Bailee Madison", "Dermot Mulroney", "Paul Stewart", "Marcia Bennett", "Ava Telek", "James Thomas", "Anana Rydvald", "Ella Rose Coderre", "Donovan Scott"]
 cast_count = 26
 +++

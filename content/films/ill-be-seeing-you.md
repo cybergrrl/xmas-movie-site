@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.55
+rating_count = 2548
 cast = ["Ginger Rogers", "Joseph Cotten", "Shirley Temple", "Spring Byington", "Tom Tully", "John Derek", "Chill Wills", "Kenny Bowers", "Gary Gray", "Eddie Hall"]
 cast_count = 16
 +++

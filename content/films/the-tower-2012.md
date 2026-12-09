@@ -19,6 +19,7 @@ countries = ["South Korea"]
 original_language = "Korean"
 spoken_languages = ["Korean", "French", "Japanese"]
 average_rating = 3.23
+rating_count = 7415
 cast = ["Sul Kyung-gu", "Son Ye-jin", "Kim Sang-kyung", "Jo Min-ah", "Do Ji-han", "Ahn Sung-ki", "Lee Han-wi", "Cha In-pyo", "Song Jae-ho", "Lee Joo-sil"]
 cast_count = 31
 +++

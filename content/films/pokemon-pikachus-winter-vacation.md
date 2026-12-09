@@ -19,6 +19,7 @@ countries = ["Japan"]
 original_language = "Japanese"
 spoken_languages = ["Japanese"]
 average_rating = 3.37
+rating_count = 732
 cast = ["Ikue Otani", "Rica Matsumoto"]
 cast_count = 2
 +++

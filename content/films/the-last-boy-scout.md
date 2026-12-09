@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.49
+rating_count = 73409
 cast = ["Bruce Willis", "Damon Wayans", "Chelsea Field", "Danielle Harris", "Noble Willingham", "Taylor Negron", "Chelcie Ross", "Joe Santos", "Halle Berry", "Bruce McGill"]
 cast_count = 52
 +++

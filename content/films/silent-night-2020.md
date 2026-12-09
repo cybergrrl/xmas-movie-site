@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.97
+rating_count = 390
 cast = ["Cary Crankson", "Frank Harper", "Joel Fry", "Sarah Leigh", "Jackie Howe", "Angela Terence", "Teddy Robson", "Oriana Rodrigues-Cova", "Badr Luqman", "Tom Meeten"]
 cast_count = 28
 +++

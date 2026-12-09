@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.36
+rating_count = 1905
 cast = ["Maxwell Perry Cotton", "Robert Wagner", "Louise Fletcher", "Isaac Durnford", "Kim Schraner", "George Newbern", "Jake Beale", "China Anne McClain", "Heidi Hayes", "Marie Matiko"]
 cast_count = 22
 +++

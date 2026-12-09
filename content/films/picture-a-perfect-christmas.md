@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 756
 cast = ["Merritt Patterson", "Jon Cor", "Kwesi Ameyaw", "Anita Brown", "Terence Kelly", "Toby Levins", "Nicole Oliver", "Luke Roessler", "Paula Shaw", "Leandro Guedes"]
 cast_count = 15
 +++

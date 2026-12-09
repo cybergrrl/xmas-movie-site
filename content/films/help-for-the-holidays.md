@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 538
 cast = ["Summer Glau", "Dan Gauthier", "Eva LaRue", "Izabela Vidovic", "Mason Cook", "Jessie Lande", "John Brotherton", "Steve Larkin", "Tom DeTrinis", "Ben Adams"]
 cast_count = 15
 +++

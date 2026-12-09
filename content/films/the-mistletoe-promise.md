@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.71
+rating_count = 1356
 cast = ["Jaime King", "Luke Macfarlane", "Christie Laing", "Lochlyn Munro", "Sarah Smyth", "Erin Boyes", "Ashley Ross", "Benjamin Wilkinson", "William Vaughan", "Chelsey Marie"]
 cast_count = 21
 +++

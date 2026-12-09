@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 1157
 cast = ["Henry Winkler", "David Wayne", "Chris Wiggins", "R.H. Thomson", "Ken Pogue", "Gerard Parkes", "Susan Hogan", "Will Bermender", "Dorian Harewood", "Tammy Bourne"]
 cast_count = 27
 +++

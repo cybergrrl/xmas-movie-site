@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 832
 cast = ["Daniel Rairdin-Hale", "Yosh Hayashi", "Ben Hopkins", "Hanlon Smith-Dorsey", "Andrew Harvey", "Jessica Denney", "Susaan Jamshidi", "Stephani Daft"]
 cast_count = 8
 +++

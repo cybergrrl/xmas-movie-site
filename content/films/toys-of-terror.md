@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.98
+rating_count = 1493
 cast = ["Kyana Teresa", "Georgia Waters", "Dayo Ade", "Saul Elias", "Zoe Fish", "Verity Marks", "Ernie Pitts", "Lauren Mary Marshall", "Muriel Hogue", "Max Nelson"]
 cast_count = 11
 +++

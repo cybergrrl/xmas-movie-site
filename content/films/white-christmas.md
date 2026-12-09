@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.69
+rating_count = 108950
 cast = ["Bing Crosby", "Danny Kaye", "Rosemary Clooney", "Vera-Ellen", "Dean Jagger", "Mary Wickes", "John Brascia", "Anne Whitfield", "Bea Allen", "Frank Baker"]
 cast_count = 33
 +++

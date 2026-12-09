@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States", "Netherlands", "Australia"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 11820
 cast = ["Ray Liotta", "Lance Henriksen", "Stuart Wilson", "Kevin Dillon", "Kevin J. O'Connor", "Don Henderson", "Ian McNeice", "Jack Shepherd", "Michael Lerner", "Ernie Hudson"]
 cast_count = 34
 +++

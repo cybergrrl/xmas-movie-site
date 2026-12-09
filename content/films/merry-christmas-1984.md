@@ -19,6 +19,7 @@ countries = ["Hong Kong SAR China"]
 original_language = "Cantonese"
 spoken_languages = ["Cantonese"]
 average_rating = 3.42
+rating_count = 279
 cast = ["Karl Maka", "Paula Tsui Siu-Fung", "Danny Chan Bak-Keung", "Loletta Lee Lai-Chun", "Leslie Cheung Kwok-wing", "Cyrus Wong Ka-ming", "Anglie Leung Wan-Yui", "Yuen Woo-ping", "Go Wang", "Sandy Lam"]
 cast_count = 15
 +++

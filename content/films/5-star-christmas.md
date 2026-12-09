@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 2.49
+rating_count = 850
 cast = ["Massimo Ghini", "Ricky Memphis", "Martina Stella", "Paola Minaccioni", "Biagio Izzo", "Andrea Osvárt", "Massimo Ciavarro", "Riccardo Rossi", "Björn Freiberg", "Mario Zucca"]
 cast_count = 16
 +++

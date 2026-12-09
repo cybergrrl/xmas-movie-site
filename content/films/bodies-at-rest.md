@@ -19,6 +19,7 @@ countries = ["China", "Hong Kong SAR China"]
 original_language = "Cantonese"
 spoken_languages = ["Cantonese", "Chinese"]
 average_rating = 3
+rating_count = 817
 cast = ["Nick Cheung Ka-fai", "Richie Jen", "Yang Zi", "Feng Jiayi", "Carlos Chan Ka-lok", "Ma Shuliang", "Jin Au-Yeung", "Roger Kwok Chun-on", "Ron Ng Cheuk-hai", "Sonija Kwok Sin-Nae"]
 cast_count = 24
 +++

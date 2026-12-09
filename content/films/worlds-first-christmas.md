@@ -19,6 +19,7 @@ countries = ["Brazil"]
 original_language = "Portuguese"
 spoken_languages = ["Portuguese"]
 average_rating = 2.97
+rating_count = 2751
 cast = ["Ingrid Guimarães", "Lázaro Ramos", "Fabiana Karla", "Igor Jansen", "Yasmin Londuik", "Theo Mattos", "Valen Gaspar", "Wilson Rabelo", "Stella Miranda", "Cézar Maracujá"]
 cast_count = 30
 +++

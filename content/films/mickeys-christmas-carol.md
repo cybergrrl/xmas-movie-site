@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.8
+rating_count = 73573
 cast = ["Alan Young", "Wayne Allwine", "Clarence Nash", "Hal Smith", "Will Ryan", "Patricia Parris", "Dick Billingsley", "Eddie Carroll"]
 cast_count = 8
 +++

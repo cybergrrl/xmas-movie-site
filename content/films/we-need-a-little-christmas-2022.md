@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 386
 cast = ["Erica Durance", "Patrick Sabongui", "Lynn Whitfield", "Azriel Dalman", "Kate Twa", "Kaitlyn Santa Juana", "Kareem Malcolm", "Alyssa Brady"]
 cast_count = 8
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.28
+rating_count = 1565
 cast = ["Kim Matula", "Ian Harding", "Beth Leavel", "Lori Tan Chinn", "Reginald VelJohnson", "Kathleen Garrett", "Christopher Innvar", "Kate MacCluggage", "Julian Gamble", "Blair Baker"]
 cast_count = 25
 +++

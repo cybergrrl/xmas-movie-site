@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 421
 cast = ["Jessica Lowndes", "Christopher Russell", "Farrah Aviva", "Jennifer Gibson", "David Reale", "Anthony Ulc"]
 cast_count = 6
 +++

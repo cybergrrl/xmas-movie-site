@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.62
+rating_count = 10987
 cast = ["Melissa Joan Hart", "Mario López", "Timothy Bottoms", "Markie Post", "June Lockhart", "Kyle Howard", "Vanessa Evigan", "Gabrielle Miller", "Layla Alizada", "Cedric De Souza"]
 cast_count = 27
 +++

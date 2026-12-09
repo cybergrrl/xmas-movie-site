@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.48
+rating_count = 1752
 cast = ["Jean Harlow", "Clark Gable", "Stuart Erwin", "Dorothy Burgess", "Muriel Kirkland", "Garry Owen", "Barbara Barondess", "Elizabeth Patterson", "Inez Courtney", "Blanche Friderici"]
 cast_count = 35
 +++

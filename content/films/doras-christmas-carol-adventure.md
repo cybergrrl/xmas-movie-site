@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Dutch; Flemish", "Spanish", "English", "Italian", "Portuguese", "French"]
 average_rating = 3.3
+rating_count = 418
 cast = ["Caitlin Sanchez", "Harry Chase", "Matthew Gumley", "Regan Mizrahi", "Lenique Vincent"]
 cast_count = 5
 +++

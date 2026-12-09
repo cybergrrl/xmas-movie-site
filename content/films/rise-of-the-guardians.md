@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 3.68
+rating_count = 565495
 cast = ["Chris Pine", "Alec Baldwin", "Jude Law", "Isla Fisher", "Hugh Jackman", "Dakota Goyo", "Isabella Blake-Thomas", "Jacob Bertrand", "Khamani Griffin", "Kamil McFadden"]
 cast_count = 20
 +++

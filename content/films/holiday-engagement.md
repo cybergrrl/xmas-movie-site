@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.36
+rating_count = 2332
 cast = ["Bonnie Somerville", "Jordan Bridges", "Chris L. McKenna", "Edi Patterson", "Shelley Long", "Sam McMurray", "Haylie Duff", "Carrie Wiita", "Christopher Goodman", "Sam Pancake"]
 cast_count = 18
 +++

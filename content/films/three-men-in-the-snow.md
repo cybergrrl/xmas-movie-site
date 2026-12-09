@@ -19,6 +19,7 @@ countries = ["Austria"]
 original_language = "German"
 spoken_languages = ["German"]
 average_rating = 3.69
+rating_count = 1341
 cast = ["Paul Dahlke", "Günther Lüders", "Claus Biederstaedt", "Nicole Heesters", "Margarete Haagen", "Alma Seidler", "Eva Maria Meineke", "Franz Muxeneder", "Hans Olden", "Fritz Imhoff"]
 cast_count = 21
 +++

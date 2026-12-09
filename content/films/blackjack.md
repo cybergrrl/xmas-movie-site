@@ -19,6 +19,7 @@ countries = ["Sweden"]
 original_language = "Swedish"
 spoken_languages = ["Swedish"]
 average_rating = 3.25
+rating_count = 843
 cast = ["Helena Bergström", "Reine Brynolfsson", "Johannes Brost", "Ing-Marie Carlsson", "Jan Mybrand", "Lennart Hjulström", "Tomas Fryk", "Steve Kratz", "Loa Falkman", "Tony Ljungström"]
 cast_count = 25
 +++

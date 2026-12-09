@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.04
+rating_count = 1118
 cast = ["Katrina Law", "Patricia Richardson", "Susie Abromeit", "Jordan Belfi", "Robert Curtis Brown", "Bobby Campo", "Tom Lenk", "Dana Barron", "Alexis Auffray", "Tania Gunadi"]
 cast_count = 23
 +++

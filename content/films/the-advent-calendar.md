@@ -19,6 +19,7 @@ countries = ["Belgium", "France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.05
+rating_count = 15814
 cast = ["Eugénie Derouand", "Honorine Magnier", "Clément Olivieri", "Janis Abrikh", "Cyril Garnier", "Vladimir Perrin", "Jérôme Paquatte", "Laura Presgurvic", "Isabelle Tanakil", "Jean-François Garreaud"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["United States", "Japan"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.73
+rating_count = 1420
 cast = ["Todd Porter", "George S. Irving", "Alan King", "Bob McFadden", "Allen Swift", "Ray Owens", "Patricia Bright", "Diane Leslie", "Gerry Matthews", "Tiffany Blake"]
 cast_count = 12
 +++

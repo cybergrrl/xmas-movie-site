@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.69
+rating_count = 5339
 cast = ["David Jason", "Michelle Dockery", "Marc Warren", "Tony Robinson", "Nigel Planer", "David Warner", "Craig Conway", "Sinéad Matthews", "Stephen Marcus", "Rhodri Meilir"]
 cast_count = 19
 +++

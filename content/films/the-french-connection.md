@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 4
+rating_count = 223814
 cast = ["Gene Hackman", "Roy Scheider", "Fernando Rey", "Tony Lo Bianco", "Marcel Bozzuffi", "Frédéric de Pasquale", "Bill Hickman", "Ann Rebbot", "Harold Gary", "Arlene Farber"]
 cast_count = 21
 +++

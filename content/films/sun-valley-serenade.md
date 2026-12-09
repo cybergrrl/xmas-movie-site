@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.29
+rating_count = 1493
 cast = ["Sonja Henie", "John Payne", "Glenn Miller", "Milton Berle", "Lynn Bari", "Joan Davis", "Dorothy Dandridge", "William B. Davidson", "Almira Sessions", "Mel Ruick"]
 cast_count = 18
 +++

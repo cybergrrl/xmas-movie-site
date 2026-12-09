@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.04
+rating_count = 1529
 cast = ["Harry Carey", "C. Aubrey Smith", "Charles Winninger", "Alex Melesh", "Maria Ouspenskaya", "Helen Vinson", "Rod La Rocque", "Richard Carlson", "Jean Parker", "J. Anthony Hughes"]
 cast_count = 21
 +++

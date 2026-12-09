@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 652
 cast = ["Elizabeth Mitchell", "Cameron Mathison", "Zoe Fish", "Jenny Pudavick", "Ellliott Ledlow", "Adam Hurtig", "Rachael McLaren", "Sheila McCarthy", "Gabrielle Rose", "Kate Trotter"]
 cast_count = 25
 +++

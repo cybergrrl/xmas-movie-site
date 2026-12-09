@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.25
+rating_count = 297
 cast = ["Kyla Pratt", "Tommy Davidson", "Paula Jai Parker", "Jo Marie Payton", "Cedric the Entertainer", "Karen Malina White", "Soleil Moon Frye", "Alisa Reyes", "Carlos Mencia", "Alvaro Guttierez"]
 cast_count = 23
 +++

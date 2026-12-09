@@ -19,6 +19,7 @@ countries = ["United States", "China"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.71
+rating_count = 109663
 cast = ["Mila Kunis", "Kristen Bell", "Kathryn Hahn", "Christine Baranski", "Susan Sarandon", "Cheryl Hines", "Jay Hernandez", "Justin Hartley", "Peter Gallagher", "Oona Laurence"]
 cast_count = 41
 +++

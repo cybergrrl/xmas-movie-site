@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 23971
 cast = ["Lewis Black", "Wilmer Valderrama", "Tyler James Williams", "Dyllan Christopher", "Brett Kelly", "Gia Mantegna", "Quinn Shephard", "Paget Brewster", "Rob Corddry", "Dominique Saldaña"]
 cast_count = 57
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.75
+rating_count = 1769
 cast = ["Carlos Bernard", "Mathew St. Patrick", "Courtney Ford", "Rockmond Dunbar", "Tom Kiesche", "Joel McCrary", "Jeffrey Licon", "Samantha Streets", "Bryan Krasner", "Bonita Friedericy"]
 cast_count = 15
 +++

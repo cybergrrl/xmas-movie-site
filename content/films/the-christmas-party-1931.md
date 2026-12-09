@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.24
+rating_count = 273
 cast = ["Jackie Cooper", "Norma Shearer", "Reginald Denny", "Clark Gable", "Charlotte Greenwood", "Cliff Edwards", "Ramon Novarro", "Marion Davies", "Anita Page", "Jerry Madden"]
 cast_count = 23
 +++

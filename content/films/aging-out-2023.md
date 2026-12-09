@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 673
 cast = ["Breanne Williamson", "June Laporte", "Carolyn Yonge", "Kaila Hildebrandt", "Iris Rhian", "Emma Newton", "Rae Takei", "Dawn Williamson", "Rae Lynn Carson", "Adrien Lewis"]
 cast_count = 22
 +++

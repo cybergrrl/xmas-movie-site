@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 3.74
+rating_count = 86063
 cast = ["Robert Redford", "Faye Dunaway", "Cliff Robertson", "Max von Sydow", "John Houseman", "Addison Powell", "Walter McGinn", "Tina Chen", "John Randolph Jones", "Michael Kane"]
 cast_count = 50
 +++

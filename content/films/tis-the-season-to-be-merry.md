@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 1287
 cast = ["Rachael Leigh Cook", "Travis Van Winkle", "Karen Malina White", "Amy Groening", "Paul Essiembre", "Lois Brothers", "John B. Lowe", "Adam Hurtig", "Jacob Blair", "Hazel Venzon"]
 cast_count = 23
 +++

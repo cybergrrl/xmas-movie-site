@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Chinese"]
 average_rating = 3.87
+rating_count = 77157
 cast = ["John Wilson", "Michael Imperioli", "Jack Macco", "Nathan Fielder", "Timothée Chalamet", "Josh Safdie", "Ronald Bronstein", "Tom Ford", "Kim Kardashian", "Jacob Elordi"]
 cast_count = 17
 +++

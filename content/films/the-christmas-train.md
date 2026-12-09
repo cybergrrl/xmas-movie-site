@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.61
+rating_count = 2119
 cast = ["Dermot Mulroney", "Kimberly Williams-Paisley", "Danny Glover", "Joan Cusack", "Holly Dignard", "Kirsten Zien", "Anthony Konechny", "Karen Holness", "Jill Teed", "Terence Kelly"]
 cast_count = 33
 +++

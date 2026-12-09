@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 1415
 cast = ["Lyndsy Fonseca", "Daniel Lissing", "Teneisha Collins", "Lauren Spencer-Smith", "Victor Andres Trelles Turgeon", "Marcel Jeannin", "Alyssa Angelucci-Wall", "Aviva Armour-Ostroff", "Jennifer Baker", "Victoria Barkoff"]
 cast_count = 24
 +++

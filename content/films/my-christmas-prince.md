@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 470
 cast = ["Alexis Knapp", "Callum Alexander", "Pamela Sue Martin", "Charles Shaughnessy", "Jane Carr", "Catriona Toop", "Marina Sirtis", "Aimee-Lynn Chadwick", "Parker Stevenson", "Tyler Clark"]
 cast_count = 11
 +++

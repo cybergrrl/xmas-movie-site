@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 808
 cast = ["Taylor Frey", "Rick Cosnett", "Samer Salem", "Daniel Garcia", "Kyle Richards", "Camila Banus", "Nick Adams", "Ashley Fink", "Kyle Dean Massey", "Blake Cooper Griffin"]
 cast_count = 10
 +++

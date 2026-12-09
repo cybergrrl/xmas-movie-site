@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 2875
 cast = ["Jennifer O'Neill", "Chuck Norris", "Clu Gulager", "Ron O'Neal", "Bill Wallace", "Eric Laneuville", "James Whitmore Jr.", "Clint Ritchie", "Pepe Serna", "Raymond Vitte"]
 cast_count = 35
 +++

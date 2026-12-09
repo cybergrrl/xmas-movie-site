@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French", "Portuguese"]
 average_rating = 3.03
+rating_count = 21948
 cast = ["Alain Chabat", "Golshifteh Farahani", "Audrey Tautou", "Pio Marmaï", "Bruno Sanches", "David Marsais", "Grégoire Ludig", "Johann Dionnet", "Louise Chabat", "Eléna Plonka"]
 cast_count = 30
 +++

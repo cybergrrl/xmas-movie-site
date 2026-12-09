@@ -83,6 +83,9 @@
               {% endif %}
             {% endfor %}
           </div>
+          {% if page.extra.rating_count %}
+          <span class="film-rating__count">from {{ page.extra.rating_count | num_format }} ratings</span>
+          {% endif %}
         </div>
         {% endif %}
       </div>
@@ -269,6 +272,11 @@
 
 .film-rating .star {
   font-size: 1.75rem;
+}
+
+.film-rating__count {
+  font-size: 0.85rem;
+  color: var(--text-dark);
 }
 
 .film-info {

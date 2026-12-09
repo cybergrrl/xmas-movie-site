@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.24
+rating_count = 628
 cast = ["Jason Watkins", "MyAnna Buring", "Krister Henriksson", "Max Bremer", "Allan Corduner", "Jamal Ajala"]
 cast_count = 6
 +++

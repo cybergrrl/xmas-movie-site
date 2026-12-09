@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 297
 cast = ["Lindura", "Brendan Morgan", "Omi Fitzpatrick-Gonzales", "Elana Dunkelman", "Sarah Hillier", "Duane Keogh", "Eze Leno"]
 cast_count = 7
 +++

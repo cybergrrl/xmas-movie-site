@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 293
 cast = ["Ashley Williams", "Lucas Bryant", "Brady Droulis", "Fred Henderson", "Carey Feehan", "Darlene Tait", "Francesca Bianchi", "Aiyanna Miorin", "Victoria Souter", "Matt Montgomery"]
 cast_count = 11
 +++

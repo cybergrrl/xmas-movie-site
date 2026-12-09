@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 2.87
+rating_count = 687
 cast = ["Ashley Williams", "Corey Sevier", "Genelle Williams", "Laura Miyata", "Jefferson Brown", "Art Hindle", "Bill Lake", "Alix Sideris", "Ron Lea", "Precious Chong"]
 cast_count = 28
 +++

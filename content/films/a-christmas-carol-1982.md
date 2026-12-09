@@ -19,6 +19,7 @@ countries = ["Australia"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.14
+rating_count = 310
 cast = ["Ron Haddrick", "Robin Stewart", "Barbara Frawley", "Sean Hinton", "Phillip Hinton", "Liz Horne", "Derani Scarr", "Bill Conn", "Anne Haddy"]
 cast_count = 9
 +++

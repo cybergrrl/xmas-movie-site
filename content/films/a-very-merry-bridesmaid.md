@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 1581
 cast = ["Emily Osment", "Casey Deidrick", "Patch May", "Frances Leigh", "Iris Quinn", "Mike Dopud", "Parmiss Sehat", "Libby Osler", "Tanja Dixon-Warren", "Lachlan Quarmby"]
 cast_count = 17
 +++

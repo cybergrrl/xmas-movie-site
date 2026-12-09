@@ -18,6 +18,7 @@ runtime = 100
 countries = ["United States"]
 original_language = "English"
 average_rating = 3.04
+rating_count = 271
 cast = ["Amy Crowdis", "Robin Lord Taylor", "Josh Caras", "Geneva Carr"]
 cast_count = 4
 +++

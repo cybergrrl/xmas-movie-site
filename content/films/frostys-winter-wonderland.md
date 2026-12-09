@@ -19,6 +19,7 @@ countries = ["United States", "Japan"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 4704
 cast = ["Andy Griffith", "Jackie Vernon", "Paul Frees", "Shelley Winters", "Dennis Day", "Shelly Hines", "Eric Stern", "Manfreed Olea", "Barbara Jo Ewing"]
 cast_count = 9
 +++

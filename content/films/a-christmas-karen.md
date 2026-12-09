@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.37
+rating_count = 5290
 cast = ["Michele Simms", "Meghan Colleen Moroney", "Rolin Alexis", "Leyla Lawrence", "Lee Karlinsky", "Braxton Rodammer", "Amina Massai", "Julianna Layne", "Jamal Stewart", "Jaden Luo"]
 cast_count = 27
 +++

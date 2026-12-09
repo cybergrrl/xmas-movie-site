@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.81
+rating_count = 2235
 cast = ["Sarah Alexandra Marks", "Marcus Massey", "Judy Tcherniak", "Sarah T. Cohen", "Kelly Rian Sanson", "Ella Starbuck", "Lauren Staerck", "May Kelly", "Nikolai Leon", "Richard Harfst"]
 cast_count = 23
 +++

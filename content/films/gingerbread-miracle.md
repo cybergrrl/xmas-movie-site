@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 700
 cast = ["Merritt Patterson", "Jon-Michael Ecker", "Jorge Montesi", "Elyse Maloway", "Sunita Prasad", "Lini Evans", "Sean Martin Savoy", "Patch May", "Preston Vanderslice", "Robert Wisden"]
 cast_count = 17
 +++

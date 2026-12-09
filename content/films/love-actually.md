@@ -19,6 +19,7 @@ countries = ["France", "United Kingdom"]
 original_language = "English"
 spoken_languages = ["English", "French", "Portuguese"]
 average_rating = 3.52
+rating_count = 1350633
 cast = ["Hugh Grant", "Alan Rickman", "Emma Thompson", "Liam Neeson", "Martine McCutcheon", "Colin Firth", "Bill Nighy", "Laura Linney", "Lúcia Moniz", "Andrew Lincoln"]
 cast_count = 124
 +++

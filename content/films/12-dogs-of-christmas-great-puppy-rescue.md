@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Russian"]
 average_rating = 2.94
+rating_count = 237
 cast = ["Sean Patrick Flanery", "D. B. Sweeney", "Danielle Chuchran", "Alli Simpson", "Alisha Mullally", "Angella Joy", "Skyler Holman", "Carlos A. Cabarcas", "Cathy Worthington", "Darren Ewing"]
 cast_count = 11
 +++

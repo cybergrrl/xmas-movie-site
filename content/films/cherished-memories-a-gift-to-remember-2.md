@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 329
 cast = ["Ali Liebert", "Peter Porte", "Tina Lifford", "Brandi Alexander", "Benjamin Wilkinson", "Keisha Hanes", "Sheila Tyson", "Dominic Mariche", "Ramon Terrell", "Abby Ross"]
 cast_count = 11
 +++

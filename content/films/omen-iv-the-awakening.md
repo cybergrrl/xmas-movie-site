@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2
+rating_count = 9606
 cast = ["Faye Grant", "Michael Woods", "Michael Lerner", "Madison Mason", "Ann Hearn", "Jim Byrnes", "Don S. Davis", "Asia Vieira", "Megan Leitch", "Joy Coghill"]
 cast_count = 40
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["French", "English", "Spanish"]
 average_rating = 2.08
+rating_count = 25558
 cast = ["Laura Marano", "Gregg Sulkin", "Isabella Gómez", "Johannah Newmarch", "Lillian Doucet-Roche", "Chanelle Peloso", "Barclay Hope", "Garfield Wilson", "Taz Van Rassel", "Maddie Phillips"]
 cast_count = 34
 +++

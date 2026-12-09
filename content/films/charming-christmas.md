@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 433
 cast = ["Julie Benz", "David Sutcliffe", "Bruce Gray", "Catherine McNally", "Vanessa Matsui", "Ashley Leggat", "Paul Hopkins", "Jake Epstein", "Daniel DeSanto", "Aidan Wojtak-Hissong"]
 cast_count = 17
 +++

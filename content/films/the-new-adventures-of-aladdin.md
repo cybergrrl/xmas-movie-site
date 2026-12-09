@@ -19,6 +19,7 @@ countries = ["Belgium", "France"]
 original_language = "French"
 spoken_languages = ["French", "Italian"]
 average_rating = 2.13
+rating_count = 25595
 cast = ["Kev Adams", "Éric Judor", "Jean-Paul Rouve", "Vanessa Guide", "Michel Blanc", "William Lebghil", "Audrey Lamy", "Arthur Benzaquen", "Ramzy Bedia", "Nader Boussandel"]
 cast_count = 15
 +++

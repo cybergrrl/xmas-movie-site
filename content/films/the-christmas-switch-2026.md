@@ -19,6 +19,7 @@ countries = ["Sweden"]
 original_language = "Swedish"
 spoken_languages = ["Swedish"]
 average_rating = 2.28
+rating_count = 21164
 cast = ["Felice Jankell", "Happy Jankell", "Christian Fandango Sundgren", "Celie Sparre", "Anastasios Soulis", "Maria Kulle", "Dag Malmberg", "Bengt Braskered", "Lisa Hu Yu", "Bahar Pars"]
 cast_count = 17
 +++

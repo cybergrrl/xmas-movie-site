@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.45
+rating_count = 15352
 cast = ["Dave Foley", "Sarah Chalke", "Derek Richardson", "Mason Cotton", "David DeLuise", "Peter Jacobson", "Lino DiSalvo", "William Morgan Sheppard", "Nathan Greno", "Hayes MacArthur"]
 cast_count = 14
 +++

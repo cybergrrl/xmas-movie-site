@@ -19,6 +19,7 @@ countries = ["Sweden"]
 original_language = "Swedish"
 spoken_languages = ["Swedish"]
 average_rating = 3.46
+rating_count = 5164
 cast = ["Peter Haber", "Katarina Ewerlöf", "Alexandra Dahlström", "Dan Ekborg", "Jessica Zandén", "Leif Andrée", "Nina Gunke", "Carl Kjellgren", "Kajsa Ernst", "Anders Ekborg"]
 cast_count = 26
 +++

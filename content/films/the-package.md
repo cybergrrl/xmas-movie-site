@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.18
+rating_count = 9998
 cast = ["Gene Hackman", "Joanna Cassidy", "Tommy Lee Jones", "John Heard", "Dennis Franz", "Pam Grier", "Ron Dean", "Nathan Davis", "Chelcie Ross", "Joe Greco"]
 cast_count = 83
 +++

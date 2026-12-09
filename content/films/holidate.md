@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 331022
 cast = ["Emma Roberts", "Luke Bracey", "Kristin Chenoweth", "Frances Fisher", "Andrew Bachelor", "Manish Dayal", "Jessica Capshaw", "Alex Moffat", "Cynthy Wu", "Jake Manley"]
 cast_count = 37
 +++

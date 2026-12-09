@@ -18,6 +18,7 @@ runtime = 66
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 3.23
+rating_count = 217
 cast = ["Paris Peterson", "Danielle Keaton", "Jacob Nichols", "Leah Thistle", "Dale Thistle"]
 cast_count = 5
 +++

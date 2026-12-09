@@ -18,6 +18,7 @@ runtime = 30
 countries = ["United States"]
 original_language = "English"
 average_rating = 2.66
+rating_count = 837
 cast = ["Richard Steven Horvitz", "Louise E. Marino Sr.", "David Yost", "Jason David Frank", "Amy Jo Johnson", "Steve Cardenas", "Karan Ashley", "Johnny Yong Bosch", "Robert L. Manahan", "Romy J. Sharf"]
 cast_count = 10
 +++

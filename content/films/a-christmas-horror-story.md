@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 16617
 cast = ["William Shatner", "George Buza", "Rob Archer", "Zoé De Grand Maison", "Alex Ozerov-Meyer", "Shannon Kook", "Amy Forsyth", "Jeff Clarke", "Michelle Nolden", "Oluniké Adeliyi"]
 cast_count = 29
 +++

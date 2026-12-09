@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.19
+rating_count = 387
 cast = ["Shiri Appleby", "Hannah Marks", "Debby Ryan", "Elizabeth Mitchell", "Judd Nelson", "Will Kemp", "Michael-James Olsen", "Courtney Henggeler", "Deniz Akdeniz", "A. J. Langer"]
 cast_count = 10
 +++

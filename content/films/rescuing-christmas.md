@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.07
+rating_count = 821
 cast = ["Rachael Leigh Cook", "Sam Page", "Bailey Stender", "Patrick Thomas O'Brien", "T. Mychael Rambo", "Kathryn Fumie", "Rod Kasai", "Mika Flanagan", "Melinda Kordich", "Chase Marcotte"]
 cast_count = 23
 +++

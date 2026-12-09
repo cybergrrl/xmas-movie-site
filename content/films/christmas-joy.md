@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 953
 cast = ["Danielle Panabaker", "Matt Long", "Lucia Walters", "Taylor Hastings", "Beverley Elliott", "Shannon Chan-Kent", "Gabrielle Rose", "Susan Hogan", "Fred Henderson", "Chris Shields"]
 cast_count = 18
 +++

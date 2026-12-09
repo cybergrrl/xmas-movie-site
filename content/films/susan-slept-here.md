@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 1900
 cast = ["Dick Powell", "Debbie Reynolds", "Anne Francis", "Glenda Farrell", "Alvy Moore", "Horace McMahon", "Herb Vigran", "Les Tremayne", "Mara Lane", "Rita Johnson"]
 cast_count = 20
 +++

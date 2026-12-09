@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 421
 cast = ["Lori Loughlin", "Victor Webster", "Gwynyth Walsh", "Matt Hamilton", "Kate Isaac", "Adrian Petriw", "Sunita Prasad", "London Robertson", "Samuel Braun", "Isabella Giannulli"]
 cast_count = 18
 +++

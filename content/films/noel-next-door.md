@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 968
 cast = ["Natalie Hall", "Corey Sevier", "Sean Jones", "Callum Shoniker", "Joanna Douglas", "Adrian Falconer", "Isaiah Kolundzic", "Shelby Brooks", "Hannah Gordon", "Evert Houston"]
 cast_count = 16
 +++

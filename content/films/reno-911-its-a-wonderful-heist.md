@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 1390
 cast = ["Thomas Lennon", "Kerri Kenney", "Joe Lo Truglio", "Ian Roberts", "Cedric Yarbrough", "Mary Birdsong", "Wendi McLendon-Covey", "Niecy Nash-Betts", "Carlos Alazraqui", "Toby Huss"]
 cast_count = 31
 +++

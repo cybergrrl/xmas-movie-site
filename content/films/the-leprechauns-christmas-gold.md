@@ -19,6 +19,7 @@ countries = ["United States", "Japan"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 1736
 cast = ["Art Carney", "Peggy Cass", "Bob McFadden", "Ken Jennings", "Gerry Matthews", "Christine Mitchell", "Glynis Bieg", "Frankie Moronski", "Aidan Nicolle"]
 cast_count = 9
 +++

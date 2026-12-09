@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.77
+rating_count = 104015
 cast = ["Kurt Russell", "Patricia Clarkson", "Noah Emmerich", "Sean McCann", "Kenneth Welsh", "Eddie Cahill", "Patrick O'Brien Demsey", "Michael Mantenuto", "Nathan West", "Kenneth Mitchell"]
 cast_count = 74
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 439
 cast = ["Alison Sweeney", "Lucas Bryant", "Kiefer O'Reilly", "Britt Irvin", "Michele Scarabelli", "Michael Kopsa", "Caitlin Stryker", "Sebastian Stewart", "Ronald Patrick Thompson", "Michelle Brezinski"]
 cast_count = 13
 +++

@@ -18,6 +18,7 @@ runtime = 92
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.48
+rating_count = 267
 cast = ["Courtney Mathews", "Aaron Noble", "Robert Laenen", "Sheena Monnin", "Daniel Knudsen", "Napoleon", "Tim Kaiser", "Drew Jacobs", "Tenley", "Justin Mane"]
 cast_count = 52
 +++

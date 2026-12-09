@@ -19,6 +19,7 @@ countries = ["Finland", "Sweden"]
 original_language = "Finnish"
 spoken_languages = ["Finnish"]
 average_rating = 3.38
+rating_count = 2522
 cast = ["Ria Kataja", "Elina Knihtilä", "Leena Uotila", "Tom Wentzel", "Jarkko Pajunen", "Sakari Topi", "Elli Paajanen", "Toomas Talikka", "Matti Onnismaa", "Misa Lommi"]
 cast_count = 27
 +++

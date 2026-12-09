@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 3.26
+rating_count = 297
 cast = ["Daria Nicolodi", "Marc Porel", "Fausto Di Bella", "Adriana Innocenti", "Diana De Curtis", "Francesco Di Frederico", "Mario Maranzana", "Fabrizio Bava", "Massimo Pittarello", "Franca Scagnetti"]
 cast_count = 10
 +++

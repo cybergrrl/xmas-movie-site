@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 484
 cast = ["Holly Andrew", "Shannon Moyer", "Hope Bikle", "Reeve Blazi", "Damian Maffei"]
 cast_count = 5
 +++

@@ -18,6 +18,7 @@ runtime = 82
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 399
 cast = ["Donna Dixon", "Joe Alaskey", "Jeff Kober", "Fran Ryan", "William Morgan Sheppard", "Barbara Howard", "Leigh McCloskey", "Elizabeth Arlen", "Charles Frank", "Andy Wood"]
 cast_count = 31
 +++

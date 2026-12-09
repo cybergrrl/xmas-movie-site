@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 474
 cast = ["Tori Anderson", "Mykee Selkin", "Habree Larratt", "Declan Cassidy", "Tim Progosh", "Bradley Hamilton", "Lisa Langlois", "Nick Allan", "Al Connors", "Michelle Shaughnessy"]
 cast_count = 11
 +++

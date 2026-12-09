@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 566
 cast = ["Jessy Schram", "Wes Brown", "Kix Brooks", "Kimberly Williams-Paisley", "Wynonna Judd", "Sarah Borne", "Sara Evans", "Al Mitchell", "Amanda Baker", "Jon Briddell"]
 cast_count = 23
 +++

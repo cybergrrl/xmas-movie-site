@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.97
+rating_count = 398
 cast = ["Jamie Gray Hyder", "Ektor Rivera", "Laura Rosguer", "Robert Loftus", "Ian Lowe", "Rachel deBenedet", "Shadia Fairuz", "Frank Rodriguez", "Jaelin Taylor", "Silken Kelly"]
 cast_count = 14
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.97
+rating_count = 438
 cast = ["Laura Vandervoort", "Niall Matter", "Harry Lennix", "Liza Huget", "Adil Zaidi", "Michele Scarabelli", "Jim Ewens", "Ava Julien", "Corey Woods", "Julian LeBlanc"]
 cast_count = 13
 +++

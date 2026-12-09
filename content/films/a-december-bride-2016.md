@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.76
+rating_count = 1551
 cast = ["Daniel Lissing", "Jessica Lowndes", "April Telek", "Karen Kruper", "Pauline Egan", "Casey Manderson", "Keith MacKechnie", "Jay Hindle", "Brendon Zub", "Casey Manderson"]
 cast_count = 16
 +++

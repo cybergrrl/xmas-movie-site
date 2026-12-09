@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.57
+rating_count = 2024
 cast = ["Arielle Kebbel", "Sage Brocklebank", "Peter Benson", "Jordana Largy", "Chelsey Reist", "Andrew W. Walker", "Kimberley Sustad", "Julian Bailey", "Eric Keenleyside"]
 cast_count = 9
 +++

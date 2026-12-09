@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.33
+rating_count = 42634
 cast = ["Eddie Murphy", "Tracee Ellis Ross", "Jillian Bell", "Genneya Walton", "Thaddeus J. Mixson", "Madison Thomas", "Nick Offerman", "Chris Redd", "Robin Thede", "David Alan Grier"]
 cast_count = 76
 +++

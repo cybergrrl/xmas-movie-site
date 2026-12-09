@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 3.03
+rating_count = 2587
 cast = ["Bethany Joy Lenz", "Andrew W. Walker", "John B. Lowe", "Belinda Montgomery", "Jackson Blake", "Jefferson Brown", "Yollanda Chimbarami", "Stephanie Moroz", "Aaron Radwanski", "Tasha Smith"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 405
 cast = ["Kellie Martin", "Colin Ferguson", "Art Hindle", "Ava Preston", "Rob Stewart", "Victoria Snow", "Kayla Hutton", "Darryl Hinds", "Scott Barker", "Dan MacKay"]
 cast_count = 11
 +++

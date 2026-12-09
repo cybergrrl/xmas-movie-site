@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.5
+rating_count = 55347
 cast = ["Peter Mayhew", "Mark Hamill", "Carrie Fisher", "Harrison Ford", "Anthony Daniels", "James Earl Jones", "Bea Arthur", "Art Carney", "Paul Kantner", "Diahann Carroll"]
 cast_count = 28
 +++

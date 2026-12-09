@@ -19,6 +19,7 @@ countries = ["United States", "Japan"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.24
+rating_count = 4243
 cast = ["Joel Grey", "George Gobel", "Tammy Grimes", "John McGiver", "Patricia Bright", "Scott Firestone", "Christine Winter", "Allen Swift", "Bob McFadden"]
 cast_count = 9
 +++

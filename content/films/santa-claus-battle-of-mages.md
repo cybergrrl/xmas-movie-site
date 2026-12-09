@@ -19,6 +19,7 @@ countries = ["Russia"]
 original_language = "Russian"
 spoken_languages = ["Russian"]
 average_rating = 2.72
+rating_count = 545
 cast = ["Fyodor Bondarchuk", "Taisiya Vilkova", "Egor Beroev", "Kseniya Alfyorova", "Nikita Volkov", "Sergey Badyuk", "Irina Antonenko", "Marta Kessler", "Vladimir Gostyukhin", "Aleksei Kravchenko"]
 cast_count = 12
 +++

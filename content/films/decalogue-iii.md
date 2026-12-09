@@ -19,6 +19,7 @@ countries = ["Germany", "Poland"]
 original_language = "Polish"
 spoken_languages = ["Polish"]
 average_rating = 3.75
+rating_count = 25312
 cast = ["Daniel Olbrychski", "Maria Pakulnis", "Joanna Szczepkowska", "Artur Barciś", "Krystyna Drochocka", "Krzysztof Kumor", "Dorota Stalińska", "Zygmunt Fok", "Jerzy Zygmunt Nowak", "Jacek Kałucki"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.39
+rating_count = 1663
 cast = ["Brooke D'Orsay", "Daniel Lissing", "Jamie Spilchuk", "Chris Renaud", "Mary-Margaret Humes", "Carolina Bartczak", "Marty Moreau", "David Keeley", "Lori Hallier"]
 cast_count = 9
 +++

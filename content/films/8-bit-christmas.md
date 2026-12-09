@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.06
+rating_count = 38791
 cast = ["Winslow Fegley", "Neil Patrick Harris", "Steve Zahn", "June Diane Raphael", "Bellaluna Resnick", "Sophia Reid-Gantzert", "Che Tafari", "Santino Barnard", "Max Malas", "Brielle Rankins"]
 cast_count = 48
 +++

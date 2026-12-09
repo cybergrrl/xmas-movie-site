@@ -18,6 +18,7 @@ countries = ["Poland"]
 original_language = "Polish"
 spoken_languages = ["Polish"]
 average_rating = 3.09
+rating_count = 2322
 cast = ["Tomasz Karolak", "Piotr Adamczyk", "Agnieszka Dygant", "Izabela Kuna", "Magdalena Różczka", "Borys Szyc", "Wojciech Malajkat", "Magdalena Boczarska", "Vanessa Aleksander", "Danuta Stenka"]
 cast_count = 24
 +++

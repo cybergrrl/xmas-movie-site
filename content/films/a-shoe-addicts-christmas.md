@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.53
+rating_count = 2062
 cast = ["Candace Cameron Bure", "Luke Macfarlane", "Jean Smart", "Tenika Davis", "Vanessa Matsui", "Kristian Bruun", "Dan Willmott", "Maria Ricossa", "Adam Hurtig", "Jan Skene"]
 cast_count = 13
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.72
+rating_count = 102373
 cast = ["Sarah Polley", "Timothy Olyphant", "Katie Holmes", "Desmond Askew", "Jay Mohr", "Scott Wolf", "Taye Diggs", "William Fichtner", "Nathan Bexton", "Breckin Meyer"]
 cast_count = 41
 +++

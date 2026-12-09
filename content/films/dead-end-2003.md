@@ -19,6 +19,7 @@ countries = ["France", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.11
+rating_count = 36820
 cast = ["Ray Wise", "Alexandra Holden", "Lin Shaye", "Mick Cain", "William Rosenfeld", "Amber Smith", "Karen S. Gregan", "Sharon Madden", "Steve Valentine", "Jimmie F. Skaggs"]
 cast_count = 11
 +++

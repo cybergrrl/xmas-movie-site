@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.61
+rating_count = 52305
 cast = ["Mickey Rooney", "Fred Astaire", "Keenan Wynn", "Paul Frees", "Joan Gardner", "Robie Lester"]
 cast_count = 6
 +++

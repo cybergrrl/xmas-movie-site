@@ -19,6 +19,7 @@ countries = ["United Kingdom", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.25
+rating_count = 238
 cast = ["Juliet Stevenson", "Sydney White", "Pax Baldwin", "Patrick Stewart", "Kenneth Welsh", "Tiffany Amber Knight", "Leah Renee", "Pascale Audrey", "Colleen Williams", "Brian Akins"]
 cast_count = 19
 +++

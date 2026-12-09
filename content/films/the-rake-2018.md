@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.34
+rating_count = 810
 cast = ["Rachel Melvin", "Shenae Grimes-Beech", "Izabella Miko", "Stephen Brodie", "Joe Mullen", "Joe Nuñez", "Joe Cipriano", "Joey Bicicchi", "Alexa Nasatir"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 799
 cast = ["Connie Sellecca", "Corbin Bernsen", "Cole Sprouse", "Dylan Sprouse", "Eric Jacobs", "Sonny Carl Davis", "Tony Larimer", "David Millbern", "Shaunna Thompson", "Joan Mullaney"]
 cast_count = 22
 +++

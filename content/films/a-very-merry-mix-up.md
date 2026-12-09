@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 1979
 cast = ["Alicia Witt", "Mark Wiebe", "Scott Gibson", "Susan Hogan", "Richard Fitzpatrick", "Lawrence Dane", "Mimi Kuzyk", "Judah Katz", "Justin Mader", "Russell Yuen"]
 cast_count = 13
 +++

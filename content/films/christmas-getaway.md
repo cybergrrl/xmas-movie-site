@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.94
+rating_count = 2388
 cast = ["Bridget Regan", "Travis Van Winkle", "Raven Stewart", "Teryl Rothery", "Sarah Smyth", "Dan Payne", "Alvin Sanders", "Kiefer O'Reilly", "Keith MacKechnie", "Lynne McNamara"]
 cast_count = 10
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.14
+rating_count = 1050
 cast = ["Ann Harding", "Mary Astor", "Edward Everett Horton", "Robert Ames", "Hedda Hopper", "Hallam Cooley", "William Holden", "Creighton Hale", "Mabel Forrest", "Elizabeth Forrester"]
 cast_count = 18
 +++

@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 963
 cast = ["Rachel Boston", "Brendan Penny", "Lucia Walters", "Aadila Dosani", "Jecca Beauchamp", "Carmel Amit", "Iris Quinn", "Donna Benedicto", "Jerry Wasserman", "Marlie Collins"]
 cast_count = 21
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.38
+rating_count = 191736
 cast = ["Lindsay Lohan", "Ian Harding", "Kristin Chenoweth", "Jon Rudnitsky", "Katie Baker", "Jake Brennan", "Dan Bucatinsky", "Tim Meadows", "Judy Reyes", "Ash Santos"]
 cast_count = 36
 +++

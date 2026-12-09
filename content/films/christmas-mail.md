@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.14
+rating_count = 3722
 cast = ["Ashley Scott", "A.J. Buckley", "Lochlyn Munro", "Rolonda Watts", "Vanessa Evigan", "Piper Mackenzie Harris", "Ron Roggé", "Lisa Long", "Nick Roberts", "Danielle Kennedy"]
 cast_count = 14
 +++

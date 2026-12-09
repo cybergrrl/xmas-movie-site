@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["Italian", "English"]
 average_rating = 3.21
+rating_count = 726
 cast = ["Bob Dermer", "Luba Goy", "Dan Hennessey", "Jim Henshaw", "Allyson Lupovich", "John Stocker", "Michael Beattie", "Don Francks", "Melleny Melody", "Susan Roman"]
 cast_count = 11
 +++

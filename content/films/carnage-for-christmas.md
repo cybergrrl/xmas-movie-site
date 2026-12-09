@@ -19,6 +19,7 @@ countries = ["Australia"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 3296
 cast = ["Jeremy Moineau", "Dominique Booth", "Zarif", "Tumelo Nthupi", "Cassie Hamilton", "Joe Romeo", "Olivia Deeble", "Brendan Cooney", "Yassica Switakowski", "Alyssa Peters"]
 cast_count = 33
 +++

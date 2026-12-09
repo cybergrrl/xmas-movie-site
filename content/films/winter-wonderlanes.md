@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 644
 cast = ["Franco Lo Presti", "Ashley Newbrough", "Nicole Amber Farrugia", "Susan Hamann", "Gabriel Mattka", "Mary Long", "Savannah Meslin", "Michael Gordin Shore", "Carlisle J. Williams", "Tim Progosh"]
 cast_count = 14
 +++

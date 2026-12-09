@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.59
+rating_count = 46034
 cast = ["Diane Keaton", "John Goodman", "Ed Helms", "Amanda Seyfried", "Alan Arkin", "Steve Martin", "Olivia Wilde", "Marisa Tomei", "Jake Lacy", "June Squibb"]
 cast_count = 35
 +++

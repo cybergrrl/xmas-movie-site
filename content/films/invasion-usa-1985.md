@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Russian", "Spanish"]
 average_rating = 2.87
+rating_count = 15482
 cast = ["Chuck Norris", "Richard Lynch", "Melissa Prophet", "Alexander Zale", "Alex Colon", "Eddie Jones", "Jon DeVries", "James O'Sullivan", "Billy Drago", "Jaime Sánchez"]
 cast_count = 74
 +++

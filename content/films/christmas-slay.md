@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.51
+rating_count = 278
 cast = ["Jessica Ann Brownlie", "Frank Jakeman", "Dani Thompson", "Lydia Kay", "Laura Wilson", "Charley McDougall", "Stuart Lawson", "Kerrie Bridger", "Matt Collins", "India Rand"]
 cast_count = 21
 +++

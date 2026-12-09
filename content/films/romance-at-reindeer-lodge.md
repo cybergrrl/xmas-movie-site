@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 498
 cast = ["Nicky Whelan", "Josh Kelly", "Lindsay Hartley", "Beth Broderick", "Robert Pine", "Nichole Galicia", "James McCaffrey", "Joanne Baron", "Michael Cognata", "Josiah Harvey"]
 cast_count = 10
 +++

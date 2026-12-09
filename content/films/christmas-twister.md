@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.68
+rating_count = 2225
 cast = ["Casper Van Dien", "Victoria Pratt", "Richard Burgi", "Madelyn Deutch", "Steven Williams", "Christina DeRosa", "Haley Lu Richardson", "Dmitri Schuyler-Linch", "Julian Curtis", "Kristen Kerr"]
 cast_count = 33
 +++

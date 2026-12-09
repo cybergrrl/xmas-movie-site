@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 281
 cast = ["Christina Milian", "Mark Taylor", "Brandi Alexander", "Lisa Chandler", "Garry Chalk", "Rhonda Dent", "Jaime M. Callica", "Mat Lo"]
 cast_count = 8
 +++

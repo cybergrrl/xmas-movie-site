@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 801
 cast = ["Ashley Greene", "Brendan Penny", "Britt Irvin", "Barclay Hope", "Françoise Yip", "Anne Marie DeLuise", "Chenier Hundal", "Megan Leitch", "Fred Keating", "Jennifer Koenig"]
 cast_count = 21
 +++

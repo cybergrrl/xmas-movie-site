@@ -18,6 +18,7 @@ runtime = 82
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 2.97
+rating_count = 421
 cast = ["Erin Cahill", "David Alpay", "Dakota Guppy", "Jenna Romanin", "Robyn Bradley", "Brendon Zub"]
 cast_count = 6
 +++

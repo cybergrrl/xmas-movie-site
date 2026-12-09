@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 2157
 cast = ["Bethany Joy Lenz", "Tyler Hynes", "Alison Wandzura", "Lynda Boyd", "Paul McGillion", "Elan Ross Gibson", "Jackie Joyner-Kersee", "Logan McInnes", "Jessica Garcie", "Morgana Wylie"]
 cast_count = 19
 +++

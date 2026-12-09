@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.06
+rating_count = 379
 cast = ["Mira Sorvino", "Will Sasso", "Andrew W. Walker", "Laura Vandervoort", "Aislyn Watson", "Geoff Gustafson", "Meg Roe", "Adam Greydon Reid", "Kristine Cofsky", "Karen Holness"]
 cast_count = 18
 +++

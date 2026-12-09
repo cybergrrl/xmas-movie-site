@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.06
+rating_count = 1170490
 cast = ["Daveigh Chase", "Chris Sanders", "Tia Carrere", "David Ogden Stiers", "Kevin McDonald", "Ving Rhames", "Zoe Caldwell", "Jason Scott Lee", "Kevin Michael Richardson", "Susan Hegarty"]
 cast_count = 50
 +++

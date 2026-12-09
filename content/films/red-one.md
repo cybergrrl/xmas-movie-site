@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.32
+rating_count = 417985
 cast = ["Dwayne Johnson", "Chris Evans", "Lucy Liu", "J.K. Simmons", "Bonnie Hunt", "Kristofer Hivju", "Kiernan Shipka", "Mary Elizabeth Ellis", "Wesley Kimmel", "Nick Kroll"]
 cast_count = 73
 +++

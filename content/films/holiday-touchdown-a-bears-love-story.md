@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 2401
 cast = ["Lyndsy Fonseca", "Robert Buckley", "Marsha Mason", "Barbara Alyn Woods", "Khary Payton", "Abraham Benrubi", "Brian Keys", "Tamsen Glaser", "Marssie Mencotti", "La Donna Tittle"]
 cast_count = 34
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.5
+rating_count = 221
 cast = ["Jennifer Runyon", "Julia Farrell", "Luc Bernier", "Jennii Caroline", "Breana Mitchell", "Pete Lipins", "Jeanne Kern", "Rich Kern", "Mike Crawford", "Jarad Allen"]
 cast_count = 20
 +++

@@ -18,6 +18,7 @@ runtime = 80
 countries = ["United States"]
 original_language = "English"
 average_rating = 2.45
+rating_count = 564
 cast = ["Sam Qualiana", "Michael O'Hear", "Jackey Hall", "C.J. Qualiana", "Kathy Murphy", "Andrew Elias", "Robert Bozek", "Jason John Beebe", "Sherri Lyn Litz", "Brenda Rickert"]
 cast_count = 11
 +++

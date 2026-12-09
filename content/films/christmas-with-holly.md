@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.25
+rating_count = 790
 cast = ["Sean Faris", "Eloise Mumford", "Lucy Gallina", "Dana Watkins", "Daniel Eric Gold", "Vanessa Matsui", "Fiona Forsythe", "Catherine Bérubé", "Cynthia Galant", "Gary Levert"]
 cast_count = 16
 +++

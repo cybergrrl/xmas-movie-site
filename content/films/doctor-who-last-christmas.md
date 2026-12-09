@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.54
+rating_count = 11886
 cast = ["Peter Capaldi", "Jenna Coleman", "Nick Frost", "Samuel Anderson", "Dan Starkey", "Nathan McMullen", "Faye Marsay", "Natalie Gumede", "Maureen Beattie", "Michael Troughton"]
 cast_count = 10
 +++

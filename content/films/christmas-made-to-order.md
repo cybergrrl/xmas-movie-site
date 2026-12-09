@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.21
+rating_count = 4294
 cast = ["Alexa PenaVega", "Jonathan Bennett", "Jo Marie Payton", "Jacob Young", "Chelsea Gilson", "Andrew Roach", "Nathan Nonhof", "Bailee Michelle Johnson", "April Matson", "Tamari Dunbar"]
 cast_count = 17
 +++

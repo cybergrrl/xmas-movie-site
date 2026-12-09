@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.73
+rating_count = 25135
 cast = ["Brandy Norwood", "Heather Graham", "Jason Biggs", "Matt Cedeño", "Wyatt Hunt", "Abby Villasmil", "Madison Skye Validum", "Nadia Sine", "Janet Lo", "Allan Groves"]
 cast_count = 17
 +++

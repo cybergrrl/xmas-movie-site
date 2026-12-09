@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 1026
 cast = ["Eloise Mumford", "Brett Dalton", "Jasmine Forsberg", "Andrew Durand", "Beth Fowler", "Didi Conn", "Bruce Campbell", "Peter Gallagher", "Jenna Stern", "Julia Blanchard"]
 cast_count = 12
 +++

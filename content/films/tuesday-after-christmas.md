@@ -19,6 +19,7 @@ countries = ["Romania"]
 original_language = "Romanian"
 spoken_languages = ["Romanian"]
 average_rating = 3.59
+rating_count = 2984
 cast = ["Mimi Brănescu", "Maria Popistașu", "Mirela Oprișor", "Dragoș Bucur", "Victor Rebengiuc", "Ioana Blaj", "Silvia Năstase", "Sasa Paul-Szel", "Adrian Văncică", "Dana Dembinski Medeleanu"]
 cast_count = 12
 +++

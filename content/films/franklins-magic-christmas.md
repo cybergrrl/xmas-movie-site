@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.41
+rating_count = 839
 cast = ["Noah Reid", "Chris Wiggins", "Richard Newman", "Elizabeth Saunders", "Bryn McAuley", "Donald Burda", "Joyce Gordon", "Eric Peterson", "Luca Perlman", "Kristen Bone"]
 cast_count = 12
 +++

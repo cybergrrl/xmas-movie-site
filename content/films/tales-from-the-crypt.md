@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.42
+rating_count = 22913
 cast = ["Joan Collins", "Peter Cushing", "Roy Dotrice", "Richard Greene", "Ian Hendry", "Patrick Magee", "Barbara Murray", "Nigel Patrick", "Robin Phillips", "Ralph Richardson"]
 cast_count = 52
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.68
+rating_count = 1424
 cast = ["Nikki DeLoach", "Warren Christie", "Lisa Durupt", "Sydney Scotia", "Princess Davis", "Gavin Langelo", "Brittany Clough", "Shanna Giannozio"]
 cast_count = 8
 +++

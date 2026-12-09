@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.23
+rating_count = 2577
 cast = ["Andrea Laing", "Michael Shenefelt", "Sharon Blackwood", "Asher Alexander", "Chase Steven Anderson", "Jesse Malinowski", "Adam Laborde", "Marili Kateri", "Tim Reis", "Joseph Burran"]
 cast_count = 124
 +++

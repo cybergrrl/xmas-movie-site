@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 327
 cast = ["Cindy Busby", "Diarmaid Murtagh", "Michael Paré", "Adam Levy", "Galyn Görg", "Meredith Thomas", "Jason Cook", "Juliana Sada", "Ellie Ricker", "Gina Hirazumi"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 202720
 cast = ["Bryan Cranston", "James Franco", "Zoey Deutch", "Megan Mullally", "Griffin Gluck", "Keegan-Michael Key", "Kaley Cuoco", "Cedric the Entertainer", "Zack Pearlman", "Jee Young Han"]
 cast_count = 57
 +++

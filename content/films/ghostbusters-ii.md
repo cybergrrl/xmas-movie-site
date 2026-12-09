@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.22
+rating_count = 277536
 cast = ["Bill Murray", "Dan Aykroyd", "Sigourney Weaver", "Harold Ramis", "Ernie Hudson", "Rick Moranis", "Annie Potts", "Peter MacNicol", "Harris Yulin", "David Margulies"]
 cast_count = 68
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.8
+rating_count = 15934
 cast = ["Barbara Stanwyck", "Fred MacMurray", "Beulah Bondi", "Elizabeth Patterson", "Willard Robertson", "Sterling Holloway", "Charles Waldron", "Paul Guilfoyle", "Charles Arnt", "John Wray"]
 cast_count = 55
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.59
+rating_count = 1188
 cast = ["Heather Hemmens", "Marco Grazzini", "Hilary Jardine", "Laura Mitchell", "Antonio Cayonne", "Eden Weiss"]
 cast_count = 6
 +++

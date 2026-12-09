@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.41
+rating_count = 6331
 cast = ["Kevin Kline", "Macaulay Culkin", "Marina Squerciati", "Alex Wiesendanger", "Zoe Zien", "Lauren D'Avella", "Peter Reznick", "Darci Kistler", "Damian Woetzel", "Bart Robinson Cook"]
 cast_count = 53
 +++

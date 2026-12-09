@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 3.45
+rating_count = 229
 cast = ["Marc Velasco", "Esteban Ribas", "Juan José Torres", "Jacint Espuny"]
 cast_count = 4
 +++

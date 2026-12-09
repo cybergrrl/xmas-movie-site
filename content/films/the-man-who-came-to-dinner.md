@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 3.56
+rating_count = 7529
 cast = ["Bette Davis", "Ann Sheridan", "Monty Woolley", "Richard Travis", "Jimmy Durante", "Billie Burke", "Reginald Gardiner", "Elisabeth Fraser", "Grant Mitchell", "George Barbier"]
 cast_count = 46
 +++

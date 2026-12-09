@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.08
+rating_count = 441
 cast = ["Patti Murin", "Brendan Penny", "Jennifer Robertson", "Cassidy Reichman", "Garfield Wilson", "Jude Wilson", "Alexander Jones", "Zoe Marie Welch", "Chris Carson", "Pendo Muema"]
 cast_count = 15
 +++

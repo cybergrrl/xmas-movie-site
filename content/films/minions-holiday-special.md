@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 2747
 cast = ["Pierre Coffin", "Carlos Alazraqui", "Brian T. Delaney", "Jessica DiCicco", "Elsie Fisher", "Dana Gaier Ellis", "Raymond S. Persi", "Dave Rosenbaum", "Nhev Scharrel", "Régis Schuller"]
 cast_count = 11
 +++

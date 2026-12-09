@@ -19,6 +19,7 @@ countries = ["Ireland", "Canada"]
 original_language = "English"
 spoken_languages = ["English", "Italian"]
 average_rating = 3.29
+rating_count = 22009
 cast = ["Dan Stevens", "Christopher Plummer", "Jonathan Pryce", "Justin Edwards", "Morfydd Clark", "Donald Sumpter", "Miles Jupp", "Simon Callow", "Miriam Margolyes", "Ian McNeice"]
 cast_count = 68
 +++

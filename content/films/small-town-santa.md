@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 241
 cast = ["Dean Cain", "Christine Lakin", "Sophie Bolen", "Mandalynn Carlson", "Joel Paul Reisig", "Linda Boston", "DJ Perry", "Derek Brandon", "Paul Hopper", "Meghan Duffy"]
 cast_count = 10
 +++

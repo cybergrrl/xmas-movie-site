@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.3
+rating_count = 1534006
 cast = ["Anthony Perkins", "Janet Leigh", "Vera Miles", "John Gavin", "Martin Balsam", "John McIntire", "Simon Oakland", "Frank Albertson", "Patricia Hitchcock", "Vaughn Taylor"]
 cast_count = 34
 +++

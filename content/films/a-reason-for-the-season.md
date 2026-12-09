@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 845
 cast = ["Taylor Cole", "Kevin McGarry", "Sarah-Jane Redmond", "Eric Keenleyside", "Rachel Hayward", "Peter Bryant", "Frances Flanagan", "Dolores Drake", "Mas Morimoto", "Taylor Reid"]
 cast_count = 18
 +++

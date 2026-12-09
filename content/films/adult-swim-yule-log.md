@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.24
+rating_count = 11399
 cast = ["Andrea Laing", "Justin Miles", "Hannah Alline", "Sean Hankinson", "Danielia Maximillian-Almeda", "Skye Passmore", "Charles Green", "Megan Hayes", "Tordy Clark", "Brendan Patrick Connor"]
 cast_count = 65
 +++

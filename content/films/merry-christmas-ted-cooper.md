@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.3
+rating_count = 1899
 cast = ["Robert Buckley", "Kimberley Sustad", "Toby Hargrave", "Katie Stone", "Meghan Heffern", "Barbara Pollard", "Brendan Penny", "Reedan Elizabeth", "Austin Miklautsch", "Daniel Bacon"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.39
+rating_count = 3314
 cast = ["Katrina Law", "Aaron O'Connell", "Donna Mills", "Melanie Nelson", "Ali Durham", "Jill Adler"]
 cast_count = 6
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 2059
 cast = ["Catherine Bell", "Jonathan Bennett", "John Brotherton", "Erin Cahill", "James Denton", "Vincent Rodriguez III", "Lynda Boyd", "Fred Henderson", "Brandi Alexander", "Robert Moloney"]
 cast_count = 23
 +++

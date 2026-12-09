@@ -19,6 +19,7 @@ countries = ["Australia"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.25
+rating_count = 1019
 cast = ["Vic Zerbst", "Jenna Owen", "Gia Carides", "Damien Garvey", "Mandy McElhinney", "Steve Rodgers", "Alec Snow", "Tara Morice", "Priscilla Doueihy", "Claude Jabbour"]
 cast_count = 16
 +++

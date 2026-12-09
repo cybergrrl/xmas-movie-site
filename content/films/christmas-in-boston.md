@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 645
 cast = ["Marla Sokoloff", "Patrick J. Adams", "Lindy Booth", "Jonathan Cherry", "Shawn Lawrence", "Art Hindle"]
 cast_count = 6
 +++

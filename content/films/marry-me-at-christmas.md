@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.85
+rating_count = 833
 cast = ["Rachel Skarsten", "Trevor Donovan", "Yan-Kay Crystal Lowe", "Emily Tennant", "Blair Penner", "Camille Mitchell", "Nicole LaPlaca", "Michele Scarabelli", "Keith MacKechnie", "Bronwen Smith"]
 cast_count = 20
 +++

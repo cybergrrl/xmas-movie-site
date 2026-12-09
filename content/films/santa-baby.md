@@ -19,6 +19,7 @@ countries = ["United States", "Canada", "Germany"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 1237
 cast = ["Jenny McCarthy", "Ivan Sergei", "George Wendt", "Kandyse McClure", "Michael Moriarty", "Tobias Mehler", "Lynne Griffin", "Lyle W. Edge", "Sykes Powderface", "Richard Side"]
 cast_count = 17
 +++

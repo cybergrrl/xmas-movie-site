@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 452
 cast = ["Heather Hemmens", "Luke Macfarlane", "Maria Nash", "Larry Day", "Kathleen Fee", "Andrew Shaver", "Melissa Paulson", "Conni Miu", "Sheryl Lee Ralph", "Jack Everett Carter"]
 cast_count = 22
 +++

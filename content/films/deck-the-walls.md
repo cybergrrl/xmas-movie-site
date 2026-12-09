@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 999
 cast = ["Ashley Greene", "Wes Brown", "Danny Pellegrino", "Cora Bella", "Whitney Palmer", "Mia Marina", "Claybourne Elder", "Carolyn Hennesy", "Paul Anthony McLean", "Nikki SooHoo"]
 cast_count = 15
 +++

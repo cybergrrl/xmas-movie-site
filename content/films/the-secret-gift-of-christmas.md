@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.68
+rating_count = 824
 cast = ["Meghan Ory", "Christopher Russell", "Aria Publicover", "Jenn Grant"]
 cast_count = 4
 +++

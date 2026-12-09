@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.45
+rating_count = 95769
 cast = ["Danny DeVito", "Matthew Broderick", "Kristin Davis", "Kristin Chenoweth", "Alia Shawkat", "Fred Armisen", "Jorge Garcia", "Dylan Blue", "Kelly Aldridge", "Sabrina Aldridge"]
 cast_count = 51
 +++

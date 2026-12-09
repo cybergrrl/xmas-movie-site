@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.07
+rating_count = 574
 cast = ["Mariloup Wolfe", "Hélène Bourgeois Leclerc", "Sophie Cadieux", "André Sauvé", "Catherine Trudeau", "Aline Pinsonneault", "Gildor Roy", "Anne Casabonne", "Nicholas Savard-L'Herbier", "Sébastien Reding"]
 cast_count = 14
 +++

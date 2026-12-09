@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 1089
 cast = ["Candace Cameron Bure", "Oliver Hudson", "Tom Skerritt", "Brooke Nevin", "Meghan Heffern", "Gwynyth Walsh", "Raven Stewart", "Claire Rankin", "Doug Murray", "Kyle Buchanan"]
 cast_count = 14
 +++

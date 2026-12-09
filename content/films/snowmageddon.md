@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.63
+rating_count = 553
 cast = ["David Cubitt", "Laura Harris", "Dylan Matzke", "Magda Apanowicz", "Jeffrey Ballard", "Lorne Cardinal", "Michael Hogan", "Donavon Stinson", "Amitai Marmorstein", "Teach Grant"]
 cast_count = 16
 +++

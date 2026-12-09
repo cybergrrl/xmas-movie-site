@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.53
+rating_count = 257211
 cast = ["Melinda Dillon", "Darren McGavin", "Peter Billingsley", "Jean Shepherd", "Ian Petrella", "Scott Schwartz", "R.D. Robb", "Tedde Moore", "Yano Anaya", "Zack Ward"]
 cast_count = 38
 +++

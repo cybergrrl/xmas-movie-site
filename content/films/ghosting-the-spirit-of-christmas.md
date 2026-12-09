@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.51
+rating_count = 2243
 cast = ["Aisha Dee", "Kimiko Glenn", "Kendrick Sampson", "Jazz Raycole", "Missi Pyle", "LisaGay Hamilton", "Flora Karas", "Anesha Bailey", "Craig Haas", "Rebecca Olson"]
 cast_count = 17
 +++

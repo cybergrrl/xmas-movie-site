@@ -18,6 +18,7 @@ runtime = 78
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.61
+rating_count = 325
 cast = ["Sean Ryan Fox", "Armani Jackson", "Christy Carlson Romano", "Amber Frank", "Joey Lawrence", "Collin Smith", "Gabriel Rush", "Chris Gray", "Kim Mulhauser", "Tom DeNucci"]
 cast_count = 19
 +++

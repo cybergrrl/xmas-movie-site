@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.34
+rating_count = 722
 cast = ["Gary Daniels", "Cynthia Rothrock", "Daniel Bernhardt", "Kathy Long", "Jessica Morris", "Rachel Rosenstein", "Woo Hwang", "Elijah Adams", "Christopher Mitchum"]
 cast_count = 9
 +++

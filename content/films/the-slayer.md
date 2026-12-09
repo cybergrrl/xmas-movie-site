@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.71
+rating_count = 5900
 cast = ["Sarah Kendall", "Frederick Flynn", "Carol Kottenbrook", "Alan McRae", "Michael Holmes", "Sandy Simpson", "Paul Gandolfo", "Newell Alexander", "Ivy Jones", "Jennifer Gaffin"]
 cast_count = 12
 +++

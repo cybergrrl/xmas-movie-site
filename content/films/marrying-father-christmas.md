@@ -18,6 +18,7 @@ runtime = 90
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 2.91
+rating_count = 451
 cast = ["Erin Krakow", "Niall Matter", "Julia Benson", "Wendie Malick", "Jill Morrison", "Bill Dow", "Michael Kopsa", "Barry Flatman", "P. Lynn Johnson", "Jim Thorburn"]
 cast_count = 18
 +++

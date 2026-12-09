@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.56
+rating_count = 46239
 cast = ["Gérard Jugnot", "Thierry Lhermitte", "Anémone", "Christian Clavier", "Marie-Anne Chazel", "Josiane Balasko", "Bruno Moynot", "Martin Lamotte", "Jacques François", "Michel Blanc"]
 cast_count = 26
 +++

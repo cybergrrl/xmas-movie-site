@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.92
+rating_count = 847
 cast = ["Rachel Boston", "Wes Brown", "Tim Reid", "Richard Karn", "Charla Bocchicchio", "Anna Daines", "Christopher Cousins", "Emiliano Díez", "Barta Heiner", "Logan Donovan"]
 cast_count = 17
 +++

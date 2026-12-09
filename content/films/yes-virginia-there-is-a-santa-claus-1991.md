@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.19
+rating_count = 615
 cast = ["Richard Thomas", "Charles Bronson", "Katharine Isabelle", "Ed Asner", "Tamsin Kelsey", "Shawn Macdonald", "Garry Chalk", "Frank C. Turner", "Massimo Bonetti", "Colleen Winton"]
 cast_count = 17
 +++

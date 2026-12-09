@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 2.44
+rating_count = 988
 cast = ["Katrina Bowden", "Christopher Russell", "R Austin Ball", "Bert Cardozo", "Joanna Douglas", "Ava Weiss", "Holly Jade Balmer", "Celine Bauwmans", "Melinda Michael", "Michael Gordin Shore"]
 cast_count = 16
 +++

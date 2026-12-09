@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.36
+rating_count = 2832
 cast = ["Lacey Chabert", "Paul Greene", "Andrea Brooks", "Colleen Wheeler", "Kendall Cross", "Michael Ryan", "Mark Brandon", "Donna Benedicto", "Howard Storey", "Brenda Crichlow"]
 cast_count = 20
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Polish", "English"]
 average_rating = 2.22
+rating_count = 192130
 cast = ["Alex D. Linz", "Olek Krupa", "Rya Kihlstedt", "Lenny Von Dohlen", "David Thornton", "Haviland Morris", "Kevin Kilner", "Marian Seldes", "Seth Smith", "Scarlett Johansson"]
 cast_count = 35
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 461
 cast = ["Sarah Carter", "Damon Runyan", "Paul Popowich", "Kathleen Laskey", "Neil Crone", "George Canyon", "Daniel Karasik", "Annie Chen", "Grant Landry", "Sarah Vance"]
 cast_count = 13
 +++

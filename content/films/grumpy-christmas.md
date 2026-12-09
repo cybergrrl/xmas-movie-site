@@ -19,6 +19,7 @@ countries = ["Mexico"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 2.6
+rating_count = 847
 cast = ["Héctor Bonilla", "Benny Ibarra", "Jacqueline Bracamontes", "Renata Notni", "Angélica María", "Tina Romero", "Juan Pablo de Santiago", "Eduardo Tanús", "Tina French", "Natália Subtil"]
 cast_count = 11
 +++

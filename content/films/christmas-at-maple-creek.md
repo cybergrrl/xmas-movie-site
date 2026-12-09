@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 487
 cast = ["Jake Epstein", "Jeni Ross", "Olivier Renaud", "Sarita Van Dyke", "Erin Eldershaw", "Emily Kerr", "Cassandre Mentor", "Mary Long"]
 cast_count = 8
 +++

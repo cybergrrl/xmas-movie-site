@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 5923
 cast = ["Ray Bolger", "Tommy Sands", "Annette Funicello", "Ed Wynn", "Tommy Kirk", "Kevin Corcoran", "Henry Calvin", "Gene Sheldon", "Mary McCarty", "Ann Jillian"]
 cast_count = 20
 +++

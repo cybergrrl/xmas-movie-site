@@ -19,6 +19,7 @@ countries = ["Finland"]
 original_language = "Finnish"
 spoken_languages = ["English", "Finnish"]
 average_rating = 3.48
+rating_count = 1025
 cast = ["Otso Tarkela", "Onni Tommila", "Tommi Korpela", "Jorma Tommila", "Tazu Ovaska", "Niko Saarela", "Petri Manninen", "Kari Miettinen", "Kimmo Tolvanen", "Aimo Lehtonen"]
 cast_count = 11
 +++

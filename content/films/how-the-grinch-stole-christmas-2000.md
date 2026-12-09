@@ -19,6 +19,7 @@ countries = ["United States", "Germany"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.62
+rating_count = 1321084
 cast = ["Jim Carrey", "Taylor Momsen", "Jeffrey Tambor", "Christine Baranski", "Bill Irwin", "Molly Shannon", "Clint Howard", "Josh Ryan Evans", "Mindy Sterling", "Bryce Dallas Howard"]
 cast_count = 52
 +++

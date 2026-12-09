@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 2945
 cast = ["Erin Cahill", "Ryan Paevey", "Brandi Alexander", "Jennifer Kitchen", "Zahf Paroo", "Nelson Wong", "Michael St. John Smith", "Karen Kruper", "Kerry James", "Dean Redman"]
 cast_count = 19
 +++

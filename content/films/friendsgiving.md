@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.11
+rating_count = 5101
 cast = ["Malin Akerman", "Kat Dennings", "Jack Donnelly", "Aisha Tyler", "Jane Seymour", "Deon Cole", "Ryan Hansen", "Chelsea Peretti", "Christine Taylor", "Andrew Santino"]
 cast_count = 29
 +++

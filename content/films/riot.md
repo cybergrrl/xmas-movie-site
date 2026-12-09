@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.2
+rating_count = 740
 cast = ["Gary Daniels", "Sugar Ray Leonard", "Paige Rowland", "Charles Napier", "Patrick Kilpatrick", "Kenneth Tigar", "Dex Elliott Sanders", "Scott Shepard", "Mongo Brownlee", "Ron Barker"]
 cast_count = 27
 +++

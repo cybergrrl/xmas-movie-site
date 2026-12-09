@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 3.76
+rating_count = 22015
 cast = ["Mervyn Johns", "Roland Culver", "Mary Merrall", "Googie Withers", "Frederick Valk", "Anthony Baird", "Sally Ann Howes", "Robert Wyndham", "Judy Kelly", "Miles Malleson"]
 cast_count = 28
 +++

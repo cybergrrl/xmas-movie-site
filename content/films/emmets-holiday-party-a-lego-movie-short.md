@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.16
+rating_count = 696
 cast = ["Chris Pratt", "Elizabeth Banks", "Will Arnett", "Alison Brie", "Tiffany Haddish", "Stephanie Beatriz", "Charlie Day", "Nick Offerman", "Ian James Corlett"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.54
+rating_count = 90759
 cast = ["Isabela Merced", "Shameik Moore", "Odeya Rush", "Liv Hewson", "Mitchell Hope", "Kiernan Shipka", "Matthew Noszka", "Jacob Batalon", "Miles Robbins", "Joan Cusack"]
 cast_count = 38
 +++

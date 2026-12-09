@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.61
+rating_count = 1258
 cast = ["Lacey Chabert", "Tyron Leitso", "Matthew Kevin Anderson", "Brittney Wilson", "Jill Morrison", "Keith MacKechnie", "James Kirk", "Milli Wilkinson", "Audrey Smallman", "Michael St. John Smith"]
 cast_count = 19
 +++

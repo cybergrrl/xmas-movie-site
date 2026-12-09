@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 143490
 cast = ["Tim Allen", "Judge Reinhold", "Wendy Crewson", "Elizabeth Mitchell", "David Krumholtz", "Eric Lloyd", "Spencer Breslin", "Liliana Mumy", "Danielle Woodman", "Art LaFleur"]
 cast_count = 56
 +++

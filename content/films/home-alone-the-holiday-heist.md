@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.52
+rating_count = 24482
 cast = ["Christian Martyn", "Jodelle Ferland", "Malcolm McDowell", "Debi Mazar", "Eddie Steeples", "Doug Murray", "Ellie Harvie", "Peter DaCunha", "Bill Turnbull", "Ed Asner"]
 cast_count = 28
 +++

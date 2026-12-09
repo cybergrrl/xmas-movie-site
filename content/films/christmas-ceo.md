@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "French", "German"]
 average_rating = 2.6
+rating_count = 666
 cast = ["Paul Greene", "Marisol Nichols", "Veronica Marin-Estrada", "Tedd Dillon", "Daniella Dela Peña", "Barbara Eve Harris", "Amanda Martínez", "Bert Cardozo"]
 cast_count = 8
 +++

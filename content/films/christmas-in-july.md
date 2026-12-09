@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.72
+rating_count = 8686
 cast = ["Dick Powell", "Ellen Drew", "Raymond Walburn", "Alexander Carr", "William Demarest", "Ernest Truex", "Franklin Pangborn", "Rod Cameron", "Adrian Morris", "Harry Rosenthal"]
 cast_count = 61
 +++

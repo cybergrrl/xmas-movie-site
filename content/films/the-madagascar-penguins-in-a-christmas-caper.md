@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.52
+rating_count = 12843
 cast = ["Tom McGrath", "Chris Miller", "Christopher Knights", "John DiMaggio", "Bill Fagerbakke", "Rif Hutton", "Holly Dorff", "Hope Levy", "Mitch Carter", "Elisa Gabrielli"]
 cast_count = 13
 +++

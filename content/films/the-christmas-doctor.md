@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 331
 cast = ["Holly Robinson Peete", "Adrian Holmes", "Fred Henderson", "Bronwen Smith", "Nicole Anthony", "Marlie Collins", "Rhinnan Payne", "Colleen Winton", "Chris Wood", "Mike Wasko"]
 cast_count = 20
 +++

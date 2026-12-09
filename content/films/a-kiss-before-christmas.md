@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.82
+rating_count = 1663
 cast = ["Teri Hatcher", "James Denton", "Marilu Henner", "Carson Kroeker", "Sophia Elena Bachart", "John B. Lowe", "Rod Wilson", "April Blackbird", "Gino Anania", "Rachel McLaren"]
 cast_count = 10
 +++

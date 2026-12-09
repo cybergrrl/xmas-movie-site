@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.77
+rating_count = 8474
 cast = ["Ray Liotta", "Lauren Holly", "Brendan Gleeson", "Héctor Elizondo", "Rachel Ticotin", "Ben Cross", "Catherine Hicks", "Jeffrey DeMunn", "John Finn", "Heidi Kling"]
 cast_count = 45
 +++

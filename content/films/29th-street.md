@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Italian"]
 average_rating = 3.54
+rating_count = 1386
 cast = ["Danny Aiello", "Anthony LaPaglia", "Lainie Kazan", "Frank Pesce", "Robert Forster", "Ron Karabatsos", "Rick Aiello", "Vic Manni", "Paul Lazar", "Pete Antico"]
 cast_count = 58
 +++

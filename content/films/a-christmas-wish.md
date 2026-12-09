@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 496
 cast = ["Kristy Swanson", "Edward Herrmann", "K.C. Clyde", "Aline Andrade", "Danielle Chuchran", "Tess Harper", "Kirstin Dorn", "Kevin Herring III", "Mike Hagerty", "Claudia Mejia"]
 cast_count = 15
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 583
 cast = ["Ellen Hollman", "Beth Broderick", "Aaron Hill", "Nicole I. Butler", "Marion Ross", "Ajgie Kirkland", "Lyn Alicia Henderson", "Scott Thomas Reynolds", "Richard Karn", "Lauren Nash"]
 cast_count = 18
 +++

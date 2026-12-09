@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 73369
 cast = ["Sylvester Stallone", "Brigitte Nielsen", "Reni Santoni", "Brian Thompson", "Lee Garlington", "Art LaFleur", "Andrew Robinson", "Marco Rodríguez", "Val Avery", "Nina Axelrod"]
 cast_count = 33
 +++

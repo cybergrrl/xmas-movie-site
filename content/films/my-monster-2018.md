@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 332
 cast = ["Brea Grant", "Steve Johanson", "Adam Egypt Mortimer"]
 cast_count = 3
 +++

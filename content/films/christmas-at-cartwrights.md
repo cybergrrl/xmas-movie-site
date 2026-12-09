@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 586
 cast = ["Alicia Witt", "Gabriel Hogan", "Wallace Shawn", "T.J. McGibbon", "Linda Kash", "Gabrielle Miller", "Jayne Eastwood", "Ron Lea", "Miku Graham", "Marsha Regis"]
 cast_count = 36
 +++

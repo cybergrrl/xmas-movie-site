@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.33
+rating_count = 858
 cast = ["Mick Foley", "Artie Lange", "Roddy Piper", "Jerry Lawler", "Sid Haig", "Tom Laughlin", "Brian Heffron", "Russell Spice", "Jim Stevenson", "Bob Gerardi"]
 cast_count = 11
 +++

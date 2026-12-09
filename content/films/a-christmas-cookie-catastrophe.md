@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 935
 cast = ["Rachel Boston", "Victor Webster", "Averie Peters", "Dylan McEwan", "Stephanie Sy", "John B. Lowe", "Erik Athavale", "Brandon McEwan", "Jamie Baer", "Dan De Jaeger"]
 cast_count = 13
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 672
 cast = ["Jonathan Scarfe", "Jennifer Finnigan", "Tahmoh Penikett", "Holly Robinson Peete", "Wanda Cannon", "Marc Bendavid", "Christie Laing", "Candice May Langlois"]
 cast_count = 8
 +++

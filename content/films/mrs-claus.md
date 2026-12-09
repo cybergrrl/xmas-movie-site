@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.37
+rating_count = 764
 cast = ["Helene Udy", "Brinke Stevens", "Kaylee Williams", "Billy Brannigan", "Melissa Heflin", "Alexandra Brents", "Ryan Poole", "Jace Greenwood", "Daiane Azura", "Jantel Hope"]
 cast_count = 20
 +++

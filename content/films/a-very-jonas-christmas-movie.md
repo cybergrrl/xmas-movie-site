@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.72
+rating_count = 64290
 cast = ["Kevin Jonas", "Joe Jonas", "Nick Jonas", "Chloe Bennet", "Billie Lourd", "Laverne Cox", "Andrew Barth Feldman", "Randall Park", "Jesse Tyler Ferguson", "Priyanka Chopra Jonas"]
 cast_count = 106
 +++

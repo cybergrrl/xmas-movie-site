@@ -19,6 +19,7 @@ countries = ["Poland"]
 original_language = "Polish"
 spoken_languages = ["Polish"]
 average_rating = 3.45
+rating_count = 6766
 cast = ["Maciej Stuhr", "Roma Gąsiorowska", "Tomasz Karolak", "Agnieszka Dygant", "Piotr Adamczyk", "Agnieszka Wagner", "Wojciech Malajkat", "Paweł Małaszyński", "Katarzyna Zielińska", "Beata Tyszkiewicz"]
 cast_count = 89
 +++

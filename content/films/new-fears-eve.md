@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 400
 cast = ["Lily-Claire Harvey", "Matthew Tichenor", "Turner Vaughn", "Dave Sheridan", "Felissa Rose", "Hannah Fierman", "Kevin Duffy", "Jeffrey Reddick", "Roni Jonah", "Warren Dean Fulton"]
 cast_count = 22
 +++

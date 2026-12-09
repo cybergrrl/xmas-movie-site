@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 61205
 cast = ["Vince Vaughn", "Paul Giamatti", "John Michael Higgins", "Miranda Richardson", "Rachel Weisz", "Kathy Bates", "Trevor Peacock", "Ludacris", "Elizabeth Banks", "Jeremy Swift"]
 cast_count = 130
 +++

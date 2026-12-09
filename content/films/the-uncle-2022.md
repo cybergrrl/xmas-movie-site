@@ -19,6 +19,7 @@ countries = ["Croatia", "Serbia"]
 original_language = "Croatian"
 spoken_languages = ["Croatian"]
 average_rating = 3.41
+rating_count = 2097
 cast = ["Predrag 'Miki' Manojlović", "Ivana Roščić", "Goran Bogdan", "Roko Sikavica", "Kaja Šišmanović"]
 cast_count = 5
 +++

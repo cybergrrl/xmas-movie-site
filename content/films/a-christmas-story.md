@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.18
+rating_count = 296
 cast = ["Daws Butler", "Don Messick", "Hal Smith", "John Stephenson", "Walter Tetley", "Janet Waldo", "Paul Winchell", "Paul DeKorte", "Randy Kemner", "Stephen McAndrew"]
 cast_count = 12
 +++

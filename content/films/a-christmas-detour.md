@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.58
+rating_count = 1262
 cast = ["Candace Cameron Bure", "Paul Greene", "Sarah Strange", "David James Lewis", "Marcus Rosner", "Kaj-Erik Eriksen", "Mackenzie Mowat", "Nelson Wong", "Barbara Niven", "Michael St. John Smith"]
 cast_count = 10
 +++

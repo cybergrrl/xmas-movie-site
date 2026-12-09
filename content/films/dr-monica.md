@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.23
+rating_count = 276
 cast = ["Kay Francis", "Warren William", "Jean Muir", "Verree Teasdale", "Emma Dunn", "Phillip Reed", "Herbert Bunston", "Ann Shoemaker", "Virginia Hammond", "Hale Hamilton"]
 cast_count = 15
 +++

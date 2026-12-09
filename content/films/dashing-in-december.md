@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.91
+rating_count = 2470
 cast = ["Peter Porte", "Juan Pablo Di Pace", "Andie MacDowell", "Caroline Harris", "Carlos Sanz", "Katherine Bailess", "Nate Bynum", "K. Danor Gerald", "Phuong Kubacki", "Erik Merono"]
 cast_count = 14
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.67
+rating_count = 553
 cast = ["Sarah Power", "Trevor Donovan", "Payton Lepinski", "Daniel Bacon", "Fiona Vroom", "Candice Hunter", "Bruce Dawson", "Heather-Claire Nortey", "Ava Kelders", "Sophia Johnson"]
 cast_count = 13
 +++

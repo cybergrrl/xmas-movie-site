@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Hausa", "Spanish"]
 average_rating = 3.2
+rating_count = 13077
 cast = ["Denzel Washington", "Whitney Houston", "Courtney B. Vance", "Gregory Hines", "Jenifer Lewis", "Loretta Devine", "Paul Bates", "Justin Pierre Edmund", "Lionel Richie", "Victor Williams"]
 cast_count = 56
 +++

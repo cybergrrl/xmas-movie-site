@@ -19,6 +19,7 @@ countries = ["Finland"]
 original_language = "Finnish"
 spoken_languages = ["English", "Finnish"]
 average_rating = 3.53
+rating_count = 1731
 cast = ["Otso Tarkela", "Tommi Korpela", "Jorma Tommila", "Tazu Ovaska", "Jonathan Hutchings"]
 cast_count = 5
 +++

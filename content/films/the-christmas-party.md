@@ -19,6 +19,7 @@ countries = ["Denmark"]
 original_language = "Danish"
 spoken_languages = ["Danish"]
 average_rating = 2.93
+rating_count = 751
 cast = ["Thomas Voss", "Julie R. Ølgaard", "Dick Kaysø", "Anders W. Berthelsen", "Mick Øgendahl", "Søren Malling", "Kim Bodnia", "Thure Lindhardt", "Martin Brygmann", "Anne-Grethe Bjarup Riis"]
 cast_count = 22
 +++

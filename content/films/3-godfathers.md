@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Spanish", "English"]
 average_rating = 3.62
+rating_count = 10256
 cast = ["John Wayne", "Pedro Armendáriz", "Harry Carey Jr.", "Ward Bond", "Mae Marsh", "Mildred Natwick", "Jane Darwell", "Guy Kibbee", "Dorothy Ford", "Ben Johnson"]
 cast_count = 30
 +++

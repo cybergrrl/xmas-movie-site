@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 222
 cast = ["Barbara Streifel Sanders", "Joseph Dunn", "Ian Malcolm", "Michael Caruso", "Caroline Rich", "Anthony Tedesco", "James Martinez", "Alexis Zibolis", "John Gorman", "Ace Gibson"]
 cast_count = 11
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 2.67
+rating_count = 1847
 cast = ["Ashley Williams", "Teddy Sears", "Holly Robinson Peete", "Barbara Niven", "Jaeda Lily Miller", "Marcus Rosner", "Keith Martin Gordey", "Malcolm Stewart", "Lynda Boyd", "Chris Cope"]
 cast_count = 15
 +++

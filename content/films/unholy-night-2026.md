@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English", "Italian"]
 average_rating = 2.68
+rating_count = 1205
 cast = ["Marc Bendavid", "Shailene Garnett", "Jacqueline Robbins", "Ron Lea", "Toni Ellwand", "Cristina Rosato", "Olivier Renaud", "Celia Owen", "Al Sapienza", "Ellen David"]
 cast_count = 13
 +++

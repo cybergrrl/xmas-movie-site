@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.16
+rating_count = 419
 cast = ["Gloria Swanson", "Ben Lyon", "Monroe Owsley", "Barbara Kent", "Arthur Lake", "Maude Eburne", "Henry Kolker", "Nella Walker", "Jack Byron", "Jay Eaton"]
 cast_count = 14
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.37
+rating_count = 104398
 cast = ["Nicolas Cage", "Téa Leoni", "Don Cheadle", "Jeremy Piven", "Saul Rubinek", "Josef Sommer", "Makenzie Vega", "Jake Milkovich", "Ryan Milkovich", "Lisa Thornhill"]
 cast_count = 50
 +++

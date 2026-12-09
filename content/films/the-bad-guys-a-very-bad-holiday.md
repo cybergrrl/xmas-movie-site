@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.31
+rating_count = 6984
 cast = ["Michael Godere", "Ezekiel Ajeigbe", "Raul Ceballos", "Chris Diamantopoulos", "Mallory Low", "Zehra Fazal", "Keith Silverstein", "Kari Wahlgren"]
 cast_count = 8
 +++

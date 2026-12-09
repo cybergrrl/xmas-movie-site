@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English", "Italian", "German"]
 average_rating = 3.77
+rating_count = 668348
 cast = ["Peter Ostrum", "Gene Wilder", "Jack Albertson", "Diana Sowle", "Julie Dawn Cole", "Roy Kinnear", "Denise Nickerson", "Leonard Stone", "Paris Themmen", "Nora Denney"]
 cast_count = 45
 +++

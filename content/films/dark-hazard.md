@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.23
+rating_count = 306
 cast = ["Edward G. Robinson", "Genevieve Tobin", "Glenda Farrell", "Robert Barrat", "Hobart Cavanaugh", "Gordon Westcott", "Sidney Toler", "War Cry", "Henry B. Walthall", "George Meeker"]
 cast_count = 22
 +++

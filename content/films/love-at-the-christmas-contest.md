@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.67
+rating_count = 537
 cast = ["Samantha Cope", "Ross Jirgl", "James Healy Jr.", "Triana Browne", "Eliza Donaghy", "Emily Mathason", "Colleen Elizabeth Miller", "Lena Harmon", "Jennifer New Moon", "Omoy Scarlett"]
 cast_count = 11
 +++

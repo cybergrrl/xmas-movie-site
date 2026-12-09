@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.28
+rating_count = 26496
 cast = ["Rose McIver", "Ben Lamb", "Alice Krige", "Honor Kneafsey", "Theo Devaney", "Kevin Shen", "Momo Yeung", "Sarah Douglas", "Richard Ashton", "Raj Bajaj"]
 cast_count = 24
 +++

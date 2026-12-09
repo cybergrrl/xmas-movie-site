@@ -19,6 +19,7 @@ countries = ["Japan", "New Zealand", "United Kingdom"]
 original_language = "Japanese"
 spoken_languages = ["English", "Japanese"]
 average_rating = 3.95
+rating_count = 56824
 cast = ["David Bowie", "Tom Conti", "Ryuichi Sakamoto", "Takeshi Kitano", "Jack Thompson", "Johnny Ohkura", "Alistair Browning", "James Malcolm", "Chris Broun", "Yuya Uchida"]
 cast_count = 60
 +++

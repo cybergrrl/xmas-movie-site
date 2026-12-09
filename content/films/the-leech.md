@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 2311
 cast = ["Jeremy Gardner", "Graham Skipper", "Taylor Zaudtke", "Rigo Garay"]
 cast_count = 4
 +++

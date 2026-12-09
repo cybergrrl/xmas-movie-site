@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Spanish", "English"]
 average_rating = 2.89
+rating_count = 161540
 cast = ["Tim Allen", "Jamie Lee Curtis", "Dan Aykroyd", "M. Emmet Walsh", "Elizabeth Franz", "Erik Per Sullivan", "Cheech Marin", "Jake Busey", "Austin Pendleton", "Tom Poston"]
 cast_count = 41
 +++

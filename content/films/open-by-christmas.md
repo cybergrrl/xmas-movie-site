@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 677
 cast = ["Alison Sweeney", "Erica Durance", "Brennan Elliott", "Michael Karl Richards", "Catherine Barroll", "Glen Gordon", "Iris Quinn", "Fred Henderson", "Linda Ko", "Patrick Rinehart"]
 cast_count = 15
 +++

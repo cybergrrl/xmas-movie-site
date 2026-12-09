@@ -19,6 +19,7 @@ countries = ["Soviet Union"]
 original_language = "Russian"
 spoken_languages = ["Russian", "Ukrainian"]
 average_rating = 3.7
+rating_count = 3180
 cast = ["Aleksandr Khvylia", "Lyudmila Myznikova", "Yuri Tavrov", "Lyudmila Khityaeva", "Sergei Martinson", "Anatoliy Kubatskiy", "Vera Altayskaya", "Dmytro Kapka", "Mykola Yakovchenko", "Marina Sidorchuk"]
 cast_count = 22
 +++

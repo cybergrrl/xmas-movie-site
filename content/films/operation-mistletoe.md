@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 1.98
+rating_count = 2342
 cast = ["Jen Lilley", "Nick Bateman", "Melanie Leishman", "Steve Belford", "Lisa Michelle Cornelius", "René Escobar Jr."]
 cast_count = 6
 +++

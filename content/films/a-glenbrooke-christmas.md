@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.73
+rating_count = 830
 cast = ["Autumn Reeser", "Antonio Cupo", "Camille Mitchell", "Mark Brandon", "Michael Denis", "Tiffany Mo", "Deborah Finkel", "Jennifer Tong", "Jason Cermak", "Quinn Lord"]
 cast_count = 16
 +++

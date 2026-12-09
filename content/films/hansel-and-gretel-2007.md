@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["No Language"]
 average_rating = 2.92
+rating_count = 8354
 cast = ["Luke Allison", "Isabella Pease", "Kelly Eggers"]
 cast_count = 3
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.72
+rating_count = 519
 cast = ["Brendan Penny", "Pascale Hutton", "Erik Gow", "Alex MacIsaac", "Miles Marthaller", "Jude Wilson", "Joshua Black", "Maesa Nicholson", "Russell Lee", "Monica Davis"]
 cast_count = 21
 +++

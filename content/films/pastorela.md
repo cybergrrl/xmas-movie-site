@@ -19,6 +19,7 @@ countries = ["Mexico"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 3.29
+rating_count = 2352
 cast = ["Joaquín Cosío", "Eduardo España", "Carlos Cobos", "Ana Serradilla", "José Sefami", "Ernesto Yáñez", "Dagoberto Gama", "Eduardo Manzano", "Silverio Palacios", "Melissa Bahnsen"]
 cast_count = 21
 +++

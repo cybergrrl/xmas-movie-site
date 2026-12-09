@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.76
+rating_count = 8257
 cast = ["Eddie Bracken", "Betty Hutton", "Diana Lynn", "William Demarest", "Porter Hall", "Emory Parnell", "Al Bridge", "Julius Tannen", "Victor Potel", "Brian Donlevy"]
 cast_count = 45
 +++

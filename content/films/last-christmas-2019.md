@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["Croatian", "French", "Chinese", "English"]
 average_rating = 2.91
+rating_count = 229758
 cast = ["Emilia Clarke", "Henry Golding", "Michelle Yeoh", "Emma Thompson", "Lydia Leonard", "Boris Isaković", "Rebecca Root", "Ingrid Oliver", "Laura Evelyn", "Patti LuPone"]
 cast_count = 42
 +++

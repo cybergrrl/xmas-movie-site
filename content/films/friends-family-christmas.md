@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 3.08
+rating_count = 7326
 cast = ["Humberly González", "Ali Liebert", "Gabriela Reynoso", "Christopher Shyer", "Samantha Cole", "Barclay Hope", "Jeremy Hoffman", "Kyle Toy", "Belinda Metz", "Sunita Prasad"]
 cast_count = 11
 +++

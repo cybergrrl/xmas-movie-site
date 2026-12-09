@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.4
+rating_count = 298
 cast = ["Damion DiGrazia", "Orlando Mendez", "Michael Muñoz", "Andrew Wallace"]
 cast_count = 4
 +++

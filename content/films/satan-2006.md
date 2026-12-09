@@ -19,6 +19,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["Italian", "French"]
 average_rating = 2.96
+rating_count = 14172
 cast = ["Vincent Cassel", "Olivier Barthélémy", "Roxane Mesquida", "Leïla Bekhti", "Julie-Marie Parmentier", "Ladj Ly", "Nico Le Phat Tan", "Gérald Thomassin", "Georgette Crochon", "François Levantal"]
 cast_count = 17
 +++

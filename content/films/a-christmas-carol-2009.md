@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.25
+rating_count = 339578
 cast = ["Jim Carrey", "Gary Oldman", "Colin Firth", "Robin Wright", "Cary Elwes", "Bob Hoskins", "Daryl Sabara", "Steve Valentine", "Sage Ryan", "Amber Gainey Meade"]
 cast_count = 30
 +++

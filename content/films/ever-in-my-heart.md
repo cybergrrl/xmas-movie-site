@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English", "German"]
 average_rating = 3.31
+rating_count = 701
 cast = ["Barbara Stanwyck", "Otto Kruger", "Ralph Bellamy", "Ruth Donnelly", "Laura Hope Crews", "Frank Albertson", "Ronnie Cosby", "Clara Blandick", "Willard Robertson", "Nella Walker"]
 cast_count = 14
 +++

@@ -19,6 +19,7 @@ countries = ["Norway"]
 original_language = "Norwegian"
 spoken_languages = ["Norwegian"]
 average_rating = 3.43
+rating_count = 604
 cast = ["Ines Asserson", "Nicolai Cleve Broch", "Ingrid Olava", "André Sørum", "Kjærsti Odden Skjeldal", "Olea J.M. Sæter", "Filip Mathias Eide", "Nina Andreassen", "Sajid Malik", "Oscar Jean"]
 cast_count = 20
 +++

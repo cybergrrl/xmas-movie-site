@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.98
+rating_count = 1714850
 cast = ["Tom Cruise", "Nicole Kidman", "Sydney Pollack", "Marie Richardson", "Rade Šerbedžija", "Todd Field", "Vinessa Shaw", "Alan Cumming", "Sky du Mont", "Fay Masterson"]
 cast_count = 78
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 3.29
+rating_count = 90690
 cast = ["Chevy Chase", "Steve Martin", "Martin Short", "Alfonso Arau", "Tony Plana", "Patrice Martinez", "Jorge Cervera Jr.", "Kai Wulff", "Abel Franco", "Fred Asparagus"]
 cast_count = 37
 +++

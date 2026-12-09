@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 739
 cast = ["Erin Krakow", "Niall Matter", "Wendie Malick", "P. Lynn Johnson", "Michael Kopsa", "Jim Thorburn", "Aliyah O'Brien", "Macie Juiles", "Callum Seagram Airlie", "Jordana Largy"]
 cast_count = 15
 +++

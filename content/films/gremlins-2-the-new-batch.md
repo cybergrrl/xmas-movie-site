@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.53
+rating_count = 194516
 cast = ["Zach Galligan", "Phoebe Cates", "John Glover", "Robert Prosky", "Robert Picardo", "Christopher Lee", "Haviland Morris", "Dick Miller", "Jackie Joseph", "Gedde Watanabe"]
 cast_count = 68
 +++

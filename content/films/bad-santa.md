@@ -19,6 +19,7 @@ countries = ["United States", "Germany"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.19
+rating_count = 134445
 cast = ["Billy Bob Thornton", "Tony Cox", "Lauren Graham", "Brett Kelly", "Lauren Tom", "John Ritter", "Bernie Mac", "Ajay Naidu", "Alex Borstein", "Lorna Scott"]
 cast_count = 39
 +++

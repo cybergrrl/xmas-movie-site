@@ -19,6 +19,7 @@ countries = ["Norway"]
 original_language = "Norwegian"
 spoken_languages = ["English", "Norwegian"]
 average_rating = 2.16
+rating_count = 12015
 cast = ["Ida Ursin-Holm", "Kanan Gill", "Marit Andreassen", "Erik Follestad", "Veslemøy Mørkrid", "Matilde Hovdegard", "Mads Sjøgård Pettersen", "Jonas Strand Gravli", "Pooja Chandwani", "Calvin"]
 cast_count = 10
 +++

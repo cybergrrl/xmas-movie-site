@@ -19,6 +19,7 @@ countries = ["Germany", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.64
+rating_count = 15408
 cast = ["Mark Webber", "Schuyler Fisk", "Zena Grey", "Chris Elliott", "Chevy Chase", "Jean Smart", "Emmanuelle Chriqui", "Iggy Pop", "Pam Grier", "John Schneider"]
 cast_count = 21
 +++

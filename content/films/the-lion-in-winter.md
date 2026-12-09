@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.05
+rating_count = 25206
 cast = ["Peter O'Toole", "Katharine Hepburn", "Anthony Hopkins", "John Castle", "Nigel Terry", "Timothy Dalton", "Jane Merrow", "Nigel Stock", "O.Z. Whitehead", "Kenneth Ives"]
 cast_count = 16
 +++

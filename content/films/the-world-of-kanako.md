@@ -19,6 +19,7 @@ countries = ["Japan"]
 original_language = "Japanese"
 spoken_languages = ["Japanese"]
 average_rating = 3.44
+rating_count = 29616
 cast = ["Koji Yakusho", "Nana Komatsu", "Hiroya Shimizu", "Satoshi Tsumabuki", "Joe Odagiri", "Asuka Kurosawa", "Jun Kunimura", "Munetaka Aoki", "Megumi Hatachiya", "Ai Hashimoto"]
 cast_count = 46
 +++

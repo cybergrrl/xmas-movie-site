@@ -19,6 +19,7 @@ countries = ["Norway"]
 original_language = "Norwegian"
 spoken_languages = ["Norwegian"]
 average_rating = 3.41
+rating_count = 1620
 cast = ["Hanne Krogh", "Knut Risan", "Bente Børsum", "Ingrid Larsen", "Alf Nordvang", "Harald Heide-Steen Jr.", "Knut Walle", "Anne Marit Jacobsen", "Bjarne Andersen", "Rolf Just Nilsen"]
 cast_count = 26
 +++

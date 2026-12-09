@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.76
+rating_count = 61919
 cast = ["Michael Urie", "Philemon Chambers", "Luke Macfarlane", "Jennifer Coolidge", "Kathy Najimy", "Jennifer Robertson", "Barry Bostwick", "Madison Brydges", "Alexandra Beaton", "Dan Finnerty"]
 cast_count = 27
 +++

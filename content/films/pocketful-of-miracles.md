@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 3.42
+rating_count = 4848
 cast = ["Glenn Ford", "Bette Davis", "Hope Lange", "Arthur O'Connell", "Peter Falk", "Thomas Mitchell", "Edward Everett Horton", "Mickey Shaughnessy", "David Brian", "Sheldon Leonard"]
 cast_count = 112
 +++

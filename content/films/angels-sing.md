@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 489
 cast = ["Harry Connick Jr.", "Connie Britton", "Chandler Canterbury", "Fionnula Flanagan", "Lyle Lovett", "Willie Nelson", "Kris Kristofferson", "Dana Wheeler-Nicholson", "Eloise DeJoria", "Dylan Summerall"]
 cast_count = 47
 +++

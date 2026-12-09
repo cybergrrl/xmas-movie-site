@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.15
+rating_count = 1685
 cast = ["Walt Disney", "Marcellite Garner", "Pinto Colvig"]
 cast_count = 3
 +++

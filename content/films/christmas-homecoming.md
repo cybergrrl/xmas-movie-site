@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 495
 cast = ["Julie Benz", "Michael Shanks", "Jordana Largy", "Toby Levins", "Farryn VanHumbeck", "Daniel Bacon", "Daryl Shuttleworth", "Jay Brazeau"]
 cast_count = 8
 +++

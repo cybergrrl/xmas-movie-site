@@ -18,6 +18,7 @@ countries = ["France"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 2.46
+rating_count = 2128
 cast = ["Valérie Bonneton", "Kad Merad", "Noémie Lvovsky", "Louise Massin", "François de Brauer", "Jackie Berroyer", "Laurent Stocker", "Macha Méril", "Estéban", "Lise Lamétrie"]
 cast_count = 12
 +++

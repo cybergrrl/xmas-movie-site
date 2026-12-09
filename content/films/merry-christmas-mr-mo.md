@@ -19,6 +19,7 @@ countries = ["South Korea"]
 original_language = "Korean"
 spoken_languages = ["Korean"]
 average_rating = 3.53
+rating_count = 451
 cast = ["Ki Joo-bong", "Oh Jung-hwan", "Go Won-hee", "Jeon Yeo-bin", "Kim Hak-sun", "Kim Jung-young", "Lim Sa-rang", "Shin Jae-hun", "Yoo Jae-myung", "Kim Chang-hwan"]
 cast_count = 19
 +++

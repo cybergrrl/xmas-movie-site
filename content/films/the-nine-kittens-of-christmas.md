@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 1826
 cast = ["Brandon Routh", "Kimberley Sustad", "Gregory Harrison", "Stephanie Bennett", "Linden McMillan", "Carey Feehan", "Nathan Witte", "Robyn Bradley", "Victoria Dunsmore", "Vince Song"]
 cast_count = 13
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 2.85
+rating_count = 1041
 cast = ["Meghan Ory", "Andrew W. Walker", "Rukiya Bernard", "Aaron Craven", "Colleen Winton", "Kadence Kendall Roach", "Rohan Campbell"]
 cast_count = 7
 +++

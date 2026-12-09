@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.85
+rating_count = 359
 cast = ["Jeff Kirkendall", "Michael Korotitsch", "Tim Hatch", "Jamie Morgan", "Erica Dyer", "Jeffrey Hylton", "Rudy Ledbetter", "Bill Dawson", "Shawn Ness", "Rachelle Williams"]
 cast_count = 11
 +++

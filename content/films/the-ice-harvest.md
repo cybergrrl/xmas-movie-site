@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.13
+rating_count = 9721
 cast = ["John Cusack", "Billy Bob Thornton", "Connie Nielsen", "Randy Quaid", "Oliver Platt", "Mike Starr", "Ned Bellamy", "T.J. Jagodowski", "David Pasquesi", "Lara Phillips"]
 cast_count = 17
 +++

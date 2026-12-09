@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.21
+rating_count = 360
 cast = ["Norma Shearer", "Robert Montgomery", "Neil Hamilton", "Marjorie Rambeau", "Irene Rich", "Hale Hamilton", "Albert Conti", "Jed Prouty", "George Davis", "Henry Armetta"]
 cast_count = 22
 +++

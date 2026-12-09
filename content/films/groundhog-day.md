@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French", "Italian"]
 average_rating = 3.81
+rating_count = 973680
 cast = ["Bill Murray", "Andie MacDowell", "Chris Elliott", "Stephen Tobolowsky", "Brian Doyle-Murray", "Marita Geraghty", "Angela Paton", "Rick Ducommun", "Rick Overton", "Robin Duke"]
 cast_count = 50
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.46
+rating_count = 746
 cast = ["Stephen Huszar", "Katie Cassidy", "Charlie Ebbs", "Angela Besharah", "Glenn Edward Gyorffy", "Kathryn Kohut", "Pip Dwyer", "Alice Hamid"]
 cast_count = 8
 +++

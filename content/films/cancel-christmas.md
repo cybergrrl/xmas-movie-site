@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 213
 cast = ["Judd Nelson", "Justin Landry", "Natalie Brown", "John Fleming", "Sante Scaletta", "Connor Price", "David Keeley", "Robert Latimer", "Jean Yoon", "David Gingrich"]
 cast_count = 15
 +++

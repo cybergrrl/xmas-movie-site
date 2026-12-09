@@ -19,6 +19,7 @@ countries = ["Soviet Union"]
 original_language = "Russian"
 spoken_languages = ["Russian"]
 average_rating = 3.49
+rating_count = 420
 cast = ["Vladimir Gribkov", "Aleksei Gribov", "Liliya Gritsenko", "Nikolai Gritsenko", "Mikhail Yanshin", "Vera Maretskaya", "Aleksei Zhiltsov"]
 cast_count = 7
 +++

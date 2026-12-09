@@ -19,6 +19,7 @@ countries = ["Norway"]
 original_language = "Norwegian"
 spoken_languages = ["Norwegian"]
 average_rating = 2.53
+rating_count = 713
 cast = ["Eline Aasheim", "Tormod Lien", "Magne Steinsvoll", "Per-Ingvar Tomren", "Raymond Talberg", "Nina-Shanett Arntsen"]
 cast_count = 6
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.35
+rating_count = 508
 cast = ["Jerry Stiller", "Sean Hayes", "Jason Alexander", "Kevin Michael Richardson", "John Ratzenberger", "Dennis Haysbert", "Nick Jameson", "Tom Kenny", "Maurice LaMarche", "Tress MacNeille"]
 cast_count = 11
 +++

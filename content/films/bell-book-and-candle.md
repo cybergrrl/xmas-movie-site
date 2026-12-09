@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "French", "Italian"]
 average_rating = 3.45
+rating_count = 28157
 cast = ["James Stewart", "Kim Novak", "Jack Lemmon", "Ernie Kovacs", "Hermione Gingold", "Elsa Lanchester", "Janice Rule", "Philippe Clay", "Bek Nelson", "Howard McNear"]
 cast_count = 25
 +++

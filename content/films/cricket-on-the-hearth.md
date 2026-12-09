@@ -19,6 +19,7 @@ countries = ["United States", "Japan"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.37
+rating_count = 2394
 cast = ["Danny Thomas", "Marlo Thomas", "Roddy McDowall", "Hans Conried", "Paul Frees", "Ed Ames", "Abbe Lane"]
 cast_count = 7
 +++

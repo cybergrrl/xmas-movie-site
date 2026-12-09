@@ -19,6 +19,7 @@ countries = ["United States", "France"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.56
+rating_count = 25188
 cast = ["Jason Statham", "Michael Angarano", "Dominik Garcia", "Milo Ventimiglia", "Hope Davis", "Max Casella", "Stanley Tucci", "Sofía Vergara", "Jason Alexander", "Anne Heche"]
 cast_count = 31
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.5
+rating_count = 400
 cast = ["KateLynn E. Newberry", "Tiffani Hilton", "Robbie Barnes", "Roger Conners", "Janine Sarnowski", "Kris Smith"]
 cast_count = 6
 +++

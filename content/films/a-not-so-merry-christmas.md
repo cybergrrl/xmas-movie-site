@@ -19,6 +19,7 @@ countries = ["Mexico"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 2.22
+rating_count = 3018
 cast = ["Mauricio Ochmann", "Ana Brenda Contreras", "Manu NNa", "María Rojo", "José Sefami", "Romina Poza", "Paola Espinosa", "Bastian Calva", "Kaled Acab", "Alfonso Borbolla"]
 cast_count = 10
 +++

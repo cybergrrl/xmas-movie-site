@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.75
+rating_count = 602
 cast = ["Katie Leclerc", "Rafael de la Fuente", "Laura Cerón", "Mariana Paola Vicente", "Bates Wilder", "Lonnie Farmer", "Harry Aspinwall", "Taylor Pezza", "Kellen Raffaelo", "Mariela Hill"]
 cast_count = 12
 +++

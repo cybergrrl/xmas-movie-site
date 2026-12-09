@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.38
+rating_count = 1102
 cast = ["Lon Chaney", "Lila Lee", "Elliott Nugent", "Harry Earles", "John Miljan", "Ivan Linow", "Clarence Burton", "Crauford Kent", "Trixie Friganza", "Cecilia Parker"]
 cast_count = 13
 +++

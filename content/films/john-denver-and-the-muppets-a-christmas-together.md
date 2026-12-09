@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.46
+rating_count = 2472
 cast = ["John Denver", "Jim Henson", "Frank Oz", "Richard Hunt", "Dave Goelz", "Jerry Nelson", "Steve Whitmire", "Kathryn Mullen", "Brian Muehl", "Cheryl Henson"]
 cast_count = 13
 +++

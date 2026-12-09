@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.22
+rating_count = 753
 cast = ["Sarah T. Cohen", "Nicola Wright", "Richard Kovacs", "Sylvia Clegg", "Lauren Staerck", "Stephen Staley", "Amanda Vixx", "Kelly Rian Sanson", "Katiris Cooper", "Keith Eyles"]
 cast_count = 13
 +++

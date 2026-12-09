@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 886
 cast = ["Doris Roberts", "Jewel Staite", "Lauren Holly", "Eric Johnson", "Quinn Lord", "Catherine Lough Haggquist", "Mary Black", "Tom Butler", "Diana Bang", "Jocelyne Loewen"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.42
+rating_count = 2928
 cast = ["Dave Goelz", "Steve Whitmire", "Kathryn Mullen", "Jerry Nelson", "Richard Hunt", "Camille Bonora", "Brian Henson", "Rob Mills", "Nicky Tilroe", "Jim Henson"]
 cast_count = 13
 +++

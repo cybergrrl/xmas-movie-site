@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 1886
 cast = ["Erin Krakow", "Tyler Hynes", "Emily Tennant", "Faith Wright", "Christine Chatelain", "Gabrielle Rose", "Garfield Wilson", "Eileen Pedde", "Daniel Shevchuk", "Erik Gow"]
 cast_count = 34
 +++

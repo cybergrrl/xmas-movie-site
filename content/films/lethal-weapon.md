@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.75
+rating_count = 228164
 cast = ["Mel Gibson", "Danny Glover", "Gary Busey", "Mitchell Ryan", "Tom Atkins", "Darlene Love", "Traci Wolfe", "Jackie Swanson", "Damon Hines", "Ebonie Smith"]
 cast_count = 61
 +++

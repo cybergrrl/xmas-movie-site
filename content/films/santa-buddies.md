@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.69
+rating_count = 21393
 cast = ["Zachary Gordon", "Josh Flitter", "Skyler Gisondo", "Field Cate", "Liliana Mumy", "Ty Panitz", "Danny Woodburn", "Richard Kind", "Christopher Lloyd", "Kaitlyn Maher"]
 cast_count = 36
 +++

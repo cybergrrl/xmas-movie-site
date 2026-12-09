@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.49
+rating_count = 425971
 cast = ["Chevy Chase", "Beverly D'Angelo", "Juliette Lewis", "Johnny Galecki", "John Randolph", "Diane Ladd", "E.G. Marshall", "Doris Roberts", "Julia Louis-Dreyfus", "Randy Quaid"]
 cast_count = 28
 +++

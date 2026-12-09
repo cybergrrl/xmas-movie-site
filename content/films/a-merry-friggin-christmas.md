@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.34
+rating_count = 8794
 cast = ["Joel McHale", "Lauren Graham", "Clark Duke", "Oliver Platt", "Wendi McLendon-Covey", "Tim Heidecker", "Candice Bergen", "Robin Williams", "Pierce Gagnon", "Bebe Wood"]
 cast_count = 25
 +++

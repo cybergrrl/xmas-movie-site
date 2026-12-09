@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.51
+rating_count = 11947
 cast = ["Reginald Owen", "Gene Lockhart", "Terry Kilburn", "Barry MacKay", "Lynne Carver", "Leo G. Carroll", "Ann Rutherford", "Lionel Braham", "Ronald Sinclair", "Kathleen Lockhart"]
 cast_count = 29
 +++

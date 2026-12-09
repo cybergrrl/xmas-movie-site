@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.52
+rating_count = 7077
 cast = ["Irene Dunne", "Cary Grant", "Beulah Bondi", "Edgar Buchanan", "Ann Doran", "Eva Lee Kuney", "Leonard Willey", "Wallis Clark", "Walter Soderling", "Jane Biffle"]
 cast_count = 14
 +++

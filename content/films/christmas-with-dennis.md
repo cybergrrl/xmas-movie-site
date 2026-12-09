@@ -18,6 +18,7 @@ runtime = 70
 countries = ["United States"]
 original_language = "English"
 average_rating = 3.4
+rating_count = 233
 cast = ["Dennis Awe", "Dyanne Awe", "Shawn Fernandez"]
 cast_count = 3
 +++

@@ -18,6 +18,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.25
+rating_count = 261
 cast = ["Reverend Billy", "James Solomon Benn", "Savitri Durkee"]
 cast_count = 3
 +++

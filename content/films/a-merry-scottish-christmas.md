@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.34
+rating_count = 4538
 cast = ["Lacey Chabert", "Scott Wolf", "James Robinson", "Kellie Blaise", "Fiona Bell", "Gerry O'Brien", "Tom Doonan", "Ali White", "Laura Hughes", "Eilidh Murray"]
 cast_count = 20
 +++

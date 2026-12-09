@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 524
 cast = ["Cindy Busby", "Benjamin Hollingsworth", "Kathie Lee Gifford", "Hilary Jardine", "Toby Levins", "Tom McBeath", "Annabel Kershaw", "Tom Butler", "Barclay Hope", "Candus Churchill"]
 cast_count = 15
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.28
+rating_count = 2332
 cast = ["Fantasia Barrino", "Tank", "Mason Douglas", "Eric Wiltz", "John Gray", "Hezekiah Walker", "Le'Andria Johnson", "Shirley Caesar", "Travis Cure", "Jacky Clark-Chisholm"]
 cast_count = 27
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 33465
 cast = ["Josh Gad", "Kristen Bell", "Idina Menzel", "Jonathan Groff", "Eva Bella", "Chris Williams", "John de Lancie", "Lauri Fraser", "Stevie Wermers-Skelton", "Benjamin Deters"]
 cast_count = 50
 +++

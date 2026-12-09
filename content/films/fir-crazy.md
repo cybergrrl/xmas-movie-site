@@ -18,6 +18,7 @@ runtime = 87
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 548
 cast = ["Sarah Lancaster", "Eric Johnson", "Colin Mochrie", "Gregory Ambrose Calderone", "Inga Cadranel", "Lynne Griffin", "Derek McGrath", "John Bregar", "Marqus Bobesich", "Arnold Pinnock"]
 cast_count = 29
 +++

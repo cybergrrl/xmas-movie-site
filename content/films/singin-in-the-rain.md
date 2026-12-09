@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.35
+rating_count = 717493
 cast = ["Gene Kelly", "Donald O'Connor", "Debbie Reynolds", "Jean Hagen", "Millard Mitchell", "Cyd Charisse", "Douglas Fowley", "Rita Moreno", "Mae Clarke", "Bess Flowers"]
 cast_count = 202
 +++

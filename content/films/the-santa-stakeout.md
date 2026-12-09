@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.94
+rating_count = 1079
 cast = ["Tamera Mowry-Housley", "Paul Campbell", "Joe Pantoliano", "Peter Bryant", "Tom Pickett", "Liza Huget", "David A. Kaye", "Devon Alexander", "Lindsay Winch", "Denalda Williams"]
 cast_count = 15
 +++

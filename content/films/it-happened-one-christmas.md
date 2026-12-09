@@ -18,6 +18,7 @@ runtime = 110
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.1
+rating_count = 325
 cast = ["Marlo Thomas", "Orson Welles", "Wayne Rogers", "Cloris Leachman", "Barney Martin", "Karen Carlson", "Dick O'Neill", "Doris Roberts", "Richard Dysart", "Cliff Norton"]
 cast_count = 29
 +++

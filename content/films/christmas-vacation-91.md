@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 2.88
+rating_count = 1090
 cast = ["Christian De Sica", "Massimo Boldi", "Nino Frassica", "Ezio Greggio", "Ornella Muti", "Andrea Roncato", "Alberto Sordi", "Nadia Rinaldi", "Francesco Benigno", "Connie Nielsen"]
 cast_count = 32
 +++

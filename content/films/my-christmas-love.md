@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 830
 cast = ["Meredith Hagner", "Bobby Campo", "Aaron O'Connell", "Gregory Harrison", "Megan Park", "Ben Gavin", "Jeremy Glazer", "Anne Sward", "Darren Ewing", "Houston Merrill"]
 cast_count = 17
 +++

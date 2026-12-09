@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.43
+rating_count = 429180
 cast = ["Jack Lemmon", "Shirley MacLaine", "Fred MacMurray", "Ray Walston", "Jack Kruschen", "David Lewis", "Hope Holiday", "Joan Shawlee", "Naomi Stevens", "Johnny Seven"]
 cast_count = 38
 +++

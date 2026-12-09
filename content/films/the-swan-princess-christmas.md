@@ -19,6 +19,7 @@ countries = ["India", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.54
+rating_count = 1261
 cast = ["Yuri Lowenthal", "Brian Nissen", "Catherine Parks", "David Lodge", "Joseph Medrano", "James Arrington", "G.K. Bowes", "Jennifer Miller", "Maxine Blue", "Christine Lakin"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 2.63
+rating_count = 934
 cast = ["Marcel Sabourin", "Catherine Leduc", "François Gosselin", "Guy L'Écuyer", "Roland Chenail", "Paul Hébert", "Louise Poulin-Roy", "Paul Berval", "Ernest Guimond", "Yvan Canuel"]
 cast_count = 11
 +++

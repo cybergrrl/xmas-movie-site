@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.54
+rating_count = 3221
 cast = ["Torrey DeVitto", "Chad Michael Murray", "Lolita Davidovich", "Drew Seeley", "David Quinlan", "Kimberley Shoniker", "Lanie McAuley", "Madison Smith", "Grant Show", "Geoff Gustafson"]
 cast_count = 28
 +++

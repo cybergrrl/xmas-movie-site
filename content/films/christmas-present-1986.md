@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 3.64
+rating_count = 3917
 cast = ["Carlo Delle Piane", "Diego Abatantuono", "Gianni Cavina", "Alessandro Haber", "George Eastman", "Kristina Sevieri", "Gianna Piaz", "Ferdinando Orlandi", "Patrizia Camiscioni", "Eleonora Salvadori"]
 cast_count = 14
 +++

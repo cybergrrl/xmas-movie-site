@@ -19,6 +19,7 @@ countries = ["Japan"]
 original_language = "Japanese"
 spoken_languages = ["Japanese"]
 average_rating = 3.5
+rating_count = 291
 cast = ["Masayuki Sakamoto", "Hiroshi Nagano", "Yoshihiko Inohara", "Ken Miyake", "Go Morita", "Junichi Okada", "Yuu Kashii", "Ayumi Ito", "Arata Furuta", "Leo Morimoto"]
 cast_count = 18
 +++

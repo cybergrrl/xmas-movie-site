@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.22
+rating_count = 1425421
 cast = ["Chris Pratt", "Bryce Dallas Howard", "Irrfan Khan", "Vincent D'Onofrio", "Ty Simpkins", "Nick Robinson", "Jake Johnson", "Omar Sy", "BD Wong", "Judy Greer"]
 cast_count = 53
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 2829
 cast = ["Christina Milian", "Josh Cooke", "Erin Karpluk", "Lorraine Bracco", "Luciana Carro", "Ennis Esmer", "Ron Canada", "Matt Keeslar", "Kailin See", "Christine Willes"]
 cast_count = 18
 +++

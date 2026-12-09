@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 26389
 cast = ["Brandon Maggart", "Jeffrey DeMunn", "Dianne Hull", "Andy Fenwick", "Brian Neville", "Joe Jamrog", "Wally Moran", "Gus Salud", "Ellen McElduff", "Brian Hartigan"]
 cast_count = 63
 +++

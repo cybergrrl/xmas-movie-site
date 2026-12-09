@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 391
 cast = ["Shannon Elizabeth", "Steve Byers", "Julia Lalonde", "Kyle Breitkopf", "Doug MacLeod", "Maria Ricossa", "Billy MacLellan", "Christopher Jacot", "Zack Werner", "Traci Melchor"]
 cast_count = 13
 +++

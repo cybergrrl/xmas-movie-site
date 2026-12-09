@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 565
 cast = ["Erin Krakow", "Niall Matter", "Wendie Malick", "Michael Kopsa", "P. Lynn Johnson", "Aliyah O'Brien", "Bethany Brown", "Crystal Balint", "Andrew Francis", "Nevis Unipan"]
 cast_count = 13
 +++

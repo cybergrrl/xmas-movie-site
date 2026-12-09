@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 453
 cast = ["Aimee Teegarden", "Michael Rady", "Elise Bauman", "Patricia Isaac", "Devon Alexander", "Michelle Morgan", "Michael Strickland", "Adam Hurtig", "Melissa Marie Elias", "Cassandra Potenza"]
 cast_count = 24
 +++

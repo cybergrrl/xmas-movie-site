@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.32
+rating_count = 2980
 cast = ["Gregg Berger", "Brady Bluhm", "Jim Cummings", "Scott Dreier", "Amber Hood", "Nikita Hopkins", "Tress MacNeille", "Laurie Main", "Ken Sansom", "Steven Schatzberg"]
 cast_count = 25
 +++

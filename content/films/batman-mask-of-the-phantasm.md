@@ -19,6 +19,7 @@ countries = ["United States", "South Korea", "Japan"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.07
+rating_count = 218454
 cast = ["Kevin Conroy", "Dana Delany", "Hart Bochner", "Stacy Keach", "Abe Vigoda", "Dick Miller", "John P. Ryan", "Efrem Zimbalist Jr.", "Bob Hastings", "Robert Costanzo"]
 cast_count = 23
 +++

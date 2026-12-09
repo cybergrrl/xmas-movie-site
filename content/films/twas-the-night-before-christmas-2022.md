@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.02
+rating_count = 663
 cast = ["Torrey DeVitto", "Zane Holtz", "Shawn Ahmed", "Amanda Barker", "Tanisha Thammavongsa", "Richard Waugh", "Jennie Esnard", "Ava Weiss", "Jonathan Neil Alexander", "Dave Rose"]
 cast_count = 20
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["No Language"]
 average_rating = 3.67
+rating_count = 3435
 cast = ["Stan Laurel", "Oliver Hardy", "James Finlayson", "Tiny Sandford", "Charlie Hall", "Retta Palmer", "Lyle Tayo"]
 cast_count = 7
 +++

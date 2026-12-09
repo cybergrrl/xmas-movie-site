@@ -19,6 +19,7 @@ countries = ["Belgium"]
 original_language = "Dutch; Flemish"
 spoken_languages = ["Dutch; Flemish"]
 average_rating = 2.39
+rating_count = 4926
 cast = ["Jan Decleir", "Mo Bakker", "Bracha van Doesburgh", "Renée Soutendijk", "Amber Metdepenningen", "Bert Haelvoet", "Pommelien Thijs", "Stefaan Degand", "Eva van der Gucht", "Josje Huisman"]
 cast_count = 19
 +++

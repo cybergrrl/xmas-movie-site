@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 470
 cast = ["Catherine Bell", "Victor Webster", "Matreya Fedor", "Anthony Konechny", "Chiara Zanni", "Chanelle Peloso", "Kelly-Ruth Mercier", "Devielle Johnson", "Aliyah O'Brien", "Noel Johansen"]
 cast_count = 15
 +++

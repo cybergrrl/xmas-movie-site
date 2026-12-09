@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 651
 cast = ["Torrey DeVitto", "Dylan Bruce", "Patrick Duffy", "Giles Panton", "Matthew James Dowden", "Karen Holness", "Jarod Joseph", "Tara Wilson", "Tristan Shire", "Jesse Moss"]
 cast_count = 19
 +++

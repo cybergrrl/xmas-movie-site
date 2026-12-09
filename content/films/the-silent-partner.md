@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.79
+rating_count = 22475
 cast = ["Elliott Gould", "Christopher Plummer", "Susannah York", "Céline Lomez", "Michael Kirby", "Ken Pogue", "John Candy", "Gail Dahms-Bonine", "Michael Donaghue", "Sean Sullivan"]
 cast_count = 29
 +++

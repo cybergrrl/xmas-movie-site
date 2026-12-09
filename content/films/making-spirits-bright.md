@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.96
+rating_count = 383
 cast = ["Taylor Cole", "Carlo Marks", "Garry Chalk", "Eileen Pedde", "John Cassini", "Marlee Walchuk", "Christina Sicoli", "Sarah Surh", "Jaden Oehr", "Brody Busch"]
 cast_count = 12
 +++

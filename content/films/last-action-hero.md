@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.44
+rating_count = 135143
 cast = ["Arnold Schwarzenegger", "Austin O'Brien", "Bridgette Wilson", "F. Murray Abraham", "Art Carney", "Charles Dance", "Frank McRae", "Tom Noonan", "Robert Prosky", "Anthony Quinn"]
 cast_count = 65
 +++

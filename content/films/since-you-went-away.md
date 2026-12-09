@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.57
+rating_count = 2609
 cast = ["Claudette Colbert", "Jennifer Jones", "Joseph Cotten", "Shirley Temple", "Monty Woolley", "Lionel Barrymore", "Robert Walker", "Hattie McDaniel", "Agnes Moorehead", "Alla Nazimova"]
 cast_count = 36
 +++

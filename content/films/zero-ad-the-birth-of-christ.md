@@ -19,6 +19,7 @@ countries = ["United States", "Morocco"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.71
+rating_count = 629
 cast = ["Deva Cassel", "Jamie Ward", "Jim Caviezel", "Sam Worthington", "Ben Mendelsohn", "Gael García Bernal", "James Oliver Wheatley", "Yahya Mahayni", "Marco Khan", "Valentina Kamenova"]
 cast_count = 13
 +++

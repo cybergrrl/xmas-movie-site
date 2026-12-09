@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 2.57
+rating_count = 1893
 cast = ["Jacob Isaac Peterson", "Chris Diamantopoulos", "Erica Cerra", "Hunter Dillon", "Gracen Newton", "Jude Zarzaur", "Fred Armisen", "Beau Bridges", "Raji Ahsan", "Krizia Bajos"]
 cast_count = 51
 +++

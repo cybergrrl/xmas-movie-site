@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 211
 cast = ["Lyndie Greenwood", "Brooks Darnell", "Holly Robinson Peete", "Darlene Cooke", "Jennifer de Lucia", "Rothaford Gray", "Stephanie Herrera", "Jennie Esnard", "Charlotte Plummer", "Jason Verma"]
 cast_count = 13
 +++

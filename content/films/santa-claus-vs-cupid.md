@@ -18,6 +18,7 @@ runtime = 16
 countries = ["United States"]
 original_language = "English"
 average_rating = 2.98
+rating_count = 200
 cast = ["Raymond McKee", "Billy Casey", "Guido Colucci", "Edith Wright", "Mabel Dwight", "Gladys Gane", "Florence Stover", "Grace Morrissey", "Margery Bonney Erskine"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.64
+rating_count = 214442
 cast = ["Adam Sandler", "Al Pacino", "Katie Holmes", "Elodie Tougne", "Rohan Chand", "Eugenio Derbez", "David Spade", "Nick Swardson", "Tim Meadows", "Allen Covert"]
 cast_count = 145
 +++

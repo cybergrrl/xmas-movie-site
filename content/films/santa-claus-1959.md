@@ -19,6 +19,7 @@ countries = ["Mexico"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 2.28
+rating_count = 5452
 cast = ["José Elías Moreno", "Cesáreo Quezadas 'Pulgarcito'", "José Luis Aguirre", "Armando Arriola", "Lupita Quezadas", "Antonio Díaz Conde hijo", "Nora Veryán", "Ángel Di Stefani"]
 cast_count = 8
 +++

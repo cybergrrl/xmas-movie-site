@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 1138
 cast = ["Tammin Sursok", "Brant Daugherty", "Kathleen Elizabeth Monteleone", "Ari Brand", "Elizabeth Keifer", "Willie C. Carpenter", "Brian McCarthy", "Denis Ooi", "Ricardo Alzate", "Bekah Zornosa"]
 cast_count = 29
 +++

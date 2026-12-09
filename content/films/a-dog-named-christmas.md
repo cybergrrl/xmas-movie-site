@@ -18,6 +18,7 @@ runtime = 95
 countries = ["United States"]
 original_language = "English"
 average_rating = 3.33
+rating_count = 1049
 cast = ["Bruce Greenwood", "Linda Emond", "Noel Fisher", "Ken Pogue", "Carrie Ruscheinsky", "Sonja Bennett", "Carrie Genzel", "Trenna Keating", "Christopher DeLisle", "Josh A. Young"]
 cast_count = 16
 +++

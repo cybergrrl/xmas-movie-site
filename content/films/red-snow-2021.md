@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 2238
 cast = ["Dennice Cisneros", "Nico Bellamy", "Laura Kennon", "Vernon Wells", "Alan Silva", "Edward Ewell", "Olivia Pintz", "Nancy Martínez Soto", "Chris O'Meara", "Tristin Reid"]
 cast_count = 11
 +++

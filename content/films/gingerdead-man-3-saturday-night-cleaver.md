@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.07
+rating_count = 2648
 cast = ["William Butler", "Paris Wagner", "Jacqui Holland", "Robin Sydney", "Mike Manning", "Jean Louise O'Sullivan", "Peter Stickles", "Junie Hoang", "Caley Chase", "Bogdan Szumilas"]
 cast_count = 18
 +++

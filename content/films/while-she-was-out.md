@@ -19,6 +19,7 @@ countries = ["Canada", "United States", "United Kingdom"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 2.47
+rating_count = 2416
 cast = ["Kim Basinger", "Lukas Haas", "Craig Sheffer", "Luke Gair", "Leonard Wu", "Luis Chávez", "Rachel Hayward", "Jamie Starr", "Alana Husband", "Katie Messina"]
 cast_count = 19
 +++

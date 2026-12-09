@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 2.87
+rating_count = 582
 cast = ["Rachel Boston", "Paul Greene", "Beau Bridges", "Allison Hossack", "Bill Lake", "Ehren Kassam", "Andrew Moodie", "Jill Frappier", "Liisa Repo-Martell", "Jeff Geddis"]
 cast_count = 19
 +++

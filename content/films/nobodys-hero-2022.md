@@ -19,6 +19,7 @@ countries = ["France", "Belgium"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.47
+rating_count = 4693
 cast = ["Jean-Charles Clichet", "Noémie Lvovsky", "Iliès Kadri", "Michel Masiero", "Doria Tillier", "Renaud Rutten", "Philippe Fretun", "Farida Rahouadj", "Miveck Packa", "Yves-Robert Viala"]
 cast_count = 13
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.4
+rating_count = 6915
 cast = ["Odette Annable", "Dave Annable", "Charles Michael Davis", "Alphonso McAuley", "Sheryl Lee Ralph", "Marsha Mason", "Sherman Tsang", "Tina Jung", "Stacey McGunnigle", "Brittany Bristow"]
 cast_count = 23
 +++

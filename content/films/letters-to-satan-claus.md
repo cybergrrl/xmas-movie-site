@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 894
 cast = ["Karen Knox", "Jessica Clement", "Joseph Cannata", "Alex Harrouch", "Michael Xavier", "Perrie Voss", "Franco Lo Presti", "Rashaana Cumberbatch", "Miriam McDonald", "Daniel Kash"]
 cast_count = 22
 +++

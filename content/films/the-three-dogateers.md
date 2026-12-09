@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 347
 cast = ["Dean Cain", "Richard Riehle", "Bill Oberst Jr.", "Rodney Kageyama", "Jesse Baget", "Danielle Judovits", "Andrea Monier", "Anthony Fanelli", "William V. Crouch", "Sabrina Gomez"]
 cast_count = 18
 +++

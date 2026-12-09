@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.69
+rating_count = 1731
 cast = ["Joan Crawford", "Robert Montgomery", "Nils Asther", "Lewis Stone", "May Robson", "Louise Closser Hale", "Emma Dunn", "Walter Walker", "William Pawley", "Sidney Bracey"]
 cast_count = 17
 +++

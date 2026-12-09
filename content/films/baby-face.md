@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.72
+rating_count = 21420
 cast = ["Barbara Stanwyck", "George Brent", "Donald Cook", "Alphonse Ethier", "Henry Kolker", "Margaret Lindsay", "Arthur Hohl", "John Wayne", "Robert Barrat", "Douglass Dumbrille"]
 cast_count = 43
 +++

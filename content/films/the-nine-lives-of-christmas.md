@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 2767
 cast = ["Brandon Routh", "Kimberley Sustad", "Chelsea Hobbs", "Gregory Harrison", "Alison Araya", "Dalias Blake", "Sean Tyson", "Stephanie Bennett", "Carey Feehan", "Jarrett Knowles"]
 cast_count = 22
 +++

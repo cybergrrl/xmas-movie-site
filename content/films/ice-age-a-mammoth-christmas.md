@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.76
+rating_count = 13292
 cast = ["Ray Romano", "John Leguizamo", "Denis Leary", "Seann William Scott", "Josh Peck", "Queen Latifah", "Ciara Bravo", "Billy Gardell", "T.J. Miller", "Judah Friedlander"]
 cast_count = 12
 +++

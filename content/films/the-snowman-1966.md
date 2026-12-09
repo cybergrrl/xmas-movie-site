@@ -19,4 +19,5 @@ countries = ["Czechoslovakia"]
 original_language = "Czech"
 spoken_languages = ["No Language"]
 average_rating = 3.54
+rating_count = 294
 +++

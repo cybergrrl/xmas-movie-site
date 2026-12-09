@@ -19,6 +19,7 @@ countries = ["Belgium", "Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.71
+rating_count = 1457
 cast = ["Rachel Skarsten", "Dan Jeannotte", "Greta Scacchi", "Toussaint Meghie", "Katie Sheridan", "Martin Swabey", "Isabelle Wilson", "Phoenix Laroche", "Jarreth J. Merz", "Richard Wells"]
 cast_count = 16
 +++

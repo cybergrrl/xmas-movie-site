@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 354
 cast = ["Shannen Doherty", "Ty Olsson", "Conrad Coates", "Stefanie von Pfetten", "Sonya Salomaa", "David James Lewis", "Michael P. Northey", "Josh Hayden", "Natasha Calis", "Donna White"]
 cast_count = 27
 +++

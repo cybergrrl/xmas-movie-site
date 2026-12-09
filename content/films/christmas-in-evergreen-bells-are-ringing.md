@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 511
 cast = ["Holly Robinson Peete", "Colin Lawrence", "Rukiya Bernard", "Antonio Cayonne", "Barbara Niven", "Ashley Williams", "Chris Cope", "Marci T. House", "Marlon Kazadi", "Malcolm Stewart"]
 cast_count = 18
 +++

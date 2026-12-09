@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.56
+rating_count = 1283
 cast = ["Brant Daugherty", "Clare Bowen", "Sebastian Stewart", "William MacDonald", "Matt Clarke", "Karen Kruper", "Lillian Doucet-Roche", "Greg Kean", "Preston James Rocha", "William MacDonald"]
 cast_count = 13
 +++

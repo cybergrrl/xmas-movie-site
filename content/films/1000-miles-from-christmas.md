@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 2.58
+rating_count = 2757
 cast = ["Tamar Novas", "Andrea Ros", "Peter Vives", "Verónica Forqué", "Mar del Hoyo", "Raúl Jiménez", "Fermí Reixach", "Macarena Sanz", "Santi Ugalde", "Karim E. Cobeña"]
 cast_count = 33
 +++

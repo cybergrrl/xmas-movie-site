@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 1008
 cast = ["Jill Wagner", "Wes Brown", "Tiera Skovbye", "Chelsey Reist", "Marci T. House", "Jim Thorburn", "P. Lynn Johnson", "Chris Gauthier", "Barclay Hope", "Amélie Eve"]
 cast_count = 17
 +++

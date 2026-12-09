@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.77
+rating_count = 841
 cast = ["Kelley Jakle", "Jake Epstein", "Cory Lee", "Jon McLaren", "Damien Doepping", "Xavier Sotelo", "Theresa Tova", "Michael Gordin Shore", "River Waterstone", "Maya Hanna"]
 cast_count = 17
 +++

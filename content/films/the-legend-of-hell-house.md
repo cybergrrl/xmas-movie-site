@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.32
+rating_count = 16258
 cast = ["Pamela Franklin", "Roddy McDowall", "Clive Revill", "Gayle Hunnicutt", "Roland Culver", "Peter Bowles", "Michael Gough"]
 cast_count = 7
 +++

@@ -19,6 +19,7 @@ countries = ["Soviet Union"]
 original_language = "Russian"
 spoken_languages = ["Russian"]
 average_rating = 3.8
+rating_count = 14749
 cast = ["Andrey Myagkov", "Barbara Brylska", "Yury Yakovlev", "Alexander Shirvindt", "Georgi Burkov", "Aleksandr Belyavskiy", "Liya Akhedzhakova", "Valentina Talyzina", "Lyubov Dobrzhanskaya", "Lyubov Sokolova"]
 cast_count = 19
 +++

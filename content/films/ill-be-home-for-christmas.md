@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 22737
 cast = ["Jonathan Taylor Thomas", "Jessica Biel", "Adam LaVorgna", "Gary Cole", "Eve Gordon", "Lauren Maltby", "Andrew Lauer", "Sean O'Bryan", "Lesley Boone", "Amzie Strickland"]
 cast_count = 53
 +++

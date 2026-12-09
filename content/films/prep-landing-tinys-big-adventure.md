@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 1303
 cast = ["Sarah Chalke"]
 cast_count = 1
 +++

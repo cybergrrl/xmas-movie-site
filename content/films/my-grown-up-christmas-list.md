@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 494
 cast = ["Kayla Wallace", "Kevin McGarry", "Lindsay Merrithew", "Susan Hamann", "James M. Jenkinson", "Cory Lee", "Colton Royce", "Andrew Ball", "Tonjha Richardson", "John Koensgen"]
 cast_count = 11
 +++

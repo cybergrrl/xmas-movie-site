@@ -19,6 +19,7 @@ countries = ["Belgium", "France", "Luxembourg"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.09
+rating_count = 22811
 cast = ["Laurent Lucas", "Jackie Berroyer", "Jean-Luc Couchard", "Philippe Nahon", "Philippe Grand'Henry", "Jo Prestia", "Marc Lefebvre", "Alfred David", "Alain Delaunois", "Brigitte Lahaie"]
 cast_count = 15
 +++

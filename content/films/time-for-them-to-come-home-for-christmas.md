@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 633
 cast = ["Jessy Schram", "Brendan Penny", "Lochlyn Munro", "Brendon Zub", "Lisa Durupt", "April Telek", "Agnes Tong", "Alix West Lefler", "Paula Giroday", "Drew Henderson"]
 cast_count = 19
 +++

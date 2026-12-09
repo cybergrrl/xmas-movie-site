@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.18
+rating_count = 439
 cast = ["Jeni Ross", "Tara Yelland", "Ron Lea", "Jennifer Gibson", "Markian Tarasiuk", "Jodi Larratt", "Doug Murray", "Krista Jang", "Sean Tucker", "Julia Scarlett Dan"]
 cast_count = 12
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 684
 cast = ["Ashley Newbrough", "Marcus Rosner", "Natalie Lisinska", "Eman Ayaz", "Ray Galletti", "Varun Saranga", "Peter MacNeill", "Scott Ryan Yamamura", "Nathaniel Wainman", "Asher Waxman"]
 cast_count = 13
 +++

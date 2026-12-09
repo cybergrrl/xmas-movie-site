@@ -18,6 +18,7 @@ runtime = 86
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.56
+rating_count = 5422
 cast = ["AnnaSophia Robb", "Mia Farrow", "Olivia Ballantyne", "Kelsey Lewis", "Jordan Bridges", "Rebecca Mader", "Keir Gilchrist", "Bruce Gooch", "Donna Goodhand"]
 cast_count = 9
 +++

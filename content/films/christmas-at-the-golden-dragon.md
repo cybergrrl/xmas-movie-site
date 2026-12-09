@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.82
+rating_count = 970
 cast = ["Kara Wang", "Osric Chau", "Antonio Cupo", "Barbara Niven", "Zak Santiago", "Sara Canning", "Genevieve Buechner", "Markian Tarasiuk", "Mila Jones", "Robyn Bradley"]
 cast_count = 20
 +++

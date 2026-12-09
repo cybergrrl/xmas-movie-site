@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 2.7
+rating_count = 2204
 cast = ["Christian De Sica", "Michelle Hunziker", "Sabrina Ferilli", "Massimo Ghini", "Alessandro Gassmann", "Gianmarco Tognazzi", "Paolo Conticini", "Vittorio Emanuele Propizio", "Michela Quattrociocche", "Rossano Rubicondi"]
 cast_count = 28
 +++

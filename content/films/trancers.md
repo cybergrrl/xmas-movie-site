@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 3.16
+rating_count = 14052
 cast = ["Tim Thomerson", "Helen Hunt", "Biff Manard", "Michael Stefani", "Art LaFleur", "Telma Hopkins", "Richard Herd", "Anne Seymour", "Miguel Fernandes", "Pete Schrum"]
 cast_count = 24
 +++

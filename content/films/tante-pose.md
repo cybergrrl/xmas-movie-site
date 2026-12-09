@@ -19,6 +19,7 @@ countries = ["Norway"]
 original_language = "Norwegian"
 spoken_languages = ["Norwegian"]
 average_rating = 3.33
+rating_count = 294
 cast = ["Einar Vaage", "Miriam Neels-Hansson", "Nøste Schwab", "Eva Lunde", "Ellen Nicola", "S. Stenfeldt Foss", "Beth Birkedal", "Hans Bille", "Henny Skjønberg", "Knut Wigert"]
 cast_count = 19
 +++

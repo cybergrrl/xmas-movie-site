@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.76
+rating_count = 54024
 cast = ["Imogen Poots", "Aleyse Shannon", "Lily Donoghue", "Brittany O'Grady", "Caleb Eberhardt", "Cary Elwes", "Simon Mead", "Madeleine Adams", "Nathalie Morris", "Ben Black"]
 cast_count = 15
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.27
+rating_count = 69860
 cast = ["Bridgit Mendler", "Leigh-Allyn Baker", "Jason Dolley", "Eric Allan Kramer", "Bradley Steven Perry", "Mia Talerico", "Debra Monk", "Michael Kagan", "Abbie Cobb", "Pamela Dunlap"]
 cast_count = 34
 +++

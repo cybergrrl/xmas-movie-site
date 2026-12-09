@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.66
+rating_count = 380
 cast = ["Vivica A. Fox", "Jessica Morris", "Kristoff St. John", "Rib Hillis", "Cristine Prosperi", "Reece Frith", "Jason Cook", "Corin Nemec", "Jared Scott", "Gina Hirazumi"]
 cast_count = 22
 +++

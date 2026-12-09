@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Portuguese"]
 average_rating = 3.04
+rating_count = 14483
 cast = ["Ben Stiller", "Chris Rock", "David Schwimmer", "Jada Pinkett Smith", "Cedric the Entertainer", "Andy Richter", "Carl Reiner", "Nina Dobrev", "Danny Jacobs", "Tom McGrath"]
 cast_count = 16
 +++

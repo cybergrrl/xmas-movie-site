@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Hungarian", "English", "Spanish"]
 average_rating = 2.56
+rating_count = 390
 cast = ["Jerry O'Connell", "Jennifer Love Hewitt", "Rob Schneider", "Danny Trejo", "Malcolm McDowell", "Keith David", "Dolph Lundgren", "Tyler Hollinger", "Isadora Swann", "Nicholas Turturro"]
 cast_count = 27
 +++

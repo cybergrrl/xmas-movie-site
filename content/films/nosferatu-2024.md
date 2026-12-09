@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "German", "Latin", "Romanian", "Russian"]
 average_rating = 3.65
+rating_count = 2827474
 cast = ["Lily-Rose Depp", "Nicholas Hoult", "Bill Skarsgård", "Aaron Taylor-Johnson", "Willem Dafoe", "Emma Corrin", "Ralph Ineson", "Simon McBurney", "Adéla Hesová", "Milena Konstantinova"]
 cast_count = 36
 +++

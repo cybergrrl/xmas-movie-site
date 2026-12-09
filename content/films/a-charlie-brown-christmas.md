@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.28
+rating_count = 222616
 cast = ["Peter Robbins", "Christopher Shea", "Tracy Stratford", "Cathy Steinberg", "Chris Doran", "Sally Dryer", "Ann Altieri", "Geoffrey Ornstein", "Karen Mendelson", "Bill Melendez"]
 cast_count = 10
 +++

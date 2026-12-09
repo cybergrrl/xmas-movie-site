@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.18
+rating_count = 1942
 cast = ["Brooke Burns", "Henry Winkler", "Warren Christie", "Connor Christopher Levins", "Woody Jeffreys", "Serge Houde", "Rebecca Toolan", "Michael Roberds", "Rukiya Bernard", "Jennifer Clement"]
 cast_count = 18
 +++

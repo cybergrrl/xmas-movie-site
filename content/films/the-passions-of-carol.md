@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.24
+rating_count = 392
 cast = ["Mary Stuart", "Kim Pope", "Jamie Gillis", "Arturo Millhouse", "Kevin Andre", "Shaun Costello", "Susan Sloan", "Day Jason", "Toni Scott", "Marc Stevens"]
 cast_count = 14
 +++

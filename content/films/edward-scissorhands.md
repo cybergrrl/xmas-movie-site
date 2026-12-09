@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.91
+rating_count = 1944091
 cast = ["Johnny Depp", "Winona Ryder", "Dianne Wiest", "Anthony Michael Hall", "Kathy Baker", "Robert Oliveri", "Conchata Ferrell", "Caroline Aaron", "Dick Anthony Williams", "O-Lan Jones"]
 cast_count = 68
 +++

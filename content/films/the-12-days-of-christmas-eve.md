@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.65
+rating_count = 1522
 cast = ["Kelsey Grammer", "Spencer Grammer", "Mitch Poulos", "Uschi Umscheid", "Mark Jacobson", "Diana Toshiko", "Stewart Scott", "Daym Drops", "Lisa Gorlitsky", "Alvin Keith"]
 cast_count = 28
 +++

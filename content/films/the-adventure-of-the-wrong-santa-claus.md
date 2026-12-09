@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["No Language"]
 average_rating = 3.11
+rating_count = 278
 cast = ["Barry O'Moore", "Julian Reed", "Richard Neill", "Bliss Milford", "Kenneth Lawlor", "Edith Peters", "Kathleen Coughlin", "John Sturgeon", "Elsie MacLeod"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.04
+rating_count = 304
 cast = ["David Pevsner", "Tim Kazurinsky", "Rusty Schwimmer", "Bruce Vilanch", "Megan Cavanagh", "Richard Ganoung", "David Shae", "Ronnie Kroell", "Drew Anderson", "Nicholas Bailey"]
 cast_count = 29
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.49
+rating_count = 88128
 cast = ["Darby Camp", "Kurt Russell", "Goldie Hawn", "Jahzir Bruno", "Julian Dennison", "Judah Lewis", "Darlene Love", "Tyrese Gibson", "Sunny Suljic", "Kimberly Williams-Paisley"]
 cast_count = 40
 +++

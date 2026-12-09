@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.17
+rating_count = 580
 cast = ["Tom Kenny", "Bill Fagerbakke", "Rodger Bumpass", "Clancy Brown", "Mr. Lawrence", "Dee Bradley Baker", "Lewis Black", "Danny Giovannini", "Crissy Guerrero", "Sirena Irwin"]
 cast_count = 11
 +++

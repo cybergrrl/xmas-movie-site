@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Portuguese"]
 average_rating = 2.5
+rating_count = 4351
 cast = ["Winslow Fegley", "Danny Glover", "Camila Rodriguez", "Anthony John Joo", "Imogen Cohen", "Clara Stack", "Ayden Elijah", "Madilyn Kellam", "Deric McCabe", "Derek Theler"]
 cast_count = 22
 +++

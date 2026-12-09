@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.5
+rating_count = 1456
 cast = ["Danica McKellar", "Dolly Parton", "Niall Matter", "Yan-Kay Crystal Lowe", "Jason Cermak", "Sarah Strange", "Zoë Noelle Baker", "Christine Cattell", "Garwin Sanford", "Pauline Egan"]
 cast_count = 23
 +++

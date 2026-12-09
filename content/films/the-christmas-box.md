@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.23
+rating_count = 258
 cast = ["Richard Thomas", "Maureen O'Hara", "Annette O'Toole", "Kelsey Mulrooney", "Robert Curtis Brown", "Michael Ensign", "Greg Brouwer", "Nicole Forester", "Lily Gibson"]
 cast_count = 9
 +++

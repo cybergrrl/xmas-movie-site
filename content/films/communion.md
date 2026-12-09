@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.93
+rating_count = 13981
 cast = ["Christopher Walken", "Lindsay Crouse", "Frances Sternhagen", "Andreas Katsulas", "Terri Hanauer", "Joel Carlson", "John Dennis Johnston", "DeeDee Rescher", "Aileen Fitzpatrick", "R.J. Miller"]
 cast_count = 26
 +++

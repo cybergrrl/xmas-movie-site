@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.13
+rating_count = 16509
 cast = ["Steve Whitmire", "Dave Goelz", "Bill Barretta", "Eric Jacobson", "David Arquette", "Joan Cusack", "Matthew Lillard", "William H. Macy", "Whoopi Goldberg", "Carson Daly"]
 cast_count = 46
 +++

@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.57
+rating_count = 10662
 cast = ["Edmund Purdom", "Alan Lake", "Belinda Mayne", "Gerry Sundquist", "Mark Jones", "Kelly Baker", "Caroline Munro", "Kevin Lloyd", "Wendy Danvers", "Nicholas Donnelly"]
 cast_count = 26
 +++

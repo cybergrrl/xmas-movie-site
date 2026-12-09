@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.82
+rating_count = 87257
 cast = ["Maureen O'Hara", "John Payne", "Edmund Gwenn", "Gene Lockhart", "Natalie Wood", "Porter Hall", "William Frawley", "Jerome Cowan", "Philip Tonge", "James Seay"]
 cast_count = 66
 +++

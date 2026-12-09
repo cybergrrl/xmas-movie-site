@@ -19,6 +19,7 @@ countries = ["Norway"]
 original_language = "Norwegian"
 spoken_languages = ["Norwegian"]
 average_rating = 2.59
+rating_count = 894
 cast = ["Stig Henrik Hoff", "Sondre Krogtoft Larsen", "Truls Svendsen", "Marte Sæteren", "Jørgen Langhelle", "Julia Schacht", "Frank Kjosås", "Thomas Felberg", "Sigmund Sæverud", "Haddy Jallow"]
 cast_count = 48
 +++

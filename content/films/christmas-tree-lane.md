@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.85
+rating_count = 745
 cast = ["Alicia Witt", "Andrew W. Walker", "Shannon Engemann", "Briana Price", "Paul Anthony McLean", "Aubrey Reynolds", "Matthew Bellows", "Malaika Guttoh", "Drake Hogestyn", "Bec Doyle"]
 cast_count = 26
 +++

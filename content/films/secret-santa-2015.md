@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.51
+rating_count = 1102
 cast = ["Annette Wozniak", "Geoff Almond", "Keegan Chambers", "Brent Baird", "Nicole Kawalez", "Tony Nash", "Matthew Chisholm", "Astrida Auza", "Alexandra Simpson", "Andre Becker"]
 cast_count = 13
 +++

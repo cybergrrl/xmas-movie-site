@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.21
+rating_count = 8011
 cast = ["Pinto Colvig", "Allan Watson", "Delos Jewkes", "Walt Disney", "Harriette Haddon"]
 cast_count = 5
 +++

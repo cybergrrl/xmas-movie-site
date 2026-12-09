@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 3.48
+rating_count = 7544
 cast = ["Franco Nero", "Silvia Monti", "Wolfgang Preiss", "Edmund Purdom", "Rossella Falk", "Renato Romano", "Guido Alberti", "Luciano Bartoli", "Agostina Belli", "Maurizio Bonuglia"]
 cast_count = 22
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 18306
 cast = ["Jim Varney", "Oliver Clark", "Noelle Parker", "Gailard Sartain", "Billie Bird", "Bill Byrge", "Douglas Seale", "Robert Lesser", "Key Howard", "Jack Swanson"]
 cast_count = 46
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 496
 cast = ["Alexander Nunez", "Nicolas Grimes", "Matia Jackett", "Zion Forrest Lee", "Jordan Kronis", "Christian Potenza", "Samantha Espie", "Kerry-Lee Finkle", "Chris Handfield", "Brad Austin"]
 cast_count = 16
 +++

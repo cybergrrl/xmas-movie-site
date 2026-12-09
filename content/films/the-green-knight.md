@@ -19,6 +19,7 @@ countries = ["Canada", "Ireland", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.68
+rating_count = 603149
 cast = ["Dev Patel", "Alicia Vikander", "Joel Edgerton", "Sarita Choudhury", "Sean Harris", "Kate Dickie", "Barry Keoghan", "Erin Kellyman", "Ralph Ineson", "Emilie Hetland"]
 cast_count = 42
 +++

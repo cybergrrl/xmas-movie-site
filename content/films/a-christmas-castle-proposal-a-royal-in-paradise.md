@@ -19,6 +19,7 @@ countries = ["Australia"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.65
+rating_count = 859
 cast = ["Rhiannon Fish", "Mitchell Bourke", "Andrea Moor", "Kym Jackson", "David Hooley", "Dirk Hunter", "Cara McCarthy", "Andrew Buchanan", "Claire Weller Price", "Andrew Brown"]
 cast_count = 10
 +++

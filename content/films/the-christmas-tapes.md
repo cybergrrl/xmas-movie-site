@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 809
 cast = ["Dave Sheridan", "Greg Sestero", "Vernon Wells", "Lori Richardson", "Todd Lubitsch", "Ruby Setnik", "Caleb Lush", "Devin Valdez", "Louise Harding", "Romulo Reyes"]
 cast_count = 18
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.16
+rating_count = 837
 cast = ["Catherine Bell", "Chris Potter", "Catherine Disher", "Peter MacNeill", "Matthew Knight", "Hannah Endicott-Douglas", "Elizabeth Lennie", "Noah Cappe", "Paul Miller", "Laura Bertram"]
 cast_count = 13
 +++

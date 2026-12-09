@@ -17,6 +17,7 @@ director = "Rhonda Baraka"
 runtime = 86
 original_language = "English"
 average_rating = 1.99
+rating_count = 1379
 cast = ["Joey Graziadei", "Jamie Chung", "Danielle LaRoach", "Johann Fitch", "Brian Childers", "Vickie Eng", "Joseph Steven Yang", "Milly Figuereo", "Denise Lecce", "Nichelle Hines"]
 cast_count = 11
 +++

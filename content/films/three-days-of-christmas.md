@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 3.49
+rating_count = 550
 cast = ["Victoria Abril", "Elena Anaya", "Nerea Barros", "Verónica Echegui", "Verónica Forqué", "Charo López", "Ángela Molina", "Anna Moliner", "David Solans", "Carla Tous"]
 cast_count = 16
 +++

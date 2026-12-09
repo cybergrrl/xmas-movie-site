@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.76
+rating_count = 5756
 cast = ["John Paul Tremblay", "Robb Wells", "Mike Smith", "John Dunsworth", "Patrick Roach", "Lucy Decoutere", "Sarah Dunsworth", "Cory Bowles", "Michael Jackson", "Jonathan Torrens"]
 cast_count = 13
 +++

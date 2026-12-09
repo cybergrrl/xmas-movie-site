@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "French"]
 average_rating = 2.67
+rating_count = 1320
 cast = ["Catherine Haena Kim", "Raymond Ablack", "Paul Sun-Hyung Lee", "Karn Kalra", "Jon McLaren", "Ish Morris", "Jordan Kronis", "Jenna Katz", "Susan Hanson", "Graham Parkhurst"]
 cast_count = 17
 +++

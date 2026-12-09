@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.06
+rating_count = 506
 cast = ["Aleks Paunovic", "Lee Majdoub", "Lisa Durupt", "Richard Harmon", "Gigi Saul Guerrero", "Kyle Cassie", "Geoff Gustafson", "Beverley Elliott", "Johannah Newmarch", "Jett Klyne"]
 cast_count = 16
 +++

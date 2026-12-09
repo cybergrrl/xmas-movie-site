@@ -19,6 +19,7 @@ countries = ["Canada", "United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.42
+rating_count = 26554
 cast = ["Billy Bob Thornton", "Kathy Bates", "Tony Cox", "Christina Hendricks", "Brett Kelly", "Ryan Hansen", "Jenny Zigrino", "Jeff Skowron", "Cristina Rosato", "Mike Starr"]
 cast_count = 63
 +++

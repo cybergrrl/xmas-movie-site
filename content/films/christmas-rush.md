@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 2.99
+rating_count = 418
 cast = ["Dean Cain", "Erika Eleniak", "Eric Roberts", "Brooke Palsson", "David Brown", "Roman Podhora", "Richard Yearwood", "Bernard Browne", "Santino Buda", "Aleks Paunovic"]
 cast_count = 35
 +++

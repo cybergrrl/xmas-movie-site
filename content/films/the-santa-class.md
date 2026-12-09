@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.12
+rating_count = 1154
 cast = ["Kimberley Sustad", "Benjamin Ayres", "Trevor Lerner", "Lindsay Winch", "Eric Pollins", "Sheila Tyson", "Peter Kelamis", "Alessandro Miro", "Graeme McComb", "Ryan Beil"]
 cast_count = 18
 +++

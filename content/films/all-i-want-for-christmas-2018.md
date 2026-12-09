@@ -19,6 +19,7 @@ countries = ["Denmark"]
 original_language = "Danish"
 spoken_languages = ["Danish"]
 average_rating = 3.09
+rating_count = 384
 cast = ["Martin Buch", "Mia Lyhne", "Mette Agnete Horn", "Nicolaj Kopernikus", "Ulf Pilgaard", "Kristian Halken", "Ella Testa Kusk", "Peter Sejer Winther", "Anders Brink Madsen", "Peter Gantzler"]
 cast_count = 13
 +++

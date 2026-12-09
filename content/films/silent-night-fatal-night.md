@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 208
 cast = ["Alex Camacho", "Matthew Pohlkamp", "Hailey Rutledge", "Gregory Niebel", "Brice Griffin", "Ayanna S. Flemings", "Robert Hawkey", "Angela Barber", "Jeanette Schock", "Talia Asseraf"]
 cast_count = 10
 +++

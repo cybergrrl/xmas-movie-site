@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.88
+rating_count = 1008
 cast = ["Alison Sweeney", "Marc Blucas", "Ian Collins", "Nicole Oliver", "Jillian Walchuck", "Matthew James Dowden", "Jay Brazeau", "Kayla Heller", "Kat Ruston", "Claire Smithies"]
 cast_count = 11
 +++

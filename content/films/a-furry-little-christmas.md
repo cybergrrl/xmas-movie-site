@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 391
 cast = ["Kristi Murdock", "Jonathan Stoddard", "Teeshay Shah", "Michael Swan", "Pono Say", "Amie Dasher", "Steven L. Warner", "Theresa Lang"]
 cast_count = 8
 +++

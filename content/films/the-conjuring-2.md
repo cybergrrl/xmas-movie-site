@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.49
+rating_count = 1146070
 cast = ["Vera Farmiga", "Patrick Wilson", "Madison Wolfe", "Frances O'Connor", "Lauren Esposito", "Benjamin Haigh", "Patrick McAuley", "Sterling Jerins", "Bonnie Aarons", "Simon McBurney"]
 cast_count = 32
 +++

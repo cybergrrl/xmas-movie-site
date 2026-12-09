@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.34
+rating_count = 740
 cast = ["Errol Flynn", "Eleanor Parker", "Lucile Watson", "S.Z. Sakall", "Forrest Tucker", "Donald Woods", "Peggy Knudsen", "Tom D'Andrea", "Hattie McDaniel", "Patti Brady"]
 cast_count = 33
 +++

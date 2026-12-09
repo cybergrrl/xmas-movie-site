@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 468
 cast = ["Maria Thayer", "Sam Page", "Randy J. Goodwin", "Vivica A. Fox", "Ryan Bittle", "Nay Nay Kirby", "Matt Winston", "Lucy Loken", "Peter Jason", "Daniel Weaver"]
 cast_count = 22
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.42
+rating_count = 38318
 cast = ["Wayne Allwine", "Tony Anselmo", "Bill Farmer", "Jim Cummings", "Tress MacNeille", "Jeff Bennett", "Jason Marsden", "Chuck McCann", "Clive Revill", "Russi Taylor"]
 cast_count = 19
 +++

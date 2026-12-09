@@ -19,6 +19,7 @@ countries = ["Soviet Union"]
 original_language = "Russian"
 spoken_languages = ["Russian"]
 average_rating = 3.53
+rating_count = 543
 cast = ["Vera Vasileva", "Margarita Korabelnikova"]
 cast_count = 2
 +++

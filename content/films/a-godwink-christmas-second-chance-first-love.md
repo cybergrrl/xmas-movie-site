@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Portuguese"]
 average_rating = 2.92
+rating_count = 543
 cast = ["Brooke D'Orsay", "Sam Page", "Michele Scarabelli", "Zahf Paroo", "Samantha Schimmer", "Cameron Paisley", "Rhys Slack", "Katrina Reynolds", "Zenia Marshall", "Brenda Crichlow"]
 cast_count = 13
 +++

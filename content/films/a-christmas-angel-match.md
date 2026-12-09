@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.75
+rating_count = 649
 cast = ["Meghan Ory", "Benjamin Ayres", "Lindura", "Francesco Filice", "Linda McCurdy", "Amanda Jordan", "Michael Dickson", "S.G. Simpson", "Jordan Shore", "Noah de Mel"]
 cast_count = 12
 +++

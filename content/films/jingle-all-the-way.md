@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 266751
 cast = ["Arnold Schwarzenegger", "Sinbad", "Phil Hartman", "Jake Lloyd", "Rita Wilson", "Robert Conrad", "Martin Mull", "Jim Belushi", "E.J. De la Pena", "Laraine Newman"]
 cast_count = 86
 +++

@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 1978
 cast = ["Erin Krakow", "Daniel Lissing", "Benjamin Ayres", "Christopher Russell", "Kurtis Szarka", "Sharon Crandall", "Russell Roberts", "Mashal Nazari", "Vanessa Prasad", "Mila Jones"]
 cast_count = 14
 +++

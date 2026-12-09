@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.14
+rating_count = 246
 cast = ["Richard Thomas", "Tess Harper", "Glynnis O'Connor", "Shawn Elliott", "Gary Frank", "Matthew Posey", "Evan Rachel Wood", "Collin Wilcox Paxton", "Ann Hearn", "Mitchell Laurance"]
 cast_count = 20
 +++

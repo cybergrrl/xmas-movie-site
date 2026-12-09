@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.74
+rating_count = 891
 cast = ["Ashley Williams", "Laci J. Mailey", "Julien Marlon Samani", "Véronique Frumy", "Diana Hardcastle", "Robert Chapman", "JR Esposito", "Gergana Todorova", "Gary Tavitian", "Merritt Rogers"]
 cast_count = 14
 +++

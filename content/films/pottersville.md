@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.39
+rating_count = 6797
 cast = ["Michael Shannon", "Judy Greer", "Thomas Lennon", "Ron Perlman", "Christina Hendricks", "Ian McShane", "Michael Torpey", "Debargo Sanyal", "Greta Lee", "Elena Hurst"]
 cast_count = 19
 +++

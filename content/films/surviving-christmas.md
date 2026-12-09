@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.55
+rating_count = 32728
 cast = ["Ben Affleck", "James Gandolfini", "Christina Applegate", "Catherine O'Hara", "Josh Zuckerman", "Bill Macy", "Jennifer Morrison", "Udo Kier", "David Selby", "Stephanie Faracy"]
 cast_count = 50
 +++

@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.78
+rating_count = 514
 cast = ["Madeleine Arthur", "Eric Close", "Robert Bazzocchi"]
 cast_count = 3
 +++

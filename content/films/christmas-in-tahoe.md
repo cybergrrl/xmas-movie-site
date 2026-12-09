@@ -19,6 +19,7 @@ countries = ["United States", "Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 572
 cast = ["Laura Osnes", "Kyle Selig", "Pat Monahan", "George López", "Alex Gullason", "Rebecca Staab", "Tom Butler", "Lynda Boyd", "Neil Webb", "Brandon Olds"]
 cast_count = 27
 +++

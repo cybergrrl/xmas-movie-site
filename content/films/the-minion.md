@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["Latin", "English", "Spanish"]
 average_rating = 2.31
+rating_count = 1325
 cast = ["Dolph Lundgren", "Françoise Robertson", "Roc LaFortune", "David Nerman", "Allen Altman", "Jean-Marc Bisson", "Don Francks", "Michael Greyeyes", "Andy Bradshaw", "Anik Matern"]
 cast_count = 25
 +++

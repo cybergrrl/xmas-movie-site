@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.56
+rating_count = 1772
 cast = ["Richard E. Grant", "Elaine Collins", "Crispin Letts", "Phyllis Logan", "Ken Stott", "Julie Cox", "Jessie Doyle", "Sammy Sheldon", "Justine Luxton", "Laura Reiss"]
 cast_count = 12
 +++

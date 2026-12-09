@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.86
+rating_count = 1074
 cast = ["Harry Connick Jr.", "Mickey Rooney", "Rob Paulsen", "Carol Kane", "Kevin Michael Richardson", "Mae Whitman", "Lewis Black", "Candi Milo", "Rory Thost", "Liliana Mumy"]
 cast_count = 12
 +++

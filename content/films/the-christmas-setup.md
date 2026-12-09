@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.99
+rating_count = 4579
 cast = ["Ben Lewis", "Blake Lee", "Fran Drescher", "Ellen Wong", "Chad Connell", "Pedro Miguel Arce", "Glen Grant", "Jaime “Lucinda Miu” Lujan", "Peter Nelson"]
 cast_count = 9
 +++

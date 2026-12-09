@@ -19,6 +19,7 @@ countries = ["France", "Germany", "Spain", "United Kingdom"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 3.77
+rating_count = 65149
 cast = ["Ron Perlman", "Dominique Pinon", "Judith Vittet", "Daniel Emilfork", "Jean-Claude Dreyfus", "Geneviève Brunet", "Odile Mallet", "Mireille Mossé", "Serge Merlin", "Rufus"]
 cast_count = 86
 +++

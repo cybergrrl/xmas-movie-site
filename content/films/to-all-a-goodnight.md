@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.39
+rating_count = 6237
 cast = ["Jennifer Runyon", "Forrest Swanson", "Linda Gentile", "William Lauer", "Judith Bridges", "Kiva Lawrence", "West Buchanan", "Sam Shamshak", "Angela Bath", "Denise Stearns"]
 cast_count = 40
 +++

@@ -19,6 +19,7 @@ countries = ["France", "Germany"]
 original_language = "French"
 spoken_languages = ["French"]
 average_rating = 4.14
+rating_count = 219067
 cast = ["Catherine Deneuve", "Nino Castelnuovo", "Anne Vernon", "Mireille Perrey", "Marc Michel", "Ellen Farner", "Jean Champion", "Jean-Pierre Dorat", "Harald Wolff", "Pierre Caden"]
 cast_count = 34
 +++

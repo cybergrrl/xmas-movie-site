@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.48
+rating_count = 4041
 cast = ["Randy Travis", "Kath Soucie", "Aria Noelle Curzon", "Jerry Van Dyke", "Jennifer Darling", "Jerry Houser", "Steve Mackall", "Mary Kay Bergman", "Tress MacNeille", "Brian Cummings"]
 cast_count = 27
 +++

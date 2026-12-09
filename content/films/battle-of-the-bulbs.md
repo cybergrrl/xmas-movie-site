@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.98
+rating_count = 320
 cast = ["Daniel Stern", "Matt Frewer", "Allison Hossack", "Teryl Rothery", "Emily Tennant", "Tim Henry", "Ryan Grantham", "Maxine Miller", "Luis Javier", "Jorge Vargas"]
 cast_count = 15
 +++

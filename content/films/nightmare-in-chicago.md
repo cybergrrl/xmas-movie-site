@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.22
+rating_count = 200
 cast = ["Charles McGraw", "Robert Ridgely", "Ted Knight", "Philip Abbott", "Barbara Turner", "Charlene Lee", "Douglas A. Alleman", "Arlene Kieta", "John A. Alonzo", "Robert H. Harris"]
 cast_count = 10
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 987
 cast = ["Autumn Reeser", "Antonio Cupo", "Ali Liebert", "April Telek", "Ben Cotton", "Barbara Kottmeier", "Alvin Sanders", "David Hovan", "Denalda Williams", "Callum Seagram Airlie"]
 cast_count = 13
 +++

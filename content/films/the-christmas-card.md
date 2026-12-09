@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.01
+rating_count = 916
 cast = ["John Newton", "Ed Asner", "Alice Evans", "Peter Jason", "Ben Weber", "Lois Nettleton", "Glorinda Marie", "Charlie Holliday", "Nick Ballard", "Chad Michael Collins"]
 cast_count = 11
 +++

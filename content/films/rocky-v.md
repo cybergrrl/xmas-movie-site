@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English", "Italian"]
 average_rating = 2.57
+rating_count = 227480
 cast = ["Sylvester Stallone", "Talia Shire", "Burt Young", "Richard Gant", "Tommy Morrison", "Sage Stallone", "Burgess Meredith", "Tony Burton", "Jimmy Gambina", "Delia Sheppard"]
 cast_count = 78
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.21
+rating_count = 57254
 cast = ["Marilyn Chambers", "Terri Hanauer", "Frank Moore", "Joe Silver", "Howard Ryshpan", "Patricia Gage", "Susan Roman", "Roger Periard", "Lynne Deragon", "Victor Désy"]
 cast_count = 51
 +++

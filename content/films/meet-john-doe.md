@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.73
+rating_count = 15493
 cast = ["Gary Cooper", "Barbara Stanwyck", "Edward Arnold", "Walter Brennan", "Spring Byington", "James Gleason", "Gene Lockhart", "Rod La Rocque", "Irving Bacon", "Regis Toomey"]
 cast_count = 53
 +++

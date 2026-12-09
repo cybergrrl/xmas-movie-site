@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Spanish", "English"]
 average_rating = 3.32
+rating_count = 2380
 cast = ["Britt Ekland", "Ben Gazzara", "Sterling Hayden", "Pat Hingle", "Steve Lawrence", "Percy Rodriguez", "Eva Marie Saint", "Peter Sellers", "Robert Shaw", "James Shigeta"]
 cast_count = 13
 +++

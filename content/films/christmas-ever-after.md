@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.83
+rating_count = 901
 cast = ["Ali Stroker", "Daniel Di Tomasso", "Ellen David", "Charlotte Legault", "Bill Marchant", "Kim Nelson", "Gita Miller", "Melia Charlotte Cressaty", "Nicole Leroux", "Jack Molloy Legault"]
 cast_count = 10
 +++

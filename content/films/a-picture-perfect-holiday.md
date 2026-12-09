@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.07
+rating_count = 213
 cast = ["Tatyana Ali", "Henderson Wade", "Dina Meyer", "Paula Andrea Placido", "Rivkah Reyes", "Ben Lokey", "Joyce Cohen", "Scott Takeda", "Clinton Brandt"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.81
+rating_count = 262
 cast = ["Kaitlyn Leeb", "Nick Hounslow", "Josh Dean", "Melinda Shankar", "Lanette Ware", "Charles Shaughnessy", "Suzanne Cyr", "Tom Morton", "Nadine Bhabha"]
 cast_count = 9
 +++

@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 2.64
+rating_count = 1549
 cast = ["Santiago Segura", "Pablo Chiapella", "Ernesto Sevilla", "Unax Hayden", "María Botto", "Emilio Gavira", "Paulina Dávila", "Vadhir Derbez", "Ruth Armas", "Raúl Yuste"]
 cast_count = 61
 +++

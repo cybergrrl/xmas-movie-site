@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.13
+rating_count = 390
 cast = ["Erin Cahill", "Brendan Penny", "Amy Groening", "Adam Hurtig", "Erik Athavale", "Cherissa Richards", "Aidan Moreno", "Cheryl Soluk", "Mariam Bernstein", "Shannon Guile"]
 cast_count = 24
 +++

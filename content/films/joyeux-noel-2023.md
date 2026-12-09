@@ -19,6 +19,7 @@ countries = ["France", "United States"]
 original_language = "English"
 spoken_languages = ["French", "English"]
 average_rating = 2.71
+rating_count = 890
 cast = ["Jaicy Elliot", "Brant Daugherty", "Ciara Prioux", "Emmanuel Ménard", "Stéphanie Fatout", "Lucy Newman-Williams", "Michael Obiora", "Laurel Lefkow", "Heather James", "Azad Boutella"]
 cast_count = 24
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.09
+rating_count = 400
 cast = ["William Lundigan", "Mary Costa", "Fredric March", "Basil Rathbone", "Bob Sweeney", "Christopher Cook", "Craig Hill", "Queenie Leonard", "Rex Evans", "Peter Miles"]
 cast_count = 11
 +++

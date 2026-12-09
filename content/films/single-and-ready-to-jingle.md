@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English", "German"]
 average_rating = 2.76
+rating_count = 580
 cast = ["Natasha Wilson", "Edward Ruttle", "Eva Tavares", "Crystal Tisiga", "Lynn Whyte", "Beth Fotheringham", "James MacDonald", "Merry Lou Proudfoot", "C.J. Wilkins", "Catriona Leger"]
 cast_count = 12
 +++

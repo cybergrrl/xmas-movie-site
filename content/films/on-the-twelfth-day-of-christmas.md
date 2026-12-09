@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 489
 cast = ["Brooke Nevin", "Robin Dunne", "Dani Kind", "Geri Hall", "A.C. Peterson", "Greg Hovanessian", "Tess Degenstein", "Scott Cavalheiro", "Daniel Kash", "Don Allison"]
 cast_count = 10
 +++

@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 256
 cast = ["Ledisi", "Roger Cross", "Lucia Walters", "Peter Bryant", "Trezzo Mahoro", "Miranda Edwards", "Tosca Baggoo", "Michael Keitha"]
 cast_count = 8
 +++

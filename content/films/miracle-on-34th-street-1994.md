@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.42
+rating_count = 84515
 cast = ["Richard Attenborough", "Elizabeth Perkins", "Dylan McDermott", "J.T. Walsh", "James Remar", "Jane Leeves", "Simon Jones", "William Windom", "Mara Wilson", "Robert Prosky"]
 cast_count = 46
 +++

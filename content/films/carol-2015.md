@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.03
+rating_count = 709636
 cast = ["Cate Blanchett", "Rooney Mara", "Kyle Chandler", "Jake Lacy", "Sarah Paulson", "John Magaro", "Cory Michael Smith", "Kevin Crowley", "Nik Pajic", "Carrie Brownstein"]
 cast_count = 42
 +++

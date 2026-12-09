@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 497
 cast = ["Nikki DeLoach", "Benjamin Ayres", "Marci T. House", "Erin Boyes", "Greg Rogers", "Joanne Wilson", "Alix West Lefler", "Raylene Harewood", "Raf Rogers", "Natalie Malaika"]
 cast_count = 13
 +++

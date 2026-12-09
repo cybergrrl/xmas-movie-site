@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.62
+rating_count = 1943
 cast = ["George Michael", "Andrew Ridgeley", "Pepsi DeMacque", "Mary J. Blige", "Martin Kemp", "Sam Smith", "Neil Tennant", "Simon Napier-Bell", "Andrew Morahan", "Roman Kemp"]
 cast_count = 20
 +++

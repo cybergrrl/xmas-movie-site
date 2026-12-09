@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.3
+rating_count = 5788
 cast = ["Norma Shearer", "Chester Morris", "Conrad Nagel", "Robert Montgomery", "Florence Eldridge", "Helene Millard", "Robert Elliott", "Mary Doran", "Tyler Brooke", "Zelda Sears"]
 cast_count = 12
 +++

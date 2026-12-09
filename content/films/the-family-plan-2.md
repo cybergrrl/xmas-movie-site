@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["Chinese", "English", "French", "Russian"]
 average_rating = 2.4
+rating_count = 36391
 cast = ["Mark Wahlberg", "Michelle Monaghan", "Kit Harington", "Zoe Colletti", "Van Crosby", "Theodore Lindsey", "Peter Lindsey", "Reda Elazouar", "Sidse Babett Knudsen", "Sanjeev Bhaskar"]
 cast_count = 58
 +++

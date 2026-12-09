@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.79
+rating_count = 1001
 cast = ["Forest Whitaker", "Angela Bassett", "Jennifer Hudson", "Tyrese Gibson", "Jacob Latimore", "Mary J. Blige", "Nas", "Vondie Curtis-Hall", "Grace Gibson", "J. Mallory McCree"]
 cast_count = 18
 +++

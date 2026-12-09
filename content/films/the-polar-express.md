@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.35
+rating_count = 1001198
 cast = ["Tom Hanks", "Leslie Zemeckis", "Eddie Deezen", "Nona Gaye", "Peter Scolari", "Michael Jeter", "Josh Hutcherson", "Daryl Sabara", "Jimmy Bennett", "Tinashe"]
 cast_count = 59
 +++

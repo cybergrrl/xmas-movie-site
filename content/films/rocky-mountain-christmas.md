@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 762
 cast = ["Lindy Booth", "Kristoffer Polaha", "Treat Williams", "Chris McNally", "Jason Schombing", "Paige McCulloch", "Marci T. House", "Rhonda Dent", "Duncan Minett", "Kelly Konno"]
 cast_count = 12
 +++

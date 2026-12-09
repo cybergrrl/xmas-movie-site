@@ -19,6 +19,7 @@ countries = ["Russia"]
 original_language = "Russian"
 spoken_languages = ["Russian"]
 average_rating = 2.42
+rating_count = 1956
 cast = ["Konstantin Khabensky", "Elizaveta Boyarskaya", "Sergey Bezrukov", "Andrey Myagkov", "Yury Yakovlev", "Barbara Brylska", "Mikhail Efremov", "Roman Madyanov", "Alexander Robak", "Konstantin Murzenko"]
 cast_count = 34
 +++

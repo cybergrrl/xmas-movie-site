@@ -19,6 +19,7 @@ countries = ["Japan"]
 original_language = "Japanese"
 spoken_languages = ["Japanese"]
 average_rating = 3.62
+rating_count = 5033
 cast = ["Kaolip", "Shingo Katou", "Rina Inoue", "Maki Tsuruta", "Sohta Arai", "Yuki Takahashi", "Komegumi Koiwasaki", "Rareko"]
 cast_count = 8
 +++

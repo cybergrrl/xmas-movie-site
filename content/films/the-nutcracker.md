@@ -17,6 +17,7 @@ director = "Tony Charmoli"
 runtime = 78
 original_language = "English"
 average_rating = 3.7
+rating_count = 775
 cast = ["Mikhail Baryshnikov", "Gelsey Kirkland", "Gregory Osborne", "Alexander Minz", "Gayle Young", "Sallie Wilson", "Warren Conover", "Rebecca Wright", "George De La Pena", "Marcos Paredes"]
 cast_count = 27
 +++

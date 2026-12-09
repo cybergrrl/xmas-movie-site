@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.34
+rating_count = 13215
 cast = ["Jamie E. Smith", "John Christian Graas", "Marnette Patterson", "Mindy Ann Martin", "Bill Melendez", "Phillip Lucier", "Lindsay Benesh", "Sean Mendelson", "Deanna Tello", "Matthew Slowik"]
 cast_count = 11
 +++

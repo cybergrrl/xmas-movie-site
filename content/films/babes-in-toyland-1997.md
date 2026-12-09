@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 891
 cast = ["Charles Nelson Reilly", "Raphael Sbarge", "Cathy Cavadini", "Joseph Ashton", "Lacey Chabert", "Christopher Plummer", "Jim Belushi", "Bronson Pinchot", "Susan Silo", "Lindsay Schnebly"]
 cast_count = 13
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.83
+rating_count = 1407708
 cast = ["Russell Crowe", "Ryan Gosling", "Angourie Rice", "Matt Bomer", "Margaret Qualley", "Yaya DaCosta", "Keith David", "Beau Knapp", "Lois Smith", "Murielle Telio"]
 cast_count = 67
 +++

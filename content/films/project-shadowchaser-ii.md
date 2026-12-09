@@ -19,6 +19,7 @@ countries = ["United States", "South Africa"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.04
+rating_count = 266
 cast = ["Frank Zagarino", "Bryan Genesse", "Beth Toussaint", "Daniel Bonjour", "Jeff Fannell", "Todd Jensen", "Danny Keogh", "Hal Orlandini", "Gavin Hood", "Kimberleigh Stark"]
 cast_count = 14
 +++

@@ -19,6 +19,7 @@ countries = ["Netherlands"]
 original_language = "Dutch; Flemish"
 spoken_languages = ["Dutch; Flemish"]
 average_rating = 3.17
+rating_count = 525
 cast = ["Jacqueline Blom", "René van Zinnicq Bergmann", "Kiefer Zwart", "Stefanie van Leersum", "Georgina Verbaan", "Barbara Sloesen", "Jim Lageveen", "Paul de Leeuw", "Oscar Aerts", "Robbert Bleij"]
 cast_count = 31
 +++

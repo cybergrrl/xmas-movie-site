@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.94
+rating_count = 430
 cast = ["Catherine Bell", "Mark Deklin", "Luke Bilyk", "Sage Kitchen", "Mark Bellamy", "Lorette Clow", "Joelle Farrow", "Ivy Miller", "Keaira Pliva", "Roxanne Wong"]
 cast_count = 29
 +++

@@ -19,6 +19,7 @@ countries = ["Germany", "Serbia"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.41
+rating_count = 1951
 cast = ["Barbara Crampton", "Tiffany Shepis", "AJ Bowen", "Jeffrey Reddick", "Haydée Lysander", "Marie Nasemann", "Barkley Harper", "Kue Lawrence", "Detlef Bothe", "Aza Declercq"]
 cast_count = 198
 +++

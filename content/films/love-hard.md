@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.53
+rating_count = 201148
 cast = ["Nina Dobrev", "Jimmy O. Yang", "Darren Barnet", "James Saito", "Rebecca Staab", "Harry Shum Jr.", "Mikaela Hoover", "Matty Finochio", "Heather McMahan", "Fletcher Donovan"]
 cast_count = 32
 +++

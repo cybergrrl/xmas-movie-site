@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.89
+rating_count = 678
 cast = ["Vanessa Lengies", "Jesse Hutch", "Lara Amersey", "Jane Moffat", "Benjamin Sutherland", "Emily Wyatt", "Tavaree Daniel-Simms", "Imali Perera", "Elena V. Wolfe", "Elva Mai Hoover"]
 cast_count = 11
 +++

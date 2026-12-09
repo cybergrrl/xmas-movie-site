@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.37
+rating_count = 4214
 cast = ["Lacey Chabert", "Wes Brown", "Ellen Travolta", "Melissa Peterman", "Stephen Tobolowsky", "Seth Morris", "Jennifer Aspen", "Peter Jacobson", "Charlotte Witt", "Eric Mabius"]
 cast_count = 20
 +++

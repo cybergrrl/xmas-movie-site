@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.73
+rating_count = 431
 cast = ["Tom Fitzpatrick", "Dare Taylor", "Cody Renee Cameron", "Lauren Nicole Smith"]
 cast_count = 4
 +++

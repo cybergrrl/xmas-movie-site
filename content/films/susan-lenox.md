@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.19
+rating_count = 779
 cast = ["Greta Garbo", "Clark Gable", "Jean Hersholt", "John Miljan", "Alan Hale", "Hale Hamilton", "Hilda Vaughn", "Russell Simpson", "Cecil Cunningham", "Ian Keith"]
 cast_count = 20
 +++

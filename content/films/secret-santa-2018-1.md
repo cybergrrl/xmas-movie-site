@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.54
+rating_count = 1958
 cast = ["Michael Rady", "Drew Lynch", "Debra Sullivan", "A Leslie Kies", "Ryan Leigh Seaton", "John Gilbert", "Pat Destro", "Nathan Hedrick", "Michelle Renee Allaire", "Petra Areskoug"]
 cast_count = 13
 +++

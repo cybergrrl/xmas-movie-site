@@ -19,6 +19,7 @@ countries = ["Mexico"]
 original_language = "Spanish"
 spoken_languages = ["English", "Spanish"]
 average_rating = 3.41
+rating_count = 91021
 cast = ["Federico Luppi", "Ron Perlman", "Claudio Brook", "Margarita Isabel", "Tamara Shanath", "Mario Iván Martínez", "Daniel Giménez Cacho", "Farnesio de Bernal", "Juan Carlos Colombo", "Jorge Martínez de Hoyos"]
 cast_count = 17
 +++

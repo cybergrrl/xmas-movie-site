@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.75
+rating_count = 975
 cast = ["Haley Lu Richardson", "Noah Segan", "Olivia Grace Applegate", "Merik Tadros", "Don Most", "Southern Longoria"]
 cast_count = 6
 +++

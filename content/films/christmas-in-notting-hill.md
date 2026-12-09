@@ -19,6 +19,7 @@ countries = ["Ireland", "United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.34
+rating_count = 6619
 cast = ["Sarah Ramos", "William Moseley", "Killian Donnelly", "Joelle Rae", "Michael James Ford", "Conor Mullen", "Deborah Wiseman", "Anne Kent", "Marcus Lamb", "Robert Lawrenson"]
 cast_count = 23
 +++

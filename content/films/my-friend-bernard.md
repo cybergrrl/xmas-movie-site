@@ -19,4 +19,5 @@ countries = ["South Korea", "Spain"]
 original_language = "Korean"
 spoken_languages = ["Korean"]
 average_rating = 3.03
+rating_count = 311
 +++

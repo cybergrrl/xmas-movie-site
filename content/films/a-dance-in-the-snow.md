@@ -18,6 +18,7 @@ runtime = 84
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.13
+rating_count = 386
 cast = ["Erica Cerra", "Mark Ghanimé", "Vanessa Burghardt", "Dorian Giordano", "Tyson Kirk"]
 cast_count = 5
 +++

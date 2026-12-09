@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.67
+rating_count = 848
 cast = ["Brooke D'Orsay", "Will Kemp", "Roy Lewis", "Taylor Love", "Michael Hough", "Maria Frankis", "José Arias", "Fuad Ahmed", "Nathan Scott", "Lisa Bunting"]
 cast_count = 17
 +++

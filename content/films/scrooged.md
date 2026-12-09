@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.32
+rating_count = 155392
 cast = ["Bill Murray", "Karen Allen", "John Forsythe", "John Glover", "Bobcat Goldthwait", "Robert Mitchum", "David Johansen", "Carol Kane", "Nicholas Phillips", "Michael J. Pollard"]
 cast_count = 93
 +++

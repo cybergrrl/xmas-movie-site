@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 1.78
+rating_count = 1090
 cast = ["Natassia Halabi", "Gabriel Miller", "Lisa May", "Lassiter Holmes", "Les Best", "Viviana Ozuna", "Joseph Daniel Ellis", "Loren Haskins", "Leo Garza", "Amy Jo Guthrie"]
 cast_count = 14
 +++

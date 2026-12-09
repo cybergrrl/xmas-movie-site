@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.55
+rating_count = 8115
 cast = ["Don DeFore", "Ann Harding", "Charles Ruggles", "Victor Moore", "Gale Storm", "Grant Mitchell", "Edward Brophy", "Alan Hale Jr.", "Dorothea Kent", "Edward Ryan"]
 cast_count = 56
 +++

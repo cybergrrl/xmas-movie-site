@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.48
+rating_count = 695
 cast = ["Ed Quinn", "Magda Apanowicz", "Holly Dignard", "Roark Critchlow", "Greg Kean", "Brenna O'Brien", "Christine Willes", "Ryan Grantham", "Andrew Airlie", "Kaj-Erik Eriksen"]
 cast_count = 17
 +++

@@ -19,6 +19,7 @@ countries = ["Australia"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.03
+rating_count = 101714
 cast = ["Olivia DeJonge", "Levi Miller", "Ed Oxenbould", "Aleks Mikic", "Dacre Montgomery", "Patrick Warburton", "Virginia Madsen", "Alexandra Matusko", "Georgia Holland", "Beau Andre"]
 cast_count = 16
 +++

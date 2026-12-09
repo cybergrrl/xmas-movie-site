@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.07
+rating_count = 48362
 cast = ["Ella Hunt", "Sarah Swire", "Malcolm Cumming", "Christopher Leveaux", "Paul Kaye", "Ben Wiggins", "Mark Benton", "Marli Siu", "Sean Connor", "John Winchester"]
 cast_count = 37
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.84
+rating_count = 559
 cast = ["Brooke D'Orsay", "Trevor Donovan", "Jenna Weir", "Ron Lea", "Tara Joshi", "Eugene Clark", "Vanessa Burns", "Chad Willett", "Arlene Duncan", "Barbara Gordon"]
 cast_count = 12
 +++

@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.04
+rating_count = 277
 cast = ["Lana Turner", "Trevor Howard", "Ralph Bates", "Olga Georges-Picot", "Suzan Farmer", "Mark Weavers", "Patrick Allen", "Jennifer Guy", "Shelagh Fraser", "Ronald Howard"]
 cast_count = 11
 +++

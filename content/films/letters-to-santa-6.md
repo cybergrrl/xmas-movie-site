@@ -19,6 +19,7 @@ countries = ["Poland"]
 original_language = "Polish"
 spoken_languages = ["Polish"]
 average_rating = 3.3
+rating_count = 2706
 cast = ["Piotr Adamczyk", "Janusz Chabior", "Agnieszka Dygant", "Kirył Pietruczuk", "Tomasz Karolak", "Maciej Stuhr", "Wojciech Malajkat", "Magdalena Walach", "Roma Gąsiorowska", "Hiroaki Murakami"]
 cast_count = 69
 +++

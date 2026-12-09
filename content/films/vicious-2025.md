@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.32
+rating_count = 32381
 cast = ["Dakota Fanning", "Kathryn Hunter", "Mary McCormack", "Rachel Blanchard", "Devyn Nekoda", "Klea Scott", "Emily Mitchell", "Bauston Camilleri", "Drew Moore", "Michael Abbott Jr."]
 cast_count = 10
 +++

@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.87
+rating_count = 16245
 cast = ["Alexander Lincoln", "Alexander King", "Peter McPherson", "Christopher Sherwood", "Ivan Comisso", "Pearse Egan", "Carl Loughlin", "Kane Surry", "Will Hearle", "Alex Hammond"]
 cast_count = 19
 +++

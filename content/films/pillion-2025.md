@@ -19,6 +19,7 @@ countries = ["United Kingdom", "Ireland", "Netherlands"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.47
+rating_count = 299760
 cast = ["Harry Melling", "Alexander Skarsgård", "Lesley Sharp", "Douglas Hodge", "Jake Shears", "Mat Hill", "Nick Figgis", "Zoe Engerer", "Jake Sharp", "Jacob Carter"]
 cast_count = 27
 +++

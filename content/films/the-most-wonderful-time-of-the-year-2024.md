@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.26
+rating_count = 3536
 cast = ["Nancy Cartwright", "Chris Edgerly", "Tress MacNeille", "Kelsey Grammer", "Maurice LaMarche"]
 cast_count = 5
 +++

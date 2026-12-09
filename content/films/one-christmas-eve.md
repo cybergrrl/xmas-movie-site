@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 588
 cast = ["Anne Heche", "Carlos Gómez", "Kevin Daniels", "Brian Tee", "Alissa Skovbye", "Tracy Waterhouse", "Kiana Madeira", "Joe Pingue", "Adam Hurtig", "Kyle Nobess"]
 cast_count = 14
 +++

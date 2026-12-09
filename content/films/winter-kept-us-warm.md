@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["Finnish", "English"]
 average_rating = 3.54
+rating_count = 1881
 cast = ["John Labow", "Henry Tarvainen", "Joy Fielding", "Janet Amos", "Iain Ewing", "Jack Messinger", "Larry Greenspan", "Sol Mandlsohn", "David Pape", "Eric James"]
 cast_count = 13
 +++

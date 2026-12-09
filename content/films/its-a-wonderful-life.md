@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 4.45
+rating_count = 820553
 cast = ["James Stewart", "Donna Reed", "Lionel Barrymore", "Thomas Mitchell", "Henry Travers", "Beulah Bondi", "Frank Faylen", "Ward Bond", "Gloria Grahame", "H.B. Warner"]
 cast_count = 117
 +++

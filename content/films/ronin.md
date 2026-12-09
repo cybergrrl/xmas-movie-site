@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English", "French", "Russian"]
 average_rating = 3.57
+rating_count = 121816
 cast = ["Robert De Niro", "Jean Reno", "Natascha McElhone", "Stellan Skarsgård", "Skipp Sudduth", "Jonathan Pryce", "Sean Bean", "Michael Lonsdale", "Féodor Atkine", "Katarina Witt"]
 cast_count = 44
 +++

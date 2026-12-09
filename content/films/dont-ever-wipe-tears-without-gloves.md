@@ -19,6 +19,7 @@ countries = ["Sweden", "Finland", "Norway"]
 original_language = "Swedish"
 spoken_languages = ["Swedish"]
 average_rating = 3.9
+rating_count = 3468
 cast = ["Björn Kjellman", "Simon J. Berger", "Adam Pålsson", "Carl Lindquist", "Adam Lundgren", "Emil Almén", "Michael Jonsson", "Christoffer Svensson", "Stefan Sauk", "Annika Olsson"]
 cast_count = 18
 +++

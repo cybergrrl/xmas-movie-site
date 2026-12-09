@@ -19,6 +19,7 @@ countries = ["Spain"]
 original_language = "Spanish"
 spoken_languages = ["Spanish"]
 average_rating = 2.83
+rating_count = 335
 cast = ["Alain Hernández", "Fernando Albizu", "Urko Olazábal", "Ylenia Baglietto", "Itziar Aizpuru", "Patxi Santamaría", "Gorka Aguinagalde", "Álex de la Peña", "Dani Delgado", "Noelia Domínguez"]
 cast_count = 14
 +++

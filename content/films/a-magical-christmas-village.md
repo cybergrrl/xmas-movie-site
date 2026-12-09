@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.71
+rating_count = 626
 cast = ["Alison Sweeney", "Luke Macfarlane", "Marlo Thomas", "Maesa Nicholson", "Maria Meadows", "Kareem Malcolm", "Madonna Gonzalez", "Alaysia Jackson", "Lennox Leacock", "Trae Maridadi"]
 cast_count = 15
 +++

@@ -19,6 +19,7 @@ countries = ["Chile", "Germany", "United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.65
+rating_count = 427274
 cast = ["Kristen Stewart", "Timothy Spall", "Jack Nielen", "Freddie Spry", "Jack Farthing", "Sean Harris", "Stella Gonet", "Richard Sammel", "Elizabeth Berrington", "Lore Stefanek"]
 cast_count = 38
 +++

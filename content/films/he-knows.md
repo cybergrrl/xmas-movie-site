@@ -18,6 +18,7 @@ runtime = 100
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 295
 cast = ["Julie Anne Prescott", "Lynn Lowry", "Jessa Jupiter Flux", "Shawn C. Phillips", "Kayla Kelly", "Morgan Pyle", "Brian Bowles", "Jordan Mullins", "Zach Meiser", "Raymond Kester"]
 cast_count = 33
 +++

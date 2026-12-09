@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 3.16
+rating_count = 999
 cast = ["Vanessa Lengies", "Corey Sevier", "Brynn Godenir", "Kimberly-Ann Truong", "Miguel Rivas", "Moni Ogunsuyi", "Gerry Mendicino", "Paula Boudreau"]
 cast_count = 8
 +++

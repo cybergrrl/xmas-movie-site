@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.15
+rating_count = 211
 cast = ["Bryan Cranston", "Caroline Rhea", "Richard Kind", "Kevin McDonald", "Harland Williams", "Joe Flaherty", "Scott McCord", "Sugar Lyn Beard", "Noah Reid", "Ronnie Burkett"]
 cast_count = 22
 +++

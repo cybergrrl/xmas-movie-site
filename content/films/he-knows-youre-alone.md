@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.68
+rating_count = 4750
 cast = ["Don Scardino", "Caitlin O'Heaney", "Elizabeth Kemp", "Tom Rolfing", "Lewis Arlt", "Patsy Pease", "James Rebhorn", "Tom Hanks", "Dana Barron", "Joseph Leon"]
 cast_count = 38
 +++

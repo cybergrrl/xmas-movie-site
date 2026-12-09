@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English", "Spanish"]
 average_rating = 2.27
+rating_count = 2434
 cast = ["Tori Anderson", "Stephen Huszar", "Steven Weber", "Kari Matchett", "Byron Abalos", "Janet Porter", "Zach Smadu", "Stuart Hughes", "Lyla Elliott"]
 cast_count = 9
 +++

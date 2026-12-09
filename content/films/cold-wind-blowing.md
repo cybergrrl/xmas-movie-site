@@ -18,6 +18,7 @@ runtime = 107
 countries = ["Canada"]
 original_language = "English"
 average_rating = 2.83
+rating_count = 296
 cast = ["Angela Way", "Cameron Petersen", "Nalani Wakita", "M.J. Kehler", "Alexander Lowe", "Griffin Cork", "Larry Fessenden"]
 cast_count = 7
 +++

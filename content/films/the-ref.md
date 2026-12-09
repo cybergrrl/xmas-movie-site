@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.38
+rating_count = 20647
 cast = ["Denis Leary", "Judy Davis", "Kevin Spacey", "Robert J. Steinmiller Jr.", "Glynis Johns", "Raymond J. Barry", "Richard Bright", "Christine Baranski", "Bill Raymond", "Ellie Raab"]
 cast_count = 51
 +++

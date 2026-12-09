@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.05
+rating_count = 401
 cast = ["Krystal Joy Brown", "Tina Lifford", "Juan Riedinger", "Richard Harmon", "Phylicia Rashād", "Kelcey Mawema", "Carlo Fortin", "Jace Fleming", "Jorge Montesi", "Isabel Birch"]
 cast_count = 11
 +++

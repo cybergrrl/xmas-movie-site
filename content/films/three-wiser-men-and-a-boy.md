@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.04
+rating_count = 1903
 cast = ["Paul Campbell", "Tyler Hynes", "Andrew W. Walker", "Margaret Colin", "Miles Marthaller", "Christopher Shyer", "Erin Karpluk", "Fiona Vroom", "Matt Hamilton", "Paul Almeida"]
 cast_count = 26
 +++

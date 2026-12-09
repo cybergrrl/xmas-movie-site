@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3
+rating_count = 1298
 cast = ["Dracmorda Boulet", "Swanthula Boulet", "Bonnie Aarons", "Aaron Abrams", "Briana Venskus", "Eloisa Huggins", "David Dastmalchian", "Lauren LaVera", "Jennifer Polania", "Leah Kilpatrick"]
 cast_count = 19
 +++

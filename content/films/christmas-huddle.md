@@ -19,6 +19,7 @@ countries = ["Latvia", "Russia"]
 original_language = "Latvian"
 spoken_languages = ["Latvian", "German"]
 average_rating = 3.59
+rating_count = 269
 cast = ["Dace Eversa", "Janis Paukstello", "Kaspars Ādamsons", "Edgars Eglītis", "Lāsma Zostiņa", "Liene Zostiņa", "Līga Zostiņa", "Ilmārs Zostiņš", "Nora Bidere", "Indra Burkovska"]
 cast_count = 15
 +++

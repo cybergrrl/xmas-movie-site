@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.9
+rating_count = 667
 cast = ["Brooke Burns", "Tom Everett Scott", "Sophie Neudorfer", "Micheline Marchildon", "Adriana O'Neil", "John B. Lowe", "Erik Athavale", "Gino Anania", "Adam Hurtig", "Kevin Ramberran"]
 cast_count = 21
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.34
+rating_count = 9770
 cast = ["Anita Skinner", "Kurt Johnson", "Robin Davidson", "Caren L. Larkey", "Andrew Boyer", "Daniel Bryan Cartwell", "Brinke Stevens", "Al Valletta", "Toni Lawrence", "Leon"]
 cast_count = 48
 +++

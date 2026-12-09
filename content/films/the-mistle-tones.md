@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.11
+rating_count = 4062
 cast = ["Tia Mowry", "Tori Spelling", "Reginald VelJohnson", "Andy Gala", "Jonathan Patrick Moore", "Tammy Townsend", "Jason Rogel", "Megan Kathleen Duffy", "Britani Bateman", "Melanie Lewis-Yribar"]
 cast_count = 12
 +++

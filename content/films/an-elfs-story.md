@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.54
+rating_count = 4088
 cast = ["Leslie Bellair", "Brendan Dooling", "Evie Eikhoff", "Emma Greene", "Tatiana Guy", "Chadwick Halbritter", "Matt Henson", "Michael May", "Shameik Moore", "Cory Rouse"]
 cast_count = 13
 +++

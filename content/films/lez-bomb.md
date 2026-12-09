@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.34
+rating_count = 4006
 cast = ["Jenna Laurenzo", "Caitlin Mehner", "Brandon Micheal Hall", "Steve Guttenberg", "Elaine Hendrix", "Deirdre O'Connell", "Rob Moran", "Davram Stiefler", "Abe Farrelly", "Jordyn DiNatale"]
 cast_count = 34
 +++

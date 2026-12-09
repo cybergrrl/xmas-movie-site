@@ -19,6 +19,7 @@ countries = ["Canada"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.8
+rating_count = 10782
 cast = ["Tom Bresnahan", "Cynthia Preston", "David Gale", "George Buza", "Bret Pearson", "Christine Kossak", "Bernice Quiggan", "Susannah Hoffmann", "Justine Campbell", "Robert King"]
 cast_count = 20
 +++

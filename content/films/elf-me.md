@@ -19,6 +19,7 @@ countries = ["Italy"]
 original_language = "Italian"
 spoken_languages = ["Italian"]
 average_rating = 2.7
+rating_count = 1220
 cast = ["Lillo Petrolo", "Anna Foglietta", "Federico Ielapi", "Giorgio Pasotti", "Caterina Guzzanti", "Claudio Santamaria", "Fabio Rovazzi", "Vincenzo Sebastiani", "Giulietta Rebeggiani", "Francesco Liso"]
 cast_count = 20
 +++

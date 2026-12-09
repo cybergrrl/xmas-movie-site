@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.94
+rating_count = 1227
 cast = ["Kimberley Sustad", "Paul Campbell", "Rebecca Staab", "Malcolm Stewart", "Bruce Dawson", "Jeff Reyes", "Darren Martens", "Scarlett Smith", "Rodrigo Beilfuss", "Adriana O'Neil"]
 cast_count = 19
 +++

@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.49
+rating_count = 1348
 cast = ["Janel Parrish", "Pascal Lamothe-Kipnes", "Tyler Hynes", "Linda Ko", "Samantha Kendrick", "Henriette Ivanans", "Uchenna Nkwonta", "Quinn Greene", "Madison MacIsaac", "Alex Poch-Goldin"]
 cast_count = 12
 +++

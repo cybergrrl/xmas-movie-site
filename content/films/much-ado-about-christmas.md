@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.95
+rating_count = 418
 cast = ["Torrance Coombs", "Susie Abromeit", "Jacinta Mulcahy", "James Rottger", "Jimmy Townsend", "Sakura Sykes", "Olivier Raynal", "Robert Marshall"]
 cast_count = 8
 +++

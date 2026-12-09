@@ -19,6 +19,7 @@ countries = ["Sweden"]
 original_language = "Swedish"
 spoken_languages = ["Swedish"]
 average_rating = 3.15
+rating_count = 289
 cast = ["Tova Magnusson", "Figge Norling", "Björn Kjellman", "Liv Alsterlund", "Malin Berghagen", "Niklas Hjulström", "Lars Green", "Agneta Ekmanner", "Marie Göranzon", "Reine Brynolfsson"]
 cast_count = 26
 +++

@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 2.7
+rating_count = 1261
 cast = ["Jesse Metcalfe", "Fiona Gubelmann", "Brittany Bristow", "Tara Yelland", "Eugene Clark", "Joy Tanner", "Jenna Weir", "Liam MacDonald", "Evan Cleaver", "Andrew Jackson"]
 cast_count = 14
 +++

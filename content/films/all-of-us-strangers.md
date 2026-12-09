@@ -19,6 +19,7 @@ countries = ["United Kingdom", "United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.94
+rating_count = 738722
 cast = ["Andrew Scott", "Paul Mescal", "Carter John Grout", "Jamie Bell", "Claire Foy", "Ami Tredrea", "Sean Tizzard"]
 cast_count = 7
 +++

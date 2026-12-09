@@ -19,6 +19,7 @@ countries = ["United States"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.39
+rating_count = 376
 cast = ["Jason Robards", "Mildred Natwick", "Lisa Lucas", "Kathryn Walker", "Alexa Kenin", "Murray Westgate", "Maya Kenin", "Brady McNamara", "Gail Dunsome", "Heather Graham"]
 cast_count = 12
 +++

@@ -19,6 +19,7 @@ countries = ["United Kingdom"]
 original_language = "English"
 spoken_languages = ["English"]
 average_rating = 3.13
+rating_count = 512
 cast = ["Simon Russell Beale", "Carey Mulligan", "Andy Serkis", "Leslie Caron", "Daniel Kaluuya", "Martin Freeman", "Siân Phillips", "Lorraine Ashbourne", "Richard Cotton", "Tom Stourton"]
 cast_count = 60
 +++

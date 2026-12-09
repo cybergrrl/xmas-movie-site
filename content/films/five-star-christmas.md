@@ -19,6 +19,7 @@ countries = ["Canada", "United States"]
 original_language = "English"
 spoken_languages = ["German", "English"]
 average_rating = 2.9
+rating_count = 1782
 cast = ["Bethany Joy Lenz", "Victor Webster", "Paula Shaw", "Jay Brazeau", "Robert Wisden", "Alistair Abell", "Barbara Patrick", "Grace Beedie", "Andres Collantes", "Laura Soltis"]
 cast_count = 20
 +++
