@@ -1,0 +1,58 @@
+{% extends "xmas-movie-base.html" %}
+
+{% block title %}{{ page.title }} - Christmas Movie Discovery{% endblock title %}
+
+{% block content %}
+{% set films = get_section(path="films/_index.md") %}
+{% set_global obscure_count = 0 %}
+{% for film in films.pages %}{% if not film.extra.rating_count %}{% set_global obscure_count = obscure_count + 1 %}{% endif %}{% endfor %}
+<div class="content-standard">
+  <div class="hero-section">
+    <h1>{{ page.title }}</h1>
+    <p class="subtitle">There are {{ obscure_count }} obscure Christmas movies.</p>
+  </div>
+  <p class="breadcrumb"><a href="/">← Back to all movies</a></p>
+
+  <div class="obscure-intro">{{ page.content | safe }}</div>
+
+  <div class="movie-grid">
+  {% for film in films.pages %}
+    {% if not film.extra.rating_count %}
+    {{<movie_card url={film.permalink} title={film.title} poster_path={film.extra.tmdb_poster_path or ""} rating={film.extra.average_rating or 0} />}}
+    {% endif %}
+  {% endfor %}
+  </div>
+</div>
+{% endblock content %}
+
+{% block og_url %}{{ page.permalink }}{% endblock og_url %}
+{% block og_title %}{{ page.title }}: obscure Christmas movies{% endblock og_title %}
+{% block og_description %}{{ page.content | striptags | truncate(length=200) }}{% endblock og_description %}
+
+{% block twitter_url %}{{ page.permalink }}{% endblock twitter_url %}
+{% block twitter_title %}{{ page.title }}: obscure Christmas movies{% endblock twitter_title %}
+{% block twitter_description %}{{ page.content | striptags | truncate(length=200) }}{% endblock twitter_description %}
+
+{% block meta_description %}{{ page.content | striptags | truncate(length=160) }}{% endblock meta_description %}
+
+{% block extra_head %}
+<style>
+.hero-section {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.hero-section h1 {
+  margin-bottom: 0.5rem;
+}
+
+.obscure-intro {
+  max-width: 60ch;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+  color: var(--cream-tan);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+</style>
+{% endblock extra_head %}

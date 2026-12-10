@@ -5,6 +5,7 @@
   <div class="hero-section">
     <h1 class="main-title">Christmas Movie Collection</h1>
     <p class="subtitle">Discover your next festive favourite</p>
+    <a class="unwrapped-link" href="{{ get_url(path='@/obscure.md') }}">Unwrap a hidden gem →</a>
   </div>
 
   {% set current_genre = "" %}
@@ -52,6 +53,28 @@
   margin: 0 0 0.5rem 0;
   letter-spacing: -0.02em;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.unwrapped-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--terracotta);
+  border-radius: 8px;
+  color: var(--cream-light);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.unwrapped-link:hover {
+  background: var(--burgundy-deep);
+  transform: translateY(-2px);
+}
+
+.unwrapped-link:focus-visible {
+  outline: 2px solid var(--cream-light);
+  outline-offset: 2px;
 }
 
 @media (max-width: 768px) {
