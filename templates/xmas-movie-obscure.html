@@ -13,9 +13,21 @@
   </div>
   <p class="breadcrumb"><a href="/">← Back to all movies</a></p>
 
-  <div class="obscure-intro">{{ page.content | safe }}</div>
+  <section class="unwrapped-pick" aria-labelledby="unwrapped-pick-title">
+    <p class="unwrapped-pick__intro">{{ page.content | striptags | trim }} Or just scroll down to see the remaining {{ obscure_count - 1 }}.</p>
+    <div class="unwrapped-pick__card" hidden>
+      <img class="unwrapped-pick__poster" src="/xmas-placeholder.svg" alt="">
+      <div class="unwrapped-pick__body">
+        <h2 id="unwrapped-pick-title" class="unwrapped-pick__title" aria-live="polite">Random pick</h2>
+        <div class="unwrapped-pick__actions">
+          <a class="unwrapped-pick__link" href="/">View film →</a>
+          <button class="unwrapped-pick__another" type="button">Pick another</button>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <div class="movie-grid">
+  <div class="movie-grid" id="unwrapped-films">
   {% for film in films.pages %}
     {% if not film.extra.rating_count %}
     {{<movie_card url={film.permalink} title={film.title} poster_path={film.extra.tmdb_poster_path or ""} rating={film.extra.average_rating or 0} />}}
@@ -23,6 +35,7 @@
   {% endfor %}
   </div>
 </div>
+<script src="/unwrapped.js" defer></script>
 {% endblock content %}
 
 {% block og_url %}{{ page.permalink }}{% endblock og_url %}
@@ -46,13 +59,139 @@
   margin-bottom: 0.5rem;
 }
 
-.obscure-intro {
+.unwrapped-pick {
+  margin-bottom: 3rem;
+}
+
+.unwrapped-pick__intro {
   max-width: 60ch;
-  margin: 0 auto 2.5rem;
+  margin: 0 auto 1.5rem;
   text-align: center;
   color: var(--cream-tan);
   font-size: 1.1rem;
   line-height: 1.6;
+}
+
+.unwrapped-pick__card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  background: var(--cream-light);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.unwrapped-pick__card[hidden] {
+  display: none;
+}
+
+.unwrapped-pick__poster {
+  align-self: center;
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  background: var(--cream-tan);
+}
+
+.unwrapped-pick__title {
+  margin: 0 0 1.25rem;
+  font-size: 1.6rem;
+  line-height: 1.15;
+  color: var(--burgundy-deep);
+}
+
+.unwrapped-pick__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.unwrapped-pick__link,
+.unwrapped-pick__another {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.unwrapped-pick__link {
+  background: var(--burgundy-deep);
+  border: 2px solid var(--burgundy-deep);
+  color: var(--cream-light);
+  text-decoration: none;
+}
+
+.unwrapped-pick__link:hover {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+}
+
+.unwrapped-pick__another {
+  background: transparent;
+  border: 2px solid var(--burgundy-deep);
+  color: var(--burgundy-deep);
+}
+
+.unwrapped-pick__another:hover {
+  background: var(--burgundy-deep);
+  color: var(--cream-light);
+}
+
+.unwrapped-pick__link:focus-visible,
+.unwrapped-pick__another:focus-visible {
+  outline: 2px solid var(--burgundy-deep);
+  outline-offset: 2px;
+}
+
+@media (min-width: 601px) {
+  .unwrapped-pick {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+      "poster intro"
+      "poster body";
+    column-gap: 2rem;
+    row-gap: 1.25rem;
+    padding: 2rem;
+    background: var(--cream-light);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  }
+
+  .unwrapped-pick__intro {
+    grid-area: intro;
+    align-self: end;
+    max-width: none;
+    margin: 0;
+    text-align: left;
+    color: var(--text-dark);
+  }
+
+  .unwrapped-pick__card {
+    display: contents;
+  }
+
+  .unwrapped-pick__poster {
+    grid-area: poster;
+    align-self: center;
+    width: auto;
+    height: clamp(270px, 100svh - 29rem, 800px);
+  }
+
+  .unwrapped-pick__body {
+    grid-area: body;
+    align-self: start;
+  }
+
+  .unwrapped-pick__title {
+    font-size: 2rem;
+  }
 }
 </style>
 {% endblock extra_head %}
